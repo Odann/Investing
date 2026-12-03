@@ -10,7 +10,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 0.68,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 0.56,
+     "return": -0.2,
+     "benchmark": 0.0005,
+     "excess": -0.2005,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "MFC.TO|2026-11-03|Buy",
@@ -22,7 +31,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 62.77,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 60.57,
+     "return": -0.0277,
+     "benchmark": 0.0005,
+     "excess": -0.0283,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "DCBO.TO|2026-11-03|Buy",
@@ -34,7 +52,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 41.53,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 49.84,
+     "return": 0.2751,
+     "benchmark": 0.0005,
+     "excess": 0.2746,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "TD.TO|2026-11-03|Buy",
@@ -46,7 +73,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 174.57,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 160.49,
+     "return": -0.0816,
+     "benchmark": 0.0005,
+     "excess": -0.0821,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "NA.TO|2026-11-03|Buy",
@@ -58,7 +94,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 213.39,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 202.07,
+     "return": -0.0514,
+     "benchmark": 0.0005,
+     "excess": -0.0519,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "SU.TO|2026-11-03|Buy",
@@ -70,7 +115,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 106.15,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 96.81,
+     "return": -0.0818,
+     "benchmark": 0.0005,
+     "excess": -0.0823,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "RY.TO|2026-11-03|Hold",
@@ -82,7 +136,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 283.97,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 267.53,
+     "return": -0.0627,
+     "benchmark": 0.0005,
+     "excess": -0.0632,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CNR.TO|2026-11-03|Buy",
@@ -94,7 +157,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 177.12,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 183.72,
+     "return": 0.0383,
+     "benchmark": 0.0005,
+     "excess": 0.0377,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "POW.TO|2026-11-03|Buy",
@@ -106,7 +178,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 95.12,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 96.22,
+     "return": 0.0051,
+     "benchmark": 0.0005,
+     "excess": 0.0046,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "BNS.TO|2026-11-03|Buy",
@@ -118,7 +199,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 130.95,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 119.93,
+     "return": -0.0857,
+     "benchmark": 0.0005,
+     "excess": -0.0862,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CVE.TO|2026-11-03|Don't buy",
@@ -130,7 +220,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 43.33,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 40.6,
+     "return": -0.0565,
+     "benchmark": 0.0005,
+     "excess": -0.057,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "SAP.TO|2026-11-03|Don't buy",
@@ -142,7 +241,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 40.97,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 44.63,
+     "return": 0.0911,
+     "benchmark": 0.0005,
+     "excess": 0.0906,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CSU.TO|2026-11-03|Don't buy",
@@ -154,7 +262,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 3434.8,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 3180.3501,
+     "return": -0.0749,
+     "benchmark": 0.0005,
+     "excess": -0.0755,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "KXS.TO|2026-11-03|Don't buy",
@@ -166,7 +283,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 193.09,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 241.76,
+     "return": 0.2501,
+     "benchmark": 0.0005,
+     "excess": 0.2496,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "ALA.TO|2026-11-03|Don't buy",
@@ -178,7 +304,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 55.23,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 56.98,
+     "return": 0.0276,
+     "benchmark": 0.0005,
+     "excess": 0.0271,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "MG.TO|2026-11-03|Don't buy",
@@ -190,7 +325,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 88.235,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 92.11,
+     "return": 0.0524,
+     "benchmark": 0.0005,
+     "excess": 0.0519,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CJT.TO|2026-11-03|Don't buy",
@@ -202,7 +346,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 92.65,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 116.72,
+     "return": 0.2418,
+     "benchmark": 0.0005,
+     "excess": 0.2413,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "ABX.TO|2026-11-03|Don't buy",
@@ -214,7 +367,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 52.28,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 52.91,
+     "return": 0.0238,
+     "benchmark": 0.0005,
+     "excess": 0.0232,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "DOL.TO|2026-11-03|Don't buy",
@@ -226,7 +388,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 209.105,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 222.34,
+     "return": 0.0589,
+     "benchmark": 0.0005,
+     "excess": 0.0584,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "FTS.TO|2026-11-03|Don't buy",
@@ -238,7 +409,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 83.64,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 84.96,
+     "return": 0.0244,
+     "benchmark": 0.0005,
+     "excess": 0.0239,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CLS.TO|2026-11-03|Don't buy",
@@ -250,7 +430,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 360.99,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 328.63,
+     "return": -0.0959,
+     "benchmark": 0.0005,
+     "excess": -0.0965,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CU.TO|2026-11-03|Don't buy",
@@ -262,7 +451,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 51.64,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 54.56,
+     "return": 0.0544,
+     "benchmark": 0.0005,
+     "excess": 0.0538,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CS.TO|2026-11-03|Sell",
@@ -274,7 +472,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 11.13,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 9.24,
+     "return": -0.1683,
+     "benchmark": 0.0005,
+     "excess": -0.1688,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "TRP.TO|2026-11-03|Don't buy",
@@ -286,7 +493,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 89.375,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 95.21,
+     "return": 0.0706,
+     "benchmark": 0.0005,
+     "excess": 0.0701,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "AQN.TO|2026-11-03|Don't buy",
@@ -298,7 +514,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 7.755,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 8.32,
+     "return": 0.0749,
+     "benchmark": 0.0005,
+     "excess": 0.0744,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "AEM.TO|2026-11-03|Don't buy",
@@ -310,7 +535,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 235.48,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 255.44,
+     "return": 0.0936,
+     "benchmark": 0.0005,
+     "excess": 0.0931,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "K.TO|2026-11-03|Don't buy",
@@ -322,7 +556,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 28.165,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 28.6,
+     "return": 0.0302,
+     "benchmark": 0.0005,
+     "excess": 0.0297,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "BBD-A.TO|2026-11-03|Don't buy",
@@ -334,7 +577,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 338.98,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 344.45,
+     "return": 0.0127,
+     "benchmark": 0.0005,
+     "excess": 0.0122,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "H.TO|2026-11-03|Sell",
@@ -346,7 +598,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 55.74,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 57.85,
+     "return": 0.0325,
+     "benchmark": 0.0005,
+     "excess": 0.032,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "ENB.TO|2026-11-03|Don't buy",
@@ -358,7 +619,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 68.67,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 69.16,
+     "return": 0.0229,
+     "benchmark": 0.0005,
+     "excess": 0.0224,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CCO.TO|2026-11-03|Don't buy",
@@ -370,7 +640,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 102.3,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 97.19,
+     "return": -0.0421,
+     "benchmark": 0.0005,
+     "excess": -0.0426,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "NPI.TO|2026-11-03|Don't buy",
@@ -382,7 +661,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 21.85,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 25.77,
+     "return": 0.1722,
+     "benchmark": 0.0005,
+     "excess": 0.1717,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "HR-UN.TO|2026-11-03|Don't buy",
@@ -394,7 +682,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 9.52,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 9.47,
+     "return": 0.0073,
+     "benchmark": 0.0005,
+     "excess": 0.0067,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "BEP-UN.TO|2026-11-03|Don't buy",
@@ -406,7 +703,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 42.31,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 49.67,
+     "return": 0.1742,
+     "benchmark": 0.0005,
+     "excess": 0.1737,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "T.TO|2026-11-03|Don't buy",
@@ -418,7 +724,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 12.49,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 14.28,
+     "return": 0.1461,
+     "benchmark": 0.0005,
+     "excess": 0.1455,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "EPRX.TO|2026-11-03|Sell",
@@ -430,7 +745,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 9.56,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 9.16,
+     "return": -0.0508,
+     "benchmark": 0.0005,
+     "excess": -0.0513,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "SVI.TO|2026-11-03|Don't buy",
@@ -442,7 +766,16 @@
    "logged_at": "2026-11-03T16:59:30.444387+00:00",
    "price": 4.08,
    "bench_price": 35591.69,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-03T21:45:49.678112+00:00",
+     "price": 4.15,
+     "return": 0.0048,
+     "benchmark": 0.0005,
+     "excess": 0.0043,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "AXL.V|2026-11-06|Hold",
@@ -607,6 +940,19 @@
    "price": 39.3,
    "currency": "CAD",
    "bench_price": 34839.8984,
+   "results": {}
+  },
+  {
+   "id": "WN.TO|2026-12-03|Buy",
+   "symbol": "WN.TO",
+   "name": "George Weston Limited",
+   "rating": "Buy",
+   "held": false,
+   "score": 7.27,
+   "logged_at": "2026-12-03T21:45:49.678112+00:00",
+   "price": 117.06,
+   "currency": "CAD",
+   "bench_price": 35471.6289,
    "results": {}
   }
  ]
