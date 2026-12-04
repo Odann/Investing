@@ -954,6 +954,19 @@
    "currency": "CAD",
    "bench_price": 35471.6289,
    "results": {}
+  },
+  {
+   "id": "AMD|2026-12-04|Sell",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "rating": "Sell",
+   "held": true,
+   "score": 4.18,
+   "logged_at": "2026-12-04T11:13:40.741299+00:00",
+   "price": 490.43,
+   "currency": "USD",
+   "bench_price": 35471.6016,
+   "results": {}
   }
  ]
 }
