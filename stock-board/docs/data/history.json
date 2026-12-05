@@ -967,6 +967,32 @@
    "currency": "USD",
    "bench_price": 35471.6016,
    "results": {}
+  },
+  {
+   "id": "MFC.TO|2026-12-05|Don't buy",
+   "symbol": "MFC.TO",
+   "name": "Manulife Financial Corporation",
+   "rating": "Don't buy",
+   "held": false,
+   "score": 5.86,
+   "logged_at": "2026-12-05T03:47:12.366001+00:00",
+   "price": 60.02,
+   "currency": "CAD",
+   "bench_price": 35458.8281,
+   "results": {}
+  },
+  {
+   "id": "AMD|2026-12-05|Hold",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "rating": "Hold",
+   "held": true,
+   "score": 5.54,
+   "logged_at": "2026-12-05T03:47:12.366001+00:00",
+   "price": 451.14,
+   "currency": "USD",
+   "bench_price": 35458.8281,
+   "results": {}
   }
  ]
 }
