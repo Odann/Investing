@@ -787,7 +787,16 @@
    "logged_at": "2026-11-06T02:47:28.103402+00:00",
    "price": 0.59,
    "bench_price": 35605.27,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-08T07:51:17.457038+00:00",
+     "price": 0.57,
+     "return": 0.0,
+     "benchmark": -0.0073,
+     "excess": 0.0073,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "BNS.TO|2026-11-06|Don't buy",
@@ -799,7 +808,16 @@
    "logged_at": "2026-11-06T02:47:28.103402+00:00",
    "price": 128.57,
    "bench_price": 35605.27,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-08T07:51:17.457038+00:00",
+     "price": 118.21,
+     "return": -0.08,
+     "benchmark": -0.0073,
+     "excess": -0.0726,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "SU.TO|2026-11-06|Don't buy",
@@ -811,7 +829,16 @@
    "logged_at": "2026-11-06T02:47:28.103402+00:00",
    "price": 96.75,
    "bench_price": 35605.27,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-08T07:51:17.457038+00:00",
+     "price": 96.78,
+     "return": 0.0011,
+     "benchmark": -0.0073,
+     "excess": 0.0085,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "POW.TO|2026-11-06|Don't buy",
@@ -823,7 +850,16 @@
    "logged_at": "2026-11-06T02:47:28.103402+00:00",
    "price": 91.75,
    "bench_price": 35605.27,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-08T07:51:17.457038+00:00",
+     "price": 96.2,
+     "return": 0.0485,
+     "benchmark": -0.0073,
+     "excess": 0.0558,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CNR.TO|2026-11-07|Don't buy",
@@ -836,7 +872,16 @@
    "price": 175.21,
    "currency": "CAD",
    "bench_price": 35789.0898,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-08T07:51:17.457038+00:00",
+     "price": 180.95,
+     "return": 0.0328,
+     "benchmark": -0.0119,
+     "excess": 0.0447,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "SU.TO|2026-11-07|Hold",
@@ -849,7 +894,16 @@
    "price": 97.1,
    "currency": "CAD",
    "bench_price": 35789.0898,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-08T07:51:17.457038+00:00",
+     "price": 96.78,
+     "return": 0.0035,
+     "benchmark": -0.0119,
+     "excess": 0.0154,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "AMD|2026-11-07|Hold",
@@ -862,7 +916,16 @@
    "price": 449.04,
    "currency": "USD",
    "bench_price": 35789.0898,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-08T07:51:17.457038+00:00",
+     "price": 428.69,
+     "return": -0.0453,
+     "benchmark": -0.0192,
+     "excess": -0.0261,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CS.TO|2026-11-07|Don't buy",
@@ -875,7 +938,16 @@
    "price": 10.99,
    "currency": "CAD",
    "bench_price": 35789.0898,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-08T07:51:17.457038+00:00",
+     "price": 9.0,
+     "return": -0.1811,
+     "benchmark": -0.0119,
+     "excess": -0.1692,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "H.TO|2026-11-07|Don't buy",
@@ -888,7 +960,16 @@
    "price": 57.68,
    "currency": "CAD",
    "bench_price": 35789.0898,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-08T07:51:17.457038+00:00",
+     "price": 58.7,
+     "return": 0.0177,
+     "benchmark": -0.0119,
+     "excess": 0.0296,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "EPRX.TO|2026-11-07|Don't buy",
@@ -901,7 +982,16 @@
    "price": 9.71,
    "currency": "CAD",
    "bench_price": 35789.0898,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-08T07:51:17.457038+00:00",
+     "price": 3.63,
+     "return": -0.6262,
+     "benchmark": -0.0119,
+     "excess": -0.6143,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "NA.TO|2026-11-19|Don't buy",
@@ -992,6 +1082,19 @@
    "price": 451.14,
    "currency": "USD",
    "bench_price": 35458.8281,
+   "results": {}
+  },
+  {
+   "id": "AMD|2026-12-08|Sell",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "rating": "Sell",
+   "held": true,
+   "score": 3.78,
+   "logged_at": "2026-12-08T07:51:17.457038+00:00",
+   "price": 428.69,
+   "currency": "USD",
+   "bench_price": 35298.1016,
    "results": {}
   }
  ]
