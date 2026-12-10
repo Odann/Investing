@@ -1096,6 +1096,19 @@
    "currency": "USD",
    "bench_price": 35298.1016,
    "results": {}
+  },
+  {
+   "id": "SU.TO|2026-12-10|Buy more",
+   "symbol": "SU.TO",
+   "name": "Suncor Energy Inc.",
+   "rating": "Buy more",
+   "held": true,
+   "score": 8.25,
+   "logged_at": "2026-12-10T10:43:52.844025+00:00",
+   "price": 98.99,
+   "currency": "CAD",
+   "bench_price": 35679.1992,
+   "results": {}
   }
  ]
 }
