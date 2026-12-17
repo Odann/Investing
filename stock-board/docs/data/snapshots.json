@@ -1,133 +1,133 @@
 {
  "DCBO.TO": {
-  "adjusted": 8.61,
+  "adjusted": 8.51,
   "rating": "Buy"
  },
  "SU.TO": {
-  "adjusted": 8.07,
+  "adjusted": 7.92,
   "rating": "Buy more"
  },
  "KXS.TO": {
-  "adjusted": 7.35,
+  "adjusted": 7.31,
   "rating": "Buy"
+ },
+ "AXL.V": {
+  "adjusted": 6.91,
+  "rating": "Hold"
  },
  "NPI.TO": {
   "adjusted": 6.86,
   "rating": "Don't buy"
  },
- "AXL.V": {
-  "adjusted": 6.84,
-  "rating": "Hold"
- },
  "CVE.TO": {
-  "adjusted": 6.62,
+  "adjusted": 6.44,
   "rating": "Don't buy"
  },
  "CNR.TO": {
-  "adjusted": 6.4,
+  "adjusted": 6.22,
   "rating": "Don't buy"
  },
  "BBD-A.TO": {
   "adjusted": 6.14,
   "rating": "Don't buy"
  },
+ "CJT.TO": {
+  "adjusted": 5.94,
+  "rating": "Don't buy"
+ },
+ "RY.TO": {
+  "adjusted": 5.87,
+  "rating": "Hold"
+ },
+ "SAP.TO": {
+  "adjusted": 5.83,
+  "rating": "Don't buy"
+ },
  "NA.TO": {
   "adjusted": 5.82,
   "rating": "Don't buy"
  },
- "RY.TO": {
-  "adjusted": 5.8,
-  "rating": "Hold"
- },
- "SAP.TO": {
-  "adjusted": 5.8,
-  "rating": "Don't buy"
- },
- "CJT.TO": {
-  "adjusted": 5.76,
-  "rating": "Don't buy"
- },
  "AQN.TO": {
-  "adjusted": 5.73,
-  "rating": "Don't buy"
- },
- "MFC.TO": {
-  "adjusted": 5.47,
+  "adjusted": 5.64,
   "rating": "Don't buy"
  },
  "TD.TO": {
   "adjusted": 5.45,
   "rating": "Don't buy"
  },
- "CSU.TO": {
-  "adjusted": 5.23,
-  "rating": "Don't buy"
- },
- "FTS.TO": {
-  "adjusted": 5.21,
-  "rating": "Don't buy"
- },
- "HR-UN.TO": {
-  "adjusted": 5.18,
-  "rating": "Don't buy"
- },
- "BNS.TO": {
-  "adjusted": 5.12,
-  "rating": "Don't buy"
- },
- "DOL.TO": {
-  "adjusted": 5.03,
+ "MFC.TO": {
+  "adjusted": 5.38,
   "rating": "Don't buy"
  },
  "ALA.TO": {
-  "adjusted": 4.97,
+  "adjusted": 5.14,
+  "rating": "Don't buy"
+ },
+ "BNS.TO": {
+  "adjusted": 5.08,
+  "rating": "Don't buy"
+ },
+ "FTS.TO": {
+  "adjusted": 5.06,
+  "rating": "Don't buy"
+ },
+ "HR-UN.TO": {
+  "adjusted": 5.04,
   "rating": "Don't buy"
  },
  "POW.TO": {
-  "adjusted": 4.91,
+  "adjusted": 5.0,
+  "rating": "Don't buy"
+ },
+ "DOL.TO": {
+  "adjusted": 5.0,
   "rating": "Don't buy"
  },
  "CU.TO": {
   "adjusted": 4.88,
   "rating": "Don't buy"
  },
- "MG.TO": {
-  "adjusted": 4.72,
-  "rating": "Don't buy"
- },
- "TRP.TO": {
-  "adjusted": 4.56,
+ "CSU.TO": {
+  "adjusted": 4.68,
   "rating": "Don't buy"
  },
  "CLS.TO": {
-  "adjusted": 4.52,
+  "adjusted": 4.53,
   "rating": "Don't buy"
  },
  "ABX.TO": {
-  "adjusted": 4.48,
+  "adjusted": 4.45,
+  "rating": "Don't buy"
+ },
+ "TRP.TO": {
+  "adjusted": 4.44,
+  "rating": "Don't buy"
+ },
+ "MG.TO": {
+  "adjusted": 4.15,
   "rating": "Don't buy"
  },
  "AEM.TO": {
-  "adjusted": 4.17,
-  "rating": "Don't buy"
- },
- "H.TO": {
-  "adjusted": 4.13,
-  "rating": "Don't buy"
- },
- "K.TO": {
-  "adjusted": 3.99,
+  "adjusted": 4.11,
   "rating": "Don't buy"
  },
  "AMD": {
-  "adjusted": 3.43,
+  "adjusted": 4.0,
   "rating": "Sell"
  },
- "BEP-UN.TO": {
-  "adjusted": 2.95,
+ "K.TO": {
+  "adjusted": 3.96,
+  "rating": "Don't buy"
+ },
+ "H.TO": {
+  "adjusted": 3.95,
   "rating": "Don't buy"
  },
  "CS.TO": {
+  "adjusted": 2.98,
+  "rating": "Don't buy"
+ },
+ "BEP-UN.TO": {
   "adjusted": 2.95,
   "rating": "Don't buy"
  },
@@ -136,19 +136,19 @@
   "rating": "Don't buy"
  },
  "ENB.TO": {
-  "adjusted": 2.08,
+  "adjusted": 1.96,
   "rating": "Don't buy"
  },
  "EPRX.TO": {
-  "adjusted": 0.38,
+  "adjusted": 0.17,
   "rating": "Don't buy"
  },
  "SVI.TO": {
-  "adjusted": -0.4,
+  "adjusted": -0.37,
   "rating": "Don't buy"
  },
  "BMO.TO": {
-  "adjusted": 5.11,
+  "adjusted": 5.04,
   "rating": "Don't buy"
  },
  "CM.TO": {
@@ -156,83 +156,83 @@
   "rating": "Don't buy"
  },
  "SLF.TO": {
-  "adjusted": 4.42,
+  "adjusted": 4.48,
   "rating": "Don't buy"
  },
  "GWO.TO": {
-  "adjusted": 5.38,
+  "adjusted": 5.59,
   "rating": "Don't buy"
  },
  "IFC.TO": {
-  "adjusted": 5.15,
+  "adjusted": 4.89,
   "rating": "Don't buy"
  },
  "BN.TO": {
-  "adjusted": 3.36,
+  "adjusted": 3.49,
   "rating": "Don't buy"
  },
  "BAM.TO": {
-  "adjusted": 6.3,
+  "adjusted": 6.21,
   "rating": "Don't buy"
  },
  "FFH.TO": {
-  "adjusted": 6.18,
+  "adjusted": 6.15,
   "rating": "Don't buy"
  },
  "X.TO": {
-  "adjusted": 6.35,
+  "adjusted": 6.29,
   "rating": "Don't buy"
  },
  "EQB.TO": {
-  "adjusted": 3.55,
+  "adjusted": 3.52,
   "rating": "Don't buy"
  },
  "CNQ.TO": {
-  "adjusted": 7.09,
+  "adjusted": 6.73,
   "rating": "Don't buy"
  },
  "IMO.TO": {
-  "adjusted": 7.73,
+  "adjusted": 7.52,
   "rating": "Buy"
  },
  "TOU.TO": {
-  "adjusted": 4.53,
+  "adjusted": 4.6,
   "rating": "Don't buy"
  },
  "PPL.TO": {
-  "adjusted": 5.41,
+  "adjusted": 5.46,
   "rating": "Don't buy"
  },
  "KEY.TO": {
-  "adjusted": 2.63,
+  "adjusted": 2.37,
   "rating": "Don't buy"
  },
  "WCP.TO": {
-  "adjusted": 6.23,
+  "adjusted": 6.29,
   "rating": "Don't buy"
  },
  "NTR.TO": {
-  "adjusted": 4.12,
+  "adjusted": 4.0,
   "rating": "Don't buy"
  },
  "WPM.TO": {
-  "adjusted": 5.5,
+  "adjusted": 5.77,
   "rating": "Don't buy"
  },
  "FNV.TO": {
-  "adjusted": 5.87,
+  "adjusted": 5.58,
   "rating": "Don't buy"
  },
  "TECK-B.TO": {
-  "adjusted": 4.19,
+  "adjusted": 4.1,
   "rating": "Don't buy"
  },
  "FM.TO": {
-  "adjusted": 2.75,
+  "adjusted": 2.61,
   "rating": "Don't buy"
  },
  "LUN.TO": {
-  "adjusted": 3.43,
+  "adjusted": 3.29,
   "rating": "Don't buy"
  },
  "IVN.TO": {
@@ -240,11 +240,11 @@
   "rating": "Don't buy"
  },
  "CCL-B.TO": {
-  "adjusted": 5.77,
+  "adjusted": 5.96,
   "rating": "Don't buy"
  },
  "CP.TO": {
-  "adjusted": 5.85,
+  "adjusted": 5.55,
   "rating": "Don't buy"
  },
  "WSP.TO": {
@@ -252,15 +252,15 @@
   "rating": "Don't buy"
  },
  "TFII.TO": {
-  "adjusted": 3.41,
+  "adjusted": 3.34,
   "rating": "Don't buy"
  },
  "STN.TO": {
-  "adjusted": 7.23,
+  "adjusted": 7.2,
   "rating": "Don't buy"
  },
  "TIH.TO": {
-  "adjusted": 4.76,
+  "adjusted": 4.64,
   "rating": "Don't buy"
  },
  "WCN.TO": {
@@ -268,59 +268,59 @@
   "rating": "Don't buy"
  },
  "RBA.TO": {
-  "adjusted": 4.59,
+  "adjusted": 4.22,
   "rating": "Don't buy"
  },
  "CAE.TO": {
-  "adjusted": 4.52,
+  "adjusted": 4.55,
   "rating": "Don't buy"
  },
  "ATRL.TO": {
-  "adjusted": 5.25,
+  "adjusted": 5.04,
   "rating": "Don't buy"
  },
  "AC.TO": {
-  "adjusted": 4.0,
+  "adjusted": 4.03,
   "rating": "Don't buy"
  },
  "SHOP.TO": {
-  "adjusted": 3.82,
+  "adjusted": 3.89,
   "rating": "Don't buy"
  },
  "OTEX.TO": {
-  "adjusted": 5.01,
+  "adjusted": 5.04,
   "rating": "Don't buy"
  },
  "GIB-A.TO": {
-  "adjusted": 7.37,
+  "adjusted": 7.33,
   "rating": "Buy"
  },
  "DSG.TO": {
-  "adjusted": 5.31,
+  "adjusted": 5.24,
   "rating": "Don't buy"
  },
  "TOI.V": {
-  "adjusted": 5.06,
+  "adjusted": 4.56,
   "rating": "Don't buy"
  },
  "ATD.TO": {
-  "adjusted": 5.39,
+  "adjusted": 5.51,
   "rating": "Don't buy"
  },
  "L.TO": {
-  "adjusted": 6.37,
+  "adjusted": 6.38,
   "rating": "Don't buy"
  },
  "MRU.TO": {
-  "adjusted": 5.73,
+  "adjusted": 5.49,
   "rating": "Don't buy"
  },
  "WN.TO": {
-  "adjusted": 7.06,
+  "adjusted": 7.32,
   "rating": "Buy"
  },
  "QSR.TO": {
-  "adjusted": 5.26,
+  "adjusted": 5.49,
   "rating": "Don't buy"
  },
  "GIL.TO": {
@@ -328,7 +328,7 @@
   "rating": "Don't buy"
  },
  "CTC-A.TO": {
-  "adjusted": 6.27,
+  "adjusted": 6.0,
   "rating": "Don't buy"
  },
  "EMP-A.TO": {
@@ -336,23 +336,23 @@
   "rating": "Don't buy"
  },
  "BCE.TO": {
-  "adjusted": 4.67,
+  "adjusted": 4.34,
   "rating": "Don't buy"
  },
  "RCI-B.TO": {
-  "adjusted": 4.56,
+  "adjusted": 4.59,
   "rating": "Don't buy"
  },
  "QBR-B.TO": {
-  "adjusted": 6.5,
+  "adjusted": 6.33,
   "rating": "Don't buy"
  },
  "EMA.TO": {
-  "adjusted": 5.12,
+  "adjusted": 5.0,
   "rating": "Don't buy"
  },
  "CPX.TO": {
-  "adjusted": 3.27,
+  "adjusted": 3.31,
   "rating": "Don't buy"
  }
 }
