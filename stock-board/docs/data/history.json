@@ -1135,6 +1135,19 @@
    "currency": "CAD",
    "bench_price": 34712.0,
    "results": {}
+  },
+  {
+   "id": "STN.TO|2026-12-18|Buy",
+   "symbol": "STN.TO",
+   "name": "Stantec Inc.",
+   "rating": "Buy",
+   "held": false,
+   "score": 7.33,
+   "logged_at": "2026-12-18T01:41:56.438435+00:00",
+   "price": 128.2,
+   "currency": "CAD",
+   "bench_price": 34530.0898,
+   "results": {}
   }
  ]
 }
