@@ -1004,7 +1004,16 @@
    "price": 205.5,
    "currency": "CAD",
    "bench_price": 34578.0508,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-22T03:29:09.371802+00:00",
+     "price": 205.25,
+     "return": 0.0154,
+     "benchmark": 0.0243,
+     "excess": -0.0089,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "TD.TO|2026-11-21|Don't buy",
@@ -1017,7 +1026,16 @@
    "price": 162.05,
    "currency": "CAD",
    "bench_price": 33189.8516,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-22T03:29:09.371802+00:00",
+     "price": 155.15,
+     "return": -0.0426,
+     "benchmark": 0.0542,
+     "excess": -0.0968,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "CVE.TO|2026-11-28|Buy",
