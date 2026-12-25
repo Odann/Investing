@@ -1,89 +1,89 @@
 {
- "generated_at": "2026-12-24T02:54:23.058647+00:00",
+ "generated_at": "2026-12-25T02:44:44.406812+00:00",
  "benchmark": {
   "symbol": "^GSPTSE",
-  "price": 35274.8398,
-  "day_change": 0.009230910563903016,
-  "return_12m": 0.10032037179845998,
-  "return_12_1": 0.06311554720119728,
+  "price": 35460.25,
+  "day_change": 0.005257271895028559,
+  "return_12m": 0.10813971131900346,
+  "return_12_1": 0.06132850680588953,
   "name": "S&P/TSX Composite"
  },
  "us_benchmark": {
   "symbol": "^GSPC",
-  "price": 7378.4399,
-  "day_change": 0.00824945902917018,
-  "return_12m": 0.06782404381238405,
-  "return_12_1": 0.04737913611871747,
+  "price": 7430.9302,
+  "day_change": 0.0071140017119928345,
+  "return_12m": 0.071967222560404,
+  "return_12_1": 0.038811036654781805,
   "name": "S&P 500"
  },
  "market": {
   "tsx": {
    "symbol": "^GSPTSE",
    "name": "S&P/TSX Composite",
-   "price": 35274.8398,
-   "day_change": 0.009230910563903016,
-   "return_12m": 0.10032037179845998
+   "price": 35460.25,
+   "day_change": 0.005257271895028559,
+   "return_12m": 0.10813971131900346
   },
   "sp500": {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 7378.4399,
-   "day_change": 0.00824945902917018,
-   "return_12m": 0.06782404381238405
+   "price": 7430.9302,
+   "day_change": 0.0071140017119928345,
+   "return_12m": 0.071967222560404
   },
   "usdcad": {
-   "price": 1.4358,
-   "day_change": 0.001010989230188608
+   "price": 1.4337,
+   "day_change": -0.002067266910345422
   },
   "sectors": [
    {
-    "name": "Basic Materials",
-    "day_change": 0.01365,
-    "count": 11
-   },
-   {
-    "name": "Consumer Cyclical",
-    "day_change": 0.01186,
-    "count": 6
-   },
-   {
-    "name": "Financial Services",
-    "day_change": 0.00867,
-    "count": 16
-   },
-   {
-    "name": "Consumer Defensive",
-    "day_change": 0.00697,
-    "count": 6
-   },
-   {
-    "name": "Industrials",
-    "day_change": 0.00613,
-    "count": 13
-   },
-   {
     "name": "Real Estate",
-    "day_change": 0.00514,
+    "day_change": 0.0138,
     "count": 2
    },
    {
-    "name": "Utilities",
-    "day_change": 0.00249,
-    "count": 8
+    "name": "Consumer Defensive",
+    "day_change": 0.00946,
+    "count": 6
    },
    {
     "name": "Communication Services",
-    "day_change": 0.00164,
+    "day_change": 0.00735,
     "count": 4
    },
    {
     "name": "Technology",
-    "day_change": 0.00029,
+    "day_change": 0.00723,
     "count": 10
    },
    {
+    "name": "Financial Services",
+    "day_change": 0.00695,
+    "count": 16
+   },
+   {
+    "name": "Consumer Cyclical",
+    "day_change": 0.00539,
+    "count": 6
+   },
+   {
+    "name": "Basic Materials",
+    "day_change": 0.00427,
+    "count": 11
+   },
+   {
     "name": "Energy",
-    "day_change": 0.0,
+    "day_change": 0.00398,
+    "count": 13
+   },
+   {
+    "name": "Utilities",
+    "day_change": 0.00344,
+    "count": 8
+   },
+   {
+    "name": "Industrials",
+    "day_change": 0.00341,
     "count": 13
    }
   ]
@@ -170,22 +170,11 @@
  "notes": [],
  "failed": [],
  "changes": {
-  "since": "2026-12-23T02:51:17.144006+00:00",
+  "since": "2026-12-24T02:54:23.058647+00:00",
   "ratings": [],
   "new_recs": [],
   "dropped_recs": [],
-  "big_moves": [
-   {
-    "symbol": "H.TO",
-    "change": 0.63,
-    "held": false
-   },
-   {
-    "symbol": "AEM.TO",
-    "change": 0.51,
-    "held": false
-   }
-  ]
+  "big_moves": []
  },
  "stocks": [
   {
@@ -195,9 +184,9 @@
    "sector": "Technology",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 55.2,
-   "day_change": -0.009332384177523356,
-   "week_change": 0.1129032754253041,
+   "price": 55.48,
+   "day_change": 0.005072441583820808,
+   "week_change": 0.09622602001883163,
    "industry": "Software - Application",
    "ex_dividend_date": "2026-11-16",
    "lenses": {
@@ -208,25 +197,25 @@
    },
    "notes": {
     "trend": [
-     "+70.2% vs. the 200-day average ($32.44)",
-     "+20.8% vs. the 50-day average ($45.68)",
+     "+70.4% vs. the 200-day average ($32.56)",
+     "+20.6% vs. the 50-day average ($45.99)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +38.2% vs. +6.3% for the S&P/TSX Composite",
+     "12-month return, leaving out the last month, +46.8% vs. +6.1% for the S&P/TSX Composite",
      "99% of the way up its 52-week range ($20.36\u2013$55.72)"
     ],
     "garp": [
      "PEG 0.13",
-     "Forward P/E 19.2: cheaper than 50% of the 10 other Technology stocks scored",
+     "Forward P/E 19.3: cheaper than 50% of the 10 other Technology stocks scored",
      "+64.5% expected EPS growth next year"
     ],
     "quality": [
      "Return on equity 186.7%",
      "Profit margin 13.8%",
-     "Free cash flow yield +4.2%",
+     "Free cash flow yield +4.1%",
      "EPS rose in 2 of the last 3 years"
     ],
     "dividend": [
-     "Yield 6.26%",
+     "Yield 6.22%",
      "0 straight calendar years of increases"
     ]
    },
@@ -240,7 +229,7 @@
    "adjusted": 8.41,
    "rating": "Buy",
    "borderline": false,
-   "score_change": 0.03,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -249,31 +238,31 @@
    ],
    "triggers": [
     "Drops to Don't buy if it loses 1.42 points.",
-    "A move below the 200-day average ($32.44) would cut Trend.",
+    "A move below the 200-day average ($32.56) would cut Trend.",
     "Next earnings report: 2027-02-26."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 45.68240028381348,
-    "ma200": 32.435800018310545,
+    "ma50": 45.993000259399416,
+    "ma200": 32.559950017929076,
     "low52": 20.360000610351562,
     "high52": 55.720001220703125,
-    "return_12m": 0.8134034098054386,
-    "return_12_1": 0.3823916259125464,
-    "volatility": 0.5855482590045594,
+    "return_12m": 0.8431893302031694,
+    "return_12_1": 0.46777407791576087,
+    "volatility": 0.5855302310721276,
     "beta": 0.758,
-    "market_cap": 1378682431.2,
-    "forward_pe": 19.174056667673998,
-    "trailing_pe": 31.542857142857144,
+    "market_cap": 1385675747.8799999,
+    "forward_pe": 19.271316375408574,
+    "trailing_pe": 31.70285714285714,
     "peg": 0.13,
     "price_to_book": null,
     "eps_growth_next": 0.6450800000000001,
     "roe": 1.86653,
     "profit_margin": 0.13793999,
     "debt_to_equity": null,
-    "fcf_yield": 0.04154102112561975,
-    "dividend_yield": 0.06255434782608695,
+    "fcf_yield": 0.04133136925259932,
+    "dividend_yield": 0.06223864455659697,
     "payout_ratio": 0.0,
     "cash_payout": 2.4947231803008387,
     "dividend_cagr_5y": null,
@@ -355,7 +344,7 @@
     48.19,
     49.29,
     52.52,
-    55.2
+    55.48
    ]
   },
   {
@@ -365,35 +354,35 @@
    "sector": "Energy",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 97.04,
-   "day_change": -0.002774603327924563,
-   "week_change": 0.06942917346346178,
+   "price": 97.2,
+   "day_change": 0.0016487637181095138,
+   "week_change": 0.051492799449600835,
    "industry": "Oil & Gas Integrated",
    "ex_dividend_date": "2026-12-03",
    "lenses": {
-    "trend": 8.4,
+    "trend": 8.5,
     "garp": 8.6,
     "quality": 8.1,
     "dividend": 7.5
    },
    "notes": {
     "trend": [
-     "+5.4% vs. the 200-day average ($92.04)",
-     "\u22122.1% vs. the 50-day average ($99.13)",
+     "+5.5% vs. the 200-day average ($92.13)",
+     "\u22121.7% vs. the 50-day average ($98.92)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +53.1% vs. +6.3% for the S&P/TSX Composite",
-     "73% of the way up its 52-week range ($59.10\u2013$111.42)"
+     "12-month return, leaving out the last month, +54.0% vs. +6.1% for the S&P/TSX Composite",
+     "72% of the way up its 52-week range ($59.91\u2013$111.42)"
     ],
     "garp": [
      "PEG 0.24",
-     "Forward P/E 9.0: cheaper than 77% of the 13 other Energy stocks scored",
+     "Forward P/E 9.1: cheaper than 77% of the 13 other Energy stocks scored",
      "+14.1% expected EPS growth next year"
     ],
     "quality": [
      "Return on equity 23.5%",
      "Profit margin 17.7%",
      "Debt-to-equity 0.29",
-     "Free cash flow yield +10.9%",
+     "Free cash flow yield +10.8%",
      "EPS rose in 1 of the last 3 years"
     ],
     "dividend": [
@@ -409,45 +398,45 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 8.25,
+   "composite": 8.28,
    "risk_penalty": 0,
-   "adjusted": 8.25,
+   "adjusted": 8.28,
    "rating": "Buy more",
    "borderline": true,
-   "score_change": -0.03,
+   "score_change": 0.03,
    "reasons": [],
    "triggers": [
-    "Drops to Hold if it loses 0.26 points.",
-    "A move below the 200-day average ($92.04) would cut Trend.",
+    "Drops to Hold if it loses 0.29 points.",
+    "A move below the 200-day average ($92.13) would cut Trend.",
     "Next earnings report: 2027-02-02."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 99.12839996337891,
-    "ma200": 92.03535011291504,
-    "low52": 59.099998474121094,
+    "ma50": 98.9247999572754,
+    "ma200": 92.12585010528565,
+    "low52": 59.90999984741211,
     "high52": 111.41999816894531,
-    "return_12m": 0.6422406611091775,
-    "return_12_1": 0.531223610141943,
-    "volatility": 0.300537942277947,
+    "return_12m": 0.6446700415873015,
+    "return_12_1": 0.5395939122335602,
+    "volatility": 0.300533840916991,
     "beta": 0.531,
-    "market_cap": 111714799473.28001,
-    "forward_pe": 9.039969071828814,
-    "trailing_pe": 10.312433581296494,
+    "market_cap": 111898995350.40001,
+    "forward_pe": 9.054874214568846,
+    "trailing_pe": 10.329436769394261,
     "peg": 0.24,
-    "price_to_book": 2.262848614868016,
+    "price_to_book": 2.266579610110997,
     "eps_growth_next": 0.14075982996811898,
     "roe": 0.23455,
     "profit_margin": 0.17683001,
     "debt_to_equity": 29.066,
-    "fcf_yield": 0.10857111595944832,
-    "dividend_yield": 0.02720527617477329,
+    "fcf_yield": 0.10839239807309532,
+    "dividend_yield": 0.027160493827160494,
     "payout_ratio": 0.255,
     "cash_payout": 0.1669265599126875,
     "dividend_cagr_5y": 0.18562995052566444,
     "dividend_years_raised": 4,
-    "target_price": 116.6,
+    "target_price": 116.35,
     "analyst_rating": "buy",
     "analyst_count": 20.0
    },
@@ -524,7 +513,7 @@
     96.55,
     92.33,
     95.19,
-    97.04
+    97.2
    ]
   },
   {
@@ -534,35 +523,35 @@
    "sector": "Technology",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 242.91,
-   "day_change": -0.029602123063666275,
-   "week_change": 0.02875660124231305,
+   "price": 247.61,
+   "day_change": 0.01934871712726971,
+   "week_change": 0.038066498459407905,
    "industry": "Software - Application",
    "ex_dividend_date": null,
    "lenses": {
-    "trend": 9.6,
+    "trend": 9.7,
     "garp": 7.4,
     "quality": 6.7,
     "dividend": null
    },
    "notes": {
     "trend": [
-     "+40.1% vs. the 200-day average ($173.37)",
-     "+9.7% vs. the 50-day average ($221.45)",
+     "+42.4% vs. the 200-day average ($173.91)",
+     "+11.3% vs. the 50-day average ($222.53)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +29.3% vs. +6.3% for the S&P/TSX Composite",
-     "94% of the way up its 52-week range ($118.75\u2013$250.32)"
+     "12-month return, leaving out the last month, +31.2% vs. +6.1% for the S&P/TSX Composite",
+     "98% of the way up its 52-week range ($118.75\u2013$250.32)"
     ],
     "garp": [
      "PEG 0.32",
-     "Forward P/E 32.0: cheaper than 20% of the 10 other Technology stocks scored",
+     "Forward P/E 32.6: cheaper than 20% of the 10 other Technology stocks scored",
      "+71.1% expected EPS growth next year"
     ],
     "quality": [
      "Return on equity 21.2%",
      "Profit margin 14.3%",
      "Debt-to-equity 0.11",
-     "Free cash flow yield +2.4%",
+     "Free cash flow yield +2.3%",
      "A loss in at least one of the last 4 years"
     ],
     "dividend": [
@@ -574,12 +563,12 @@
     "garp": 0.3529,
     "quality": 0.2941
    },
-   "composite": 7.97,
+   "composite": 8.01,
    "risk_penalty": 0.75,
-   "adjusted": 7.22,
+   "adjusted": 7.26,
    "rating": "Buy",
    "borderline": true,
-   "score_change": 0.03,
+   "score_change": 0.04,
    "reasons": [
     {
      "type": "caution",
@@ -587,36 +576,36 @@
     },
     {
      "type": "caution",
-     "text": "Stretched valuation (forward P/E 32.0)"
+     "text": "Stretched valuation (forward P/E 32.6)"
     }
    ],
    "triggers": [
-    "Drops to Don't buy if it loses 0.23 points.",
-    "A move below the 200-day average ($173.37) would cut Trend.",
-    "Forward P/E falling below 20 (now 32.0) would lift GARP.",
+    "Drops to Don't buy if it loses 0.27 points.",
+    "A move below the 200-day average ($173.91) would cut Trend.",
+    "Forward P/E falling below 20 (now 32.6) would lift GARP.",
     "Next earnings report: 2027-03-03."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 221.44679992675782,
-    "ma200": 173.36895011901856,
+    "ma50": 222.52919982910157,
+    "ma200": 173.91175010681152,
     "low52": 118.75,
     "high52": 250.32000732421875,
-    "return_12m": 0.3886920089462633,
-    "return_12_1": 0.2933340846998884,
-    "volatility": 0.3941403989478222,
+    "return_12m": 0.41273460703199705,
+    "return_12_1": 0.311975759359143,
+    "volatility": 0.39433476500454806,
     "beta": 0.612,
-    "market_cap": 6575446415.16,
-    "forward_pe": 31.968563916465595,
-    "trailing_pe": 54.70945945945945,
+    "market_cap": 6702672952.360001,
+    "forward_pe": 32.58711502760712,
+    "trailing_pe": 55.76801801801802,
     "peg": 0.32,
-    "price_to_book": 11.575409353050844,
+    "price_to_book": 11.799378823057591,
     "eps_growth_next": 0.7113518018018017,
     "roe": 0.21184,
     "profit_margin": 0.14345999,
     "debt_to_equity": 11.179,
-    "fcf_yield": 0.023883227097392244,
+    "fcf_yield": 0.023429888511076084,
     "dividend_yield": null,
     "payout_ratio": 0.0,
     "cash_payout": null,
@@ -699,7 +688,7 @@
     243.99,
     235.0,
     245.18,
-    242.91
+    247.61
    ]
   },
   {
@@ -709,9 +698,9 @@
    "sector": "Energy",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 37.76,
-   "day_change": -0.004481992677953683,
-   "week_change": 0.05474857894532148,
+   "price": 37.78,
+   "day_change": 0.0005296731634722995,
+   "week_change": 0.035068459706763644,
    "industry": "Oil & Gas Integrated",
    "ex_dividend_date": "2026-12-15",
    "lenses": {
@@ -722,10 +711,10 @@
    },
    "notes": {
     "trend": [
-     "\u22125.9% vs. the 200-day average ($40.11)",
-     "\u22127.5% vs. the 50-day average ($40.80)",
+     "\u22125.9% vs. the 200-day average ($40.14)",
+     "\u22127.1% vs. the 50-day average ($40.65)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +65.7% vs. +6.3% for the S&P/TSX Composite",
+     "12-month return, leaving out the last month, +67.6% vs. +6.1% for the S&P/TSX Composite",
      "63% of the way up its 52-week range ($21.95\u2013$47.23)"
     ],
     "garp": [
@@ -758,12 +747,8 @@
    "adjusted": 6.71,
    "rating": "Don't buy",
    "borderline": true,
-   "score_change": -0.28,
+   "score_change": 0.0,
    "reasons": [
-    {
-     "type": "caution",
-     "text": "Score down 0.28 since the last update"
-    },
     {
      "type": "caution",
      "text": "Volatile (38% a year)"
@@ -775,31 +760,31 @@
    ],
    "triggers": [
     "Needs 0.29 more points to reach Buy.",
-    "A move above the 200-day average ($40.11) would lift Trend.",
+    "A move above the 200-day average ($40.14) would lift Trend.",
     "Next earnings report: 2027-02-18."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 40.80039985656738,
-    "ma200": 40.10749997138977,
+    "ma50": 40.647599868774414,
+    "ma200": 40.135499963760374,
     "low52": 21.950000762939453,
     "high52": 47.22999954223633,
-    "return_12m": 0.6438833021462032,
-    "return_12_1": 0.6573792265065834,
-    "volatility": 0.3751213618391744,
+    "return_12m": 0.6512237834378944,
+    "return_12_1": 0.6761363584261673,
+    "volatility": 0.3751040250977819,
     "beta": 0.602,
-    "market_cap": 69441477479.04,
-    "forward_pe": 7.595522343025536,
-    "trailing_pe": 8.034042553191489,
+    "market_cap": 69478257922.62,
+    "forward_pe": 7.599545395114003,
+    "trailing_pe": 8.038297872340426,
     "peg": 0.11,
-    "price_to_book": 1.936310958412389,
+    "price_to_book": 1.9373365468437516,
     "eps_growth_next": 0.05773404255319159,
     "roe": 0.2744,
     "profit_margin": 0.15416999,
     "debt_to_equity": 32.747,
-    "fcf_yield": 0.14792851703221008,
-    "dividend_yield": 0.023305084745762712,
+    "fcf_yield": 0.14785020654145717,
+    "dividend_yield": 0.023292747485442033,
     "payout_ratio": 0.17870001,
     "cash_payout": 0.10236823781763739,
     "dividend_cagr_5y": 0.5740614720513435,
@@ -881,7 +866,7 @@
     40.29,
     36.87,
     37.33,
-    37.76
+    37.78
    ]
   },
   {
@@ -891,24 +876,24 @@
    "sector": "Utilities",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 24.76,
-   "day_change": -0.012365355792420818,
-   "week_change": -0.029019598867379037,
+   "price": 24.68,
+   "day_change": -0.0032310146593915734,
+   "week_change": -0.02141153936878859,
    "industry": "Utilities - Renewable",
    "ex_dividend_date": "2026-10-30",
    "lenses": {
-    "trend": 9.7,
+    "trend": 9.6,
     "garp": 6.8,
     "quality": 4.8,
     "dividend": 3.0
    },
    "notes": {
     "trend": [
-     "+9.3% vs. the 200-day average ($22.65)",
-     "+4.8% vs. the 50-day average ($23.62)",
+     "+8.9% vs. the 200-day average ($22.67)",
+     "+4.2% vs. the 50-day average ($23.68)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +33.8% vs. +6.3% for the S&P/TSX Composite",
-     "87% of the way up its 52-week range ($17.66\u2013$25.83)"
+     "12-month return, leaving out the last month, +31.8% vs. +6.1% for the S&P/TSX Composite",
+     "86% of the way up its 52-week range ($17.66\u2013$25.83)"
     ],
     "garp": [
      "PEG 0.57",
@@ -922,7 +907,7 @@
      "A loss in at least one of the last 4 years"
     ],
     "dividend": [
-     "Yield 2.91%",
+     "Yield 2.92%",
      "\u22129.7% dividend growth per year over 5 years",
      "Payout ratio 46% of earnings",
      "0 straight calendar years of increases"
@@ -934,40 +919,40 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 6.6,
+   "composite": 6.57,
    "risk_penalty": 0,
-   "adjusted": 6.6,
+   "adjusted": 6.57,
    "rating": "Don't buy",
    "borderline": true,
-   "score_change": -0.06,
+   "score_change": -0.03,
    "reasons": [],
    "triggers": [
-    "Needs 0.40 more points to reach Buy.",
-    "A move below the 200-day average ($22.65) would cut Trend.",
+    "Needs 0.43 more points to reach Buy.",
+    "A move below the 200-day average ($22.67) would cut Trend.",
     "Next earnings report: 2027-02-24."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 23.62400001525879,
-    "ma200": 22.65110001564026,
+    "ma50": 23.675200004577636,
+    "ma200": 22.667900018692016,
     "low52": 17.65999984741211,
     "high52": 25.829999923706055,
-    "return_12m": 0.40362817945512974,
-    "return_12_1": 0.3378685486417168,
-    "volatility": 0.24477200339385177,
+    "return_12m": 0.3780011454741523,
+    "return_12_1": 0.3176996416825648,
+    "volatility": 0.244817025676406,
     "beta": 0.488,
     "market_cap": null,
-    "forward_pe": 18.814589665653497,
-    "trailing_pe": 14.312138728323701,
+    "forward_pe": 18.753799392097264,
+    "trailing_pe": 14.265895953757225,
     "peg": 0.57,
-    "price_to_book": 1.5493398410612604,
+    "price_to_book": 1.5443338965020963,
     "eps_growth_next": -0.23930635838150283,
     "roe": 0.13357,
     "profit_margin": 0.18006,
     "debt_to_equity": 144.728,
     "fcf_yield": null,
-    "dividend_yield": 0.029079159935379642,
+    "dividend_yield": 0.029173419773095625,
     "payout_ratio": 0.46240002,
     "cash_payout": null,
     "dividend_cagr_5y": -0.09711954855256566,
@@ -1049,7 +1034,7 @@
     25.62,
     25.15,
     25.31,
-    24.76
+    24.68
    ]
   },
   {
@@ -1059,28 +1044,28 @@
    "sector": "Industrials",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 176.08,
-   "day_change": 0.01845105241869316,
-   "week_change": 0.044365334856195426,
+   "price": 176.68,
+   "day_change": 0.0034074899959521954,
+   "week_change": 0.03697609820648773,
    "industry": "Railroads",
    "ex_dividend_date": "2026-12-09",
    "lenses": {
-    "trend": 8.7,
-    "garp": 3.6,
-    "quality": 7.5,
+    "trend": 8.9,
+    "garp": 3.9,
+    "quality": 7.4,
     "dividend": 5.8
    },
    "notes": {
     "trend": [
-     "+5.5% vs. the 200-day average ($166.95)",
-     "\u22120.4% vs. the 50-day average ($176.82)",
+     "+5.7% vs. the 200-day average ($167.11)",
+     "\u22120.1% vs. the 50-day average ($176.92)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +31.6% vs. +6.3% for the S&P/TSX Composite",
-     "84% of the way up its 52-week range ($130.79\u2013$184.51)"
+     "12-month return, leaving out the last month, +32.6% vs. +6.1% for the S&P/TSX Composite",
+     "85% of the way up its 52-week range ($130.79\u2013$184.51)"
     ],
     "garp": [
      "PEG 5.69",
-     "Forward P/E 19.6: cheaper than 54% of the 13 other Industrials stocks scored",
+     "Forward P/E 19.6: cheaper than 62% of the 13 other Industrials stocks scored",
      "+13.1% expected EPS growth next year"
     ],
     "quality": [
@@ -1091,7 +1076,7 @@
      "EPS rose in 2 of the last 3 years"
     ],
     "dividend": [
-     "Yield 2.08%",
+     "Yield 2.07%",
      "+8.3% dividend growth per year over 5 years",
      "Payout ratio 46% of earnings",
      "5 straight calendar years of increases"
@@ -1103,40 +1088,40 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 6.43,
+   "composite": 6.56,
    "risk_penalty": 0,
-   "adjusted": 6.43,
+   "adjusted": 6.56,
    "rating": "Don't buy",
-   "borderline": false,
-   "score_change": 0.09,
+   "borderline": true,
+   "score_change": 0.13,
    "reasons": [],
    "triggers": [
-    "Needs 0.57 more points to reach Buy.",
-    "A move below the 200-day average ($166.95) would cut Trend.",
+    "Needs 0.44 more points to reach Buy.",
+    "A move below the 200-day average ($167.11) would cut Trend.",
     "Next earnings report: 2027-01-29."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 176.82080047607423,
-    "ma200": 166.9525,
+    "ma50": 176.92320037841796,
+    "ma200": 167.1148999786377,
     "low52": 130.7899932861328,
     "high52": 184.50999450683594,
-    "return_12m": 0.30198162288565533,
-    "return_12_1": 0.31595677308441794,
-    "volatility": 0.2137358421316653,
+    "return_12m": 0.3092256144588421,
+    "return_12_1": 0.3257503349979869,
+    "volatility": 0.2137478123223363,
     "beta": 0.926,
-    "market_cap": 105595176000.0,
-    "forward_pe": 19.559815288159584,
-    "trailing_pe": 22.12060301507538,
+    "market_cap": 105954996000.0,
+    "forward_pe": 19.626466180781662,
+    "trailing_pe": 22.195979899497488,
     "peg": 5.69,
-    "price_to_book": 4.822259955085721,
+    "price_to_book": 4.838692008544667,
     "eps_growth_next": 0.1309208542713567,
     "roe": 0.2245,
     "profit_margin": 0.26417,
     "debt_to_equity": 108.792,
-    "fcf_yield": 0.023253903492712585,
-    "dividend_yield": 0.020786006360745114,
+    "fcf_yield": 0.023174933931383472,
+    "dividend_yield": 0.020715417704324203,
     "payout_ratio": 0.45630002,
     "cash_payout": 0.3132441815259558,
     "dividend_cagr_5y": 0.0827026397980597,
@@ -1218,7 +1203,7 @@
     183.4,
     175.41,
     171.37,
-    176.08
+    176.68
    ]
   },
   {
@@ -1228,9 +1213,9 @@
    "sector": "Energy",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 0.46,
-   "day_change": -0.0416666278615585,
-   "week_change": -0.07999998331069946,
+   "price": 0.47,
+   "day_change": 0.021739109308372973,
+   "week_change": -0.04081634763179798,
    "industry": "Oil & Gas E&P",
    "ex_dividend_date": null,
    "lenses": {
@@ -1241,22 +1226,22 @@
    },
    "notes": {
     "trend": [
-     "\u221213.5% vs. the 200-day average ($0.53)",
-     "\u221224.7% vs. the 50-day average ($0.61)",
+     "\u221211.7% vs. the 200-day average ($0.53)",
+     "\u221222.4% vs. the 50-day average ($0.61)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +128.0% vs. +6.3% for the S&P/TSX Composite",
-     "40% of the way up its 52-week range ($0.24\u2013$0.79)"
+     "12-month return, leaving out the last month, +123.1% vs. +6.1% for the S&P/TSX Composite",
+     "42% of the way up its 52-week range ($0.24\u2013$0.79)"
     ],
     "garp": [
-     "PEG 0.43",
-     "Forward P/E 4.3: cheaper than 100% of the 13 other Energy stocks scored",
+     "PEG 0.41",
+     "Forward P/E 4.4: cheaper than 100% of the 13 other Energy stocks scored",
      "+32.5% expected EPS growth next year"
     ],
     "quality": [
      "Return on equity 28.2%",
      "Profit margin 17.7%",
      "Debt-to-equity 0.00",
-     "Free cash flow yield +16.7%",
+     "Free cash flow yield +16.3%",
      "A loss in at least one of the last 4 years"
     ],
     "dividend": [
@@ -1273,7 +1258,7 @@
    "adjusted": 6.36,
    "rating": "Hold",
    "borderline": false,
-   "score_change": -0.04,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -1281,11 +1266,11 @@
     },
     {
      "type": "caution",
-     "text": "Deep drawdown: 42% below its 52-week high"
+     "text": "Deep drawdown: 41% below its 52-week high"
     },
     {
      "type": "caution",
-     "text": "Small company (market value about $131M)"
+     "text": "Small company (market value about $134M)"
     }
    ],
    "triggers": [
@@ -1297,24 +1282,24 @@
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 0.6107999962568283,
-    "ma200": 0.5317499966919422,
+    "ma50": 0.6059999966621399,
+    "ma200": 0.5321999967098237,
     "low52": 0.23999999463558197,
     "high52": 0.7900000214576721,
-    "return_12m": 0.8400000333786011,
-    "return_12_1": 1.2799999713897705,
-    "volatility": 0.6974483599515008,
+    "return_12m": 0.807692369413096,
+    "return_12_1": 1.2307692484037416,
+    "volatility": 0.697681691993828,
     "beta": -0.472,
-    "market_cap": 131497600.08000001,
-    "forward_pe": 4.340032078497972,
-    "trailing_pe": 5.75,
-    "peg": 0.43,
-    "price_to_book": 1.231416519302695,
+    "market_cap": 134356243.56,
+    "forward_pe": 4.434380601943579,
+    "trailing_pe": 5.874999999999999,
+    "peg": 0.41,
+    "price_to_book": 1.258186443635362,
     "eps_growth_next": 0.324875,
     "roe": 0.28237,
     "profit_margin": 0.17712,
     "debt_to_equity": 0.275,
-    "fcf_yield": 0.16656226415292003,
+    "fcf_yield": 0.16301838619221962,
     "dividend_yield": null,
     "payout_ratio": 0.0,
     "cash_payout": null,
@@ -1397,7 +1382,7 @@
     0.59,
     0.51,
     0.48,
-    0.46
+    0.47
    ]
   },
   {
@@ -1407,28 +1392,28 @@
    "sector": "Financial Services",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 207.36,
-   "day_change": 0.007727055959941165,
-   "week_change": 0.026331456647221696,
+   "price": 208.5,
+   "day_change": 0.005497682225563905,
+   "week_change": 0.020557987692140012,
    "industry": "Banks - Diversified",
    "ex_dividend_date": "2026-12-29",
    "lenses": {
-    "trend": 5.3,
+    "trend": 5.5,
     "garp": 5.7,
     "quality": 6.8,
     "dividend": 6.7
    },
    "notes": {
     "trend": [
-     "\u22120.7% vs. the 200-day average ($208.81)",
-     "+0.0% vs. the 50-day average ($207.34)",
+     "\u22120.2% vs. the 200-day average ($208.93)",
+     "+0.5% vs. the 50-day average ($207.42)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, +15.5% vs. +6.3% for the S&P/TSX Composite",
-     "62% of the way up its 52-week range ($161.96\u2013$235.32)"
+     "12-month return, leaving out the last month, +14.4% vs. +6.1% for the S&P/TSX Composite",
+     "63% of the way up its 52-week range ($161.96\u2013$235.32)"
     ],
     "garp": [
      "PEG 2.28",
-     "Forward P/E 12.8: cheaper than 47% of the 15 other Financial Services stocks scored",
+     "Forward P/E 12.9: cheaper than 47% of the 15 other Financial Services stocks scored",
      "+29.0% expected EPS growth next year"
     ],
     "quality": [
@@ -1437,7 +1422,7 @@
      "EPS rose in 2 of the last 3 years"
     ],
     "dividend": [
-     "Yield 2.76%",
+     "Yield 2.74%",
      "+11.3% dividend growth per year over 5 years",
      "Payout ratio 41% of earnings",
      "6 straight calendar years of increases"
@@ -1449,40 +1434,40 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 6.0,
+   "composite": 6.06,
    "risk_penalty": 0,
-   "adjusted": 6.0,
+   "adjusted": 6.06,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.05,
+   "score_change": 0.06,
    "reasons": [],
    "triggers": [
-    "Needs 1.00 more points to reach Buy.",
-    "A move above the 200-day average ($208.81) would lift Trend.",
+    "Needs 0.94 more points to reach Buy.",
+    "A move above the 200-day average ($208.93) would lift Trend.",
     "Next earnings report: 2027-02-24."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 207.3377993774414,
-    "ma200": 208.80539916992188,
+    "ma50": 207.42139923095704,
+    "ma200": 208.9253491973877,
     "low52": 161.9600067138672,
     "high52": 235.32000732421875,
-    "return_12m": 0.18167315739117829,
-    "return_12_1": 0.1548324528747489,
-    "volatility": 0.20676852505820967,
+    "return_12m": 0.18398633034367373,
+    "return_12_1": 0.14366829594597985,
+    "volatility": 0.2068122026865596,
     "beta": 1.178,
-    "market_cap": 78727340206.08,
-    "forward_pe": 12.8378399294216,
-    "trailing_pe": 16.56230031948882,
+    "market_cap": 79160158338.0,
+    "forward_pe": 12.908418331811358,
+    "trailing_pe": 16.65335463258786,
     "peg": 2.28,
-    "price_to_book": 2.3863557898128755,
+    "price_to_book": 2.3994752226851106,
     "eps_growth_next": 0.2901158146964855,
     "roe": 0.14586,
     "profit_margin": 0.34048,
     "debt_to_equity": null,
     "fcf_yield": null,
-    "dividend_yield": 0.027584876543209874,
+    "dividend_yield": 0.027434052757793762,
     "payout_ratio": 0.4089,
     "cash_payout": null,
     "dividend_cagr_5y": 0.11283234784082463,
@@ -1564,7 +1549,7 @@
     206.93,
     206.47,
     205.79,
-    207.36
+    208.5
    ]
   },
   {
@@ -1574,28 +1559,28 @@
    "sector": "Industrials",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 123.75,
-   "day_change": 0.015342983169698066,
-   "week_change": 0.021798359973113524,
+   "price": 123.43,
+   "day_change": -0.002585856119791674,
+   "week_change": 0.010727133386265963,
    "industry": "Airlines",
    "ex_dividend_date": "2026-12-18",
    "lenses": {
-    "trend": 9.7,
+    "trend": 9.6,
     "garp": 3.5,
     "quality": 4.1,
     "dividend": 5.8
    },
    "notes": {
     "trend": [
-     "+38.8% vs. the 200-day average ($89.19)",
-     "+18.0% vs. the 50-day average ($104.83)",
+     "+38.1% vs. the 200-day average ($89.36)",
+     "+16.9% vs. the 50-day average ($105.59)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +30.6% vs. +6.3% for the S&P/TSX Composite",
-     "100% of the way up its 52-week range ($75.45\u2013$123.75)"
+     "12-month return, leaving out the last month, +29.1% vs. +6.1% for the S&P/TSX Composite",
+     "99% of the way up its 52-week range ($75.45\u2013$123.75)"
     ],
     "garp": [
      "PEG 3.49",
-     "Forward P/E 24.9: cheaper than 23% of the 13 other Industrials stocks scored",
+     "Forward P/E 24.8: cheaper than 23% of the 13 other Industrials stocks scored",
      "+32.0% expected EPS growth next year"
     ],
     "quality": [
@@ -1606,7 +1591,7 @@
      "EPS rose in 1 of the last 3 years"
     ],
     "dividend": [
-     "Yield 1.24%",
+     "Yield 1.25%",
      "+8.2% dividend growth per year over 5 years",
      "Payout ratio 40% of earnings",
      "5 straight calendar years of increases"
@@ -1618,41 +1603,41 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 5.85,
+   "composite": 5.83,
    "risk_penalty": 0,
-   "adjusted": 5.85,
+   "adjusted": 5.83,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.02,
+   "score_change": -0.02,
    "reasons": [],
    "triggers": [
-    "Needs 1.15 more points to reach Buy.",
-    "A move below the 200-day average ($89.19) would cut Trend.",
-    "Forward P/E falling below 20 (now 24.9) would lift GARP.",
+    "Needs 1.17 more points to reach Buy.",
+    "A move below the 200-day average ($89.36) would cut Trend.",
+    "Forward P/E falling below 20 (now 24.8) would lift GARP.",
     "Next earnings report: 2027-03-02."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 104.83480010986328,
-    "ma200": 89.18584976196288,
+    "ma50": 105.58840011596679,
+    "ma200": 89.36039978027344,
     "low52": 75.44999694824219,
     "high52": 123.75,
-    "return_12m": 0.4732142857142858,
-    "return_12_1": 0.30619049072265625,
-    "volatility": 0.32520249504797843,
+    "return_12m": 0.4461628882465756,
+    "return_12_1": 0.29091976889236126,
+    "volatility": 0.32517292569150735,
     "beta": 0.979,
-    "market_cap": 1822044015.0,
-    "forward_pe": 24.86737400530504,
-    "trailing_pe": 32.824933687002655,
+    "market_cap": 1817332466.8400002,
+    "forward_pe": 24.803070492725666,
+    "trailing_pe": 32.74005305039788,
     "peg": 3.49,
-    "price_to_book": 2.453604568165596,
+    "price_to_book": 2.447259893726703,
     "eps_growth_next": 0.32000000000000006,
     "roe": 0.076859996,
     "profit_margin": 0.05156,
     "debt_to_equity": 119.89,
-    "fcf_yield": 0.06521521929315192,
-    "dividend_yield": 0.012444444444444445,
+    "fcf_yield": 0.06538429383073442,
+    "dividend_yield": 0.012476707445515677,
     "payout_ratio": 0.3992,
     "cash_payout": 0.08020631595330739,
     "dividend_cagr_5y": 0.0816767036783399,
@@ -1734,7 +1719,7 @@
     115.31,
     123.39,
     121.82,
-    123.75
+    123.43
    ]
   },
   {
@@ -1744,24 +1729,24 @@
    "sector": "Utilities",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 8.37,
-   "day_change": 0.0,
-   "week_change": 0.014545440673828125,
+   "price": 8.42,
+   "day_change": 0.005973738520729244,
+   "week_change": 0.01690825456977607,
    "industry": "Utilities - Diversified",
    "ex_dividend_date": "2026-12-31",
    "lenses": {
-    "trend": 5.5,
+    "trend": 5.7,
     "garp": 10.0,
     "quality": 2.6,
     "dividend": 3.0
    },
    "notes": {
     "trend": [
-     "+3.2% vs. the 200-day average ($8.11)",
-     "+4.8% vs. the 50-day average ($7.98)",
+     "+3.9% vs. the 200-day average ($8.11)",
+     "+5.2% vs. the 50-day average ($8.00)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u22125.2% vs. +6.3% for the S&P/TSX Composite",
-     "53% of the way up its 52-week range ($7.06\u2013$9.54)"
+     "12-month return, leaving out the last month, \u22123.1% vs. +6.1% for the S&P/TSX Composite",
+     "55% of the way up its 52-week range ($7.06\u2013$9.54)"
     ],
     "garp": [
      "PEG 0.11",
@@ -1775,7 +1760,7 @@
      "A loss in at least one of the last 4 years"
     ],
     "dividend": [
-     "Yield 4.34%",
+     "Yield 4.31%",
      "\u221215.0% dividend growth per year over 5 years",
      "Dividends use 41% of operating cash flow",
      "0 straight calendar years of increases"
@@ -1787,40 +1772,40 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 5.75,
+   "composite": 5.81,
    "risk_penalty": 0,
-   "adjusted": 5.75,
+   "adjusted": 5.81,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.03,
+   "score_change": 0.06,
    "reasons": [],
    "triggers": [
-    "Needs 1.25 more points to reach Buy.",
+    "Needs 1.19 more points to reach Buy.",
     "A move below the 200-day average ($8.11) would cut Trend.",
     "Next earnings report: 2027-03-05."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 7.983199968338012,
-    "ma200": 8.107549982070923,
+    "ma50": 8.003999967575073,
+    "ma200": 8.106999983787537,
     "low52": 7.059999942779541,
     "high52": 9.539999961853027,
-    "return_12m": -0.019906332207647703,
-    "return_12_1": -0.05152219933825719,
-    "volatility": 0.22990405176334922,
+    "return_12m": -0.009411755730124094,
+    "return_12_1": -0.030588262221392437,
+    "volatility": 0.22995433849925195,
     "beta": 0.899,
-    "market_cap": 6444611653.499999,
-    "forward_pe": 14.652283970716438,
-    "trailing_pe": 26.156249999999996,
+    "market_cap": 6483109931.0,
+    "forward_pe": 14.73981254879718,
+    "trailing_pe": 26.3125,
     "peg": 0.11,
-    "price_to_book": 1.0270738885790487,
+    "price_to_book": 1.0332093359421255,
     "eps_growth_next": 0.7851312500000001,
     "roe": 0.02174,
     "profit_margin": 0.06538,
     "debt_to_equity": 130.722,
-    "fcf_yield": -0.028176640232679,
-    "dividend_yield": 0.043369175627240145,
+    "fcf_yield": -0.028009320516332918,
+    "dividend_yield": 0.04311163895486936,
     "payout_ratio": 1.1290001,
     "cash_payout": 0.40749013210426555,
     "dividend_cagr_5y": -0.15018470228637237,
@@ -1902,7 +1887,176 @@
     8.36,
     8.23,
     8.28,
-    8.37
+    8.42
+   ]
+  },
+  {
+   "symbol": "HR-UN.TO",
+   "name": "H&R Real Estate Investment Trust",
+   "held": false,
+   "sector": "Real Estate",
+   "currency": "CAD",
+   "financial_currency": "CAD",
+   "price": 10.05,
+   "day_change": 0.027607409523072057,
+   "week_change": 0.04796663512282007,
+   "industry": "REIT - Diversified",
+   "ex_dividend_date": "2026-12-31",
+   "lenses": {
+    "trend": 4.5,
+    "garp": 5.7,
+    "quality": 10.0,
+    "dividend": 1.6
+   },
+   "notes": {
+    "trend": [
+     "\u22121.2% vs. the 200-day average ($10.18)",
+     "+4.7% vs. the 50-day average ($9.60)",
+     "50-day average below the 200-day",
+     "12-month return, leaving out the last month, \u22128.1% vs. +6.1% for the S&P/TSX Composite",
+     "41% of the way up its 52-week range ($9.12\u2013$11.39)"
+    ],
+    "garp": [
+     "Price-to-book 0.72 (REIT: book value tracks property value)",
+     "\u221224.2% revenue growth, latest quarter vs. a year ago"
+    ],
+    "quality": [
+     "Operating margin 62.3%",
+     "Debt-to-equity 0.67 (REIT scale)"
+    ],
+    "dividend": [
+     "Yield 5.97%",
+     "+4.1% dividend growth per year over 5 years",
+     "0 straight calendar years of increases"
+    ]
+   },
+   "weights": {
+    "trend": 0.3,
+    "garp": 0.3,
+    "quality": 0.25,
+    "dividend": 0.15
+   },
+   "composite": 5.8,
+   "risk_penalty": 0,
+   "adjusted": 5.8,
+   "rating": "Don't buy",
+   "borderline": false,
+   "score_change": 0.27,
+   "reasons": [
+    {
+     "type": "move",
+     "text": "Score up 0.27 since the last update"
+    }
+   ],
+   "triggers": [
+    "Needs 1.20 more points to reach Buy.",
+    "A move above the 200-day average ($10.18) would lift Trend.",
+    "Next earnings report: 2027-02-11."
+   ],
+   "rating_kept": false,
+   "reit": true,
+   "metrics": {
+    "ma50": 9.602200050354003,
+    "ma200": 10.175400018692017,
+    "low52": 9.119999885559082,
+    "high52": 11.390000343322754,
+    "return_12m": -0.01663405791117145,
+    "return_12_1": -0.0812132976535973,
+    "volatility": 0.20315479408698034,
+    "beta": 0.985,
+    "market_cap": 2659601247.0,
+    "forward_pe": 8.10483870967742,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_book": 0.7245854361932229,
+    "eps_growth_next": null,
+    "roe": -0.18329,
+    "profit_margin": -0.97976995,
+    "debt_to_equity": 67.121,
+    "fcf_yield": 0.16624225624000094,
+    "dividend_yield": 0.059701492537313425,
+    "payout_ratio": 2.5863001,
+    "cash_payout": 0.6095471799517835,
+    "dividend_cagr_5y": 0.04068981542677541,
+    "dividend_years_raised": 0,
+    "target_price": 10.92857,
+    "analyst_rating": "buy",
+    "analyst_count": 7.0
+   },
+   "next_earnings": "2027-02-11",
+   "news": [
+    {
+     "title": "Why H&R Real Estate Investment Trust (TSX:HR.UN) Is Getting Attention Today",
+     "url": "https://finance.yahoo.com/real-estate/articles/why-h-r-real-estate-001545475.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-12T00:15:45Z"
+    },
+    {
+     "title": "TPG picked up Downtown Houston\u2019s Hess Tower for $224M in March trade",
+     "url": "https://finance.yahoo.com/real-estate/articles/tpg-picked-downtown-houston-hess-140000897.html",
+     "source": "The Real Deal",
+     "published": "2026-12-11T14:00:00Z"
+    },
+    {
+     "title": "H&R REIT (TSX:HR.UN) Stock May Be 27% Undervalued Despite Farm Bill Uncertainty",
+     "url": "https://finance.yahoo.com/real-estate/articles/h-r-reit-tsx-hr-011410975.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-05T01:14:10Z"
+    }
+   ],
+   "chart": [
+    10.3,
+    11.0,
+    10.93,
+    10.74,
+    10.75,
+    10.84,
+    10.45,
+    10.56,
+    10.43,
+    10.41,
+    10.07,
+    9.86,
+    9.78,
+    9.91,
+    10.31,
+    10.51,
+    10.61,
+    10.58,
+    10.69,
+    10.32,
+    10.3,
+    10.36,
+    10.28,
+    11.05,
+    11.14,
+    11.11,
+    11.2,
+    11.0,
+    11.11,
+    11.18,
+    11.02,
+    11.04,
+    10.35,
+    10.15,
+    9.97,
+    9.82,
+    9.69,
+    9.31,
+    9.53,
+    9.19,
+    9.57,
+    9.87,
+    9.81,
+    9.37,
+    9.54,
+    9.75,
+    9.36,
+    9.68,
+    9.58,
+    9.59,
+    9.65,
+    10.05
    ]
   },
   {
@@ -1912,27 +2066,27 @@
    "sector": "Financial Services",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 262.02,
-   "day_change": 0.008933294946444459,
-   "week_change": 0.019096899933293665,
+   "price": 262.39,
+   "day_change": 0.0014122038404722481,
+   "week_change": 0.018318007430953465,
    "industry": "Banks - Diversified",
    "ex_dividend_date": "2027-01-26",
    "lenses": {
-    "trend": 5.1,
-    "garp": 4.3,
+    "trend": 5.2,
+    "garp": 4.2,
     "quality": 7.7,
     "dividend": 6.1
    },
    "notes": {
     "trend": [
-     "\u22123.1% vs. the 200-day average ($270.54)",
-     "\u22124.5% vs. the 50-day average ($274.47)",
+     "\u22123.1% vs. the 200-day average ($270.73)",
+     "\u22124.3% vs. the 50-day average ($274.14)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +15.5% vs. +6.3% for the S&P/TSX Composite",
+     "12-month return, leaving out the last month, +15.3% vs. +6.1% for the S&P/TSX Composite",
      "50% of the way up its 52-week range ($218.50\u2013$305.74)"
     ],
     "garp": [
-     "PEG 2.03",
+     "PEG 2.05",
      "Forward P/E 14.7: cheaper than 27% of the 15 other Financial Services stocks scored",
      "+12.6% expected EPS growth next year"
     ],
@@ -1942,7 +2096,7 @@
      "EPS rose in 3 of the last 3 years"
     ],
     "dividend": [
-     "Yield 2.89%",
+     "Yield 2.88%",
      "+9.5% dividend growth per year over 5 years",
      "Payout ratio 42% of earnings",
      "5 straight calendar years of increases"
@@ -1959,41 +2113,36 @@
    "adjusted": 5.66,
    "rating": "Hold",
    "borderline": false,
-   "score_change": -0.33,
-   "reasons": [
-    {
-     "type": "caution",
-     "text": "Score down 0.33 since the last update"
-    }
-   ],
+   "score_change": 0.0,
+   "reasons": [],
    "triggers": [
     "Needs 2.34 more points to reach Buy more.",
     "Drops to Sell if it loses 0.67 points.",
-    "A move above the 200-day average ($270.54) would lift Trend.",
+    "A move above the 200-day average ($270.73) would lift Trend.",
     "Next earnings report: 2027-02-25."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 274.46940246582034,
-    "ma200": 270.5419006347656,
+    "ma50": 274.1370025634766,
+    "ma200": 270.73290069580077,
     "low52": 218.5,
     "high52": 305.739990234375,
-    "return_12m": 0.11950431786889903,
-    "return_12_1": 0.15483873112853552,
-    "volatility": 0.16473498222975116,
+    "return_12m": 0.12204407868301881,
+    "return_12_1": 0.15304685743338897,
+    "volatility": 0.1647297730538106,
     "beta": 0.931,
-    "market_cap": 360509838636.42,
-    "forward_pe": 14.675291943207592,
-    "trailing_pe": 16.520807061790666,
-    "peg": 2.03,
-    "price_to_book": 2.708889026735314,
+    "market_cap": 361018916723.19,
+    "forward_pe": 14.69601501022151,
+    "trailing_pe": 16.544136191677175,
+    "peg": 2.05,
+    "price_to_book": 2.712714265037322,
     "eps_growth_next": 0.1257566204287517,
     "roe": 0.162,
     "profit_margin": 0.33825,
     "debt_to_equity": null,
     "fcf_yield": null,
-    "dividend_yield": 0.028852759331348753,
+    "dividend_yield": 0.028812073630854834,
     "payout_ratio": 0.42029998,
     "cash_payout": null,
     "dividend_cagr_5y": 0.09497709143447408,
@@ -2075,7 +2224,343 @@
     269.48,
     262.36,
     258.03,
-    262.02
+    262.39
+   ]
+  },
+  {
+   "symbol": "SAP.TO",
+   "name": "Saputo Inc.",
+   "held": false,
+   "sector": "Consumer Defensive",
+   "currency": "CAD",
+   "financial_currency": "CAD",
+   "price": 43.36,
+   "day_change": 0.007669110862570161,
+   "week_change": -0.01722571033391307,
+   "industry": "Packaged Foods",
+   "ex_dividend_date": "2026-12-01",
+   "lenses": {
+    "trend": 7.3,
+    "garp": 5.8,
+    "quality": 4.1,
+    "dividend": 4.4
+   },
+   "notes": {
+    "trend": [
+     "+4.1% vs. the 200-day average ($41.66)",
+     "\u22120.3% vs. the 50-day average ($43.48)",
+     "50-day average above the 200-day",
+     "12-month return, leaving out the last month, +11.4% vs. +6.1% for the S&P/TSX Composite",
+     "65% of the way up its 52-week range ($37.83\u2013$46.35)"
+    ],
+    "garp": [
+     "PEG 2.49",
+     "Forward P/E 18.5: cheaper than 60% of the 5 other Consumer Defensive stocks scored",
+     "+30.9% expected EPS growth next year"
+    ],
+    "quality": [
+     "Return on equity 10.8%",
+     "Profit margin 3.3%",
+     "Debt-to-equity 0.44",
+     "Free cash flow yield +1.2%",
+     "A loss in at least one of the last 4 years"
+    ],
+    "dividend": [
+     "Yield 1.94%",
+     "+2.9% dividend growth per year over 5 years",
+     "Payout ratio 45% of earnings",
+     "5 straight calendar years of increases"
+    ]
+   },
+   "weights": {
+    "trend": 0.3,
+    "garp": 0.3,
+    "quality": 0.25,
+    "dividend": 0.15
+   },
+   "composite": 5.62,
+   "risk_penalty": 0,
+   "adjusted": 5.62,
+   "rating": "Don't buy",
+   "borderline": false,
+   "score_change": 0.12,
+   "reasons": [],
+   "triggers": [
+    "Needs 1.38 more points to reach Buy.",
+    "A move below the 200-day average ($41.66) would cut Trend.",
+    "Next earnings report: 2027-02-04."
+   ],
+   "rating_kept": false,
+   "reit": false,
+   "metrics": {
+    "ma50": 43.47679977416992,
+    "ma200": 41.66109987258911,
+    "low52": 37.83000183105469,
+    "high52": 46.349998474121094,
+    "return_12m": 0.06196420930289048,
+    "return_12_1": 0.11437663383579322,
+    "volatility": 0.24464897496507096,
+    "beta": 0.095,
+    "market_cap": 17028853623.039999,
+    "forward_pe": 18.498293515358363,
+    "trailing_pe": 24.223463687150836,
+    "peg": 2.49,
+    "price_to_book": 2.408888888888889,
+    "eps_growth_next": 0.30949720670391057,
+    "roe": 0.108009994,
+    "profit_margin": 0.03281,
+    "debt_to_equity": 43.614,
+    "fcf_yield": 0.011979667246889038,
+    "dividend_yield": 0.019372693726937267,
+    "payout_ratio": 0.4525,
+    "cash_payout": 0.15837482267115283,
+    "dividend_cagr_5y": 0.029226834289432846,
+    "dividend_years_raised": 5,
+    "target_price": 48.72727,
+    "analyst_rating": "none",
+    "analyst_count": 11.0
+   },
+   "next_earnings": "2027-02-04",
+   "news": [
+    {
+     "title": "Does Saputo (TSX:SAP) Still Trade Below Fair Value After Q2?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/does-saputo-tsx-sap-still-021448391.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-05T02:14:48Z"
+    },
+    {
+     "title": "Saputo invests $600M to expand high-protein dairy",
+     "url": "https://www.fooddive.com/news/saputo-600m-manufacturing-protein-whey-cottage-cheese/875475/",
+     "source": "Food Dive",
+     "published": "2026-11-23T15:57:00Z"
+    },
+    {
+     "title": "Saputo seeks profit boost with bet on cultured dairy, drinks",
+     "url": "https://www.just-food.com/news/saputo-cultured-dairy-functional-drinks-investment/",
+     "source": "Just Food",
+     "published": "2026-11-23T12:01:32Z"
+    }
+   ],
+   "chart": [
+    41.2,
+    40.78,
+    41.49,
+    41.99,
+    41.08,
+    42.74,
+    42.38,
+    42.02,
+    43.54,
+    42.89,
+    42.48,
+    42.55,
+    42.5,
+    43.65,
+    45.06,
+    38.28,
+    40.05,
+    40.98,
+    41.25,
+    39.67,
+    41.61,
+    42.24,
+    42.84,
+    42.01,
+    41.31,
+    42.44,
+    41.26,
+    41.53,
+    42.59,
+    39.95,
+    39.43,
+    40.57,
+    42.68,
+    41.26,
+    40.43,
+    40.13,
+    39.39,
+    39.82,
+    40.56,
+    38.69,
+    38.77,
+    39.99,
+    40.48,
+    40.32,
+    43.99,
+    45.48,
+    45.03,
+    44.75,
+    45.19,
+    44.83,
+    43.85,
+    43.36
+   ]
+  },
+  {
+   "symbol": "POW.TO",
+   "name": "Power Corporation of Canada",
+   "held": false,
+   "sector": "Financial Services",
+   "currency": "CAD",
+   "financial_currency": "CAD",
+   "price": 97.06,
+   "day_change": 0.011779393826990336,
+   "week_change": 0.025028989925879985,
+   "industry": "Insurance - Life",
+   "ex_dividend_date": "2026-09-29",
+   "lenses": {
+    "trend": 9.5,
+    "garp": 3.9,
+    "quality": 3.4,
+    "dividend": 5.0
+   },
+   "notes": {
+    "trend": [
+     "+11.7% vs. the 200-day average ($86.90)",
+     "+2.9% vs. the 50-day average ($94.35)",
+     "50-day average above the 200-day",
+     "12-month return, leaving out the last month, +28.0% vs. +6.1% for the S&P/TSX Composite",
+     "97% of the way up its 52-week range ($63.44\u2013$98.05)"
+    ],
+    "garp": [
+     "PEG 16.22",
+     "Forward P/E 13.8: cheaper than 33% of the 15 other Financial Services stocks scored",
+     "+53.5% expected EPS growth next year"
+    ],
+    "quality": [
+     "Return on equity 11.2%",
+     "Profit margin 7.3%",
+     "EPS rose in 2 of the last 3 years"
+    ],
+    "dividend": [
+     "Yield 2.75%",
+     "+7.9% dividend growth per year over 5 years",
+     "Payout ratio 57% of earnings",
+     "4 straight calendar years of increases"
+    ]
+   },
+   "weights": {
+    "trend": 0.3,
+    "garp": 0.3,
+    "quality": 0.25,
+    "dividend": 0.15
+   },
+   "composite": 5.62,
+   "risk_penalty": 0,
+   "adjusted": 5.62,
+   "rating": "Don't buy",
+   "borderline": false,
+   "score_change": 0.12,
+   "reasons": [],
+   "triggers": [
+    "Needs 1.38 more points to reach Buy.",
+    "A move below the 200-day average ($86.90) would cut Trend.",
+    "Next earnings report: 2027-03-17."
+   ],
+   "rating_kept": false,
+   "reit": false,
+   "metrics": {
+    "ma50": 94.35420013427735,
+    "ma200": 86.89954990386963,
+    "low52": 63.439998626708984,
+    "high52": 98.05000305175781,
+    "return_12m": 0.32126325576158976,
+    "return_12_1": 0.2800163347561506,
+    "volatility": 0.2200236757581871,
+    "beta": 0.942,
+    "market_cap": 55252913991.82,
+    "forward_pe": 13.83717018037078,
+    "trailing_pe": 21.23851203501094,
+    "peg": 16.22,
+    "price_to_book": 2.5367205059850506,
+    "eps_growth_next": 0.5348884026258203,
+    "roe": 0.1118,
+    "profit_margin": 0.07287,
+    "debt_to_equity": 48.995,
+    "fcf_yield": -0.6704035559370479,
+    "dividend_yield": 0.02750875746960643,
+    "payout_ratio": 0.5722,
+    "cash_payout": 0.5355669280963472,
+    "dividend_cagr_5y": 0.07868128406993935,
+    "dividend_years_raised": 4,
+    "target_price": 105.5,
+    "analyst_rating": "none",
+    "analyst_count": 10.0
+   },
+   "next_earnings": "2027-03-17",
+   "news": [
+    {
+     "title": "Power Corporation Of Canada (TSX:POW) Stock May Be Near Fair Value On Expanded Buybacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/power-corporation-canada-tsx-pow-231752068.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-21T23:17:52Z"
+    },
+    {
+     "title": "Power Sustainable raises $730 million for second energy infrastructure fund",
+     "url": "https://financialpost.com/energy/renewables/power-sustainable-raises-730-million-second-energy-infrastructure-fund/",
+     "source": "Financial Post",
+     "published": "2026-12-14T20:40:03Z"
+    },
+    {
+     "title": "Top 3 Canadian Dividend Stocks To Watch In November 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-canadian-dividend-stocks-011059598.html",
+     "source": "Simply Wall St.",
+     "published": "2026-11-22T01:10:59Z"
+    }
+   ],
+   "chart": [
+    71.93,
+    72.41,
+    72.19,
+    69.97,
+    68.67,
+    64.5,
+    64.66,
+    65.99,
+    68.52,
+    65.95,
+    66.25,
+    64.88,
+    66.19,
+    68.4,
+    70.07,
+    73.36,
+    73.04,
+    76.21,
+    79.4,
+    79.76,
+    81.5,
+    83.33,
+    83.97,
+    86.62,
+    89.02,
+    86.47,
+    89.74,
+    91.04,
+    91.87,
+    92.9,
+    95.8,
+    93.49,
+    95.0,
+    91.39,
+    92.27,
+    95.28,
+    94.37,
+    94.56,
+    94.28,
+    89.95,
+    89.01,
+    92.59,
+    92.42,
+    96.6,
+    91.36,
+    93.9,
+    90.48,
+    93.73,
+    95.79,
+    91.72,
+    94.33,
+    97.06
    ]
   },
   {
@@ -2085,23 +2570,23 @@
    "sector": "Industrials",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 350.6,
-   "day_change": 0.015201968748268513,
-   "week_change": 0.019897591760467126,
+   "price": 350.78,
+   "day_change": 0.0005133846909519679,
+   "week_change": -0.012638248017628695,
    "industry": "Aerospace & Defense",
    "ex_dividend_date": "2014-12-10",
    "lenses": {
-    "trend": 9.0,
+    "trend": 8.9,
     "garp": 5.4,
     "quality": 5.1,
     "dividend": null
    },
    "notes": {
     "trend": [
-     "+13.6% vs. the 200-day average ($308.76)",
-     "+6.3% vs. the 50-day average ($329.94)",
+     "+13.4% vs. the 200-day average ($309.23)",
+     "+6.1% vs. the 50-day average ($330.65)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +21.9% vs. +6.3% for the S&P/TSX Composite",
+     "12-month return, leaving out the last month, +19.4% vs. +6.1% for the S&P/TSX Composite",
      "83% of the way up its 52-week range ($228.04\u2013$375.57)"
     ],
     "garp": [
@@ -2123,12 +2608,12 @@
     "garp": 0.3529,
     "quality": 0.2941
    },
-   "composite": 6.58,
+   "composite": 6.55,
    "risk_penalty": 1.0,
-   "adjusted": 5.58,
+   "adjusted": 5.55,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.07,
+   "score_change": -0.03,
    "reasons": [
     {
      "type": "caution",
@@ -2140,32 +2625,32 @@
     }
    ],
    "triggers": [
-    "Needs 1.42 more points to reach Buy.",
-    "A move below the 200-day average ($308.76) would cut Trend.",
+    "Needs 1.45 more points to reach Buy.",
+    "A move below the 200-day average ($309.23) would cut Trend.",
     "Forward P/E falling below 20 (now 24.6) would lift GARP.",
     "Next earnings report: 2027-02-11."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 329.9360015869141,
-    "ma200": 308.76130043029787,
+    "ma50": 330.65380126953124,
+    "ma200": 309.23010047912595,
     "low52": 228.0399932861328,
     "high52": 375.57000732421875,
-    "return_12m": 0.4493593011562744,
-    "return_12_1": 0.21930557936784578,
-    "volatility": 0.5044083775337479,
+    "return_12m": 0.46408449493273696,
+    "return_12_1": 0.19433197658607915,
+    "volatility": 0.5039755671567924,
     "beta": 2.146,
-    "market_cap": 4234426544.2000003,
-    "forward_pe": 24.620786516853933,
-    "trailing_pe": 26.783804430863256,
+    "market_cap": 4236600522.4599996,
+    "forward_pe": 24.63342696629213,
+    "trailing_pe": 26.797555385790677,
     "peg": 1.17,
     "price_to_book": null,
     "eps_growth_next": 0.08785332314744076,
     "roe": null,
     "profit_margin": 0.098000005,
     "debt_to_equity": null,
-    "fcf_yield": 0.24976818300193573,
+    "fcf_yield": 0.2496400164219131,
     "dividend_yield": null,
     "payout_ratio": 0.0,
     "cash_payout": null,
@@ -2248,851 +2733,7 @@
     332.7,
     349.23,
     360.52,
-    350.6
-   ]
-  },
-  {
-   "symbol": "HR-UN.TO",
-   "name": "H&R Real Estate Investment Trust",
-   "held": false,
-   "sector": "Real Estate",
-   "currency": "CAD",
-   "financial_currency": "CAD",
-   "price": 9.78,
-   "day_change": 0.0030768956893529875,
-   "week_change": 0.02408372121913338,
-   "industry": "REIT - Diversified",
-   "ex_dividend_date": "2026-12-31",
-   "lenses": {
-    "trend": 3.6,
-    "garp": 5.7,
-    "quality": 10.0,
-    "dividend": 1.6
-   },
-   "notes": {
-    "trend": [
-     "\u22123.9% vs. the 200-day average ($10.18)",
-     "+1.9% vs. the 50-day average ($9.60)",
-     "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u22128.8% vs. +6.3% for the S&P/TSX Composite",
-     "29% of the way up its 52-week range ($9.12\u2013$11.39)"
-    ],
-    "garp": [
-     "Price-to-book 0.71 (REIT: book value tracks property value)",
-     "\u221224.2% revenue growth, latest quarter vs. a year ago"
-    ],
-    "quality": [
-     "Operating margin 62.3%",
-     "Debt-to-equity 0.67 (REIT scale)"
-    ],
-    "dividend": [
-     "Yield 6.13%",
-     "+4.1% dividend growth per year over 5 years",
-     "0 straight calendar years of increases"
-    ]
-   },
-   "weights": {
-    "trend": 0.3,
-    "garp": 0.3,
-    "quality": 0.25,
-    "dividend": 0.15
-   },
-   "composite": 5.53,
-   "risk_penalty": 0,
-   "adjusted": 5.53,
-   "rating": "Don't buy",
-   "borderline": false,
-   "score_change": 0.03,
-   "reasons": [],
-   "triggers": [
-    "Needs 1.47 more points to reach Buy.",
-    "A move above the 200-day average ($10.18) would lift Trend.",
-    "Next earnings report: 2027-02-11."
-   ],
-   "rating_kept": false,
-   "reit": true,
-   "metrics": {
-    "ma50": 9.598200054168702,
-    "ma200": 10.175900015830994,
-    "low52": 9.119999885559082,
-    "high52": 11.390000343322754,
-    "return_12m": -0.04305288870462387,
-    "return_12_1": -0.08806267599699791,
-    "volatility": 0.20207436806506043,
-    "beta": 0.985,
-    "market_cap": 2588149273.2,
-    "forward_pe": 7.887096774193548,
-    "trailing_pe": null,
-    "peg": null,
-    "price_to_book": 0.7051189617880317,
-    "eps_growth_next": null,
-    "roe": -0.18329,
-    "profit_margin": -0.97976995,
-    "debt_to_equity": 67.121,
-    "fcf_yield": 0.17083176638159606,
-    "dividend_yield": 0.06134969325153374,
-    "payout_ratio": 2.5863001,
-    "cash_payout": 0.6095471799517835,
-    "dividend_cagr_5y": 0.04068981542677541,
-    "dividend_years_raised": 0,
-    "target_price": 10.92857,
-    "analyst_rating": "buy",
-    "analyst_count": 7.0
-   },
-   "next_earnings": "2027-02-11",
-   "news": [
-    {
-     "title": "Why H&R Real Estate Investment Trust (TSX:HR.UN) Is Getting Attention Today",
-     "url": "https://finance.yahoo.com/real-estate/articles/why-h-r-real-estate-001545475.html",
-     "source": "Simply Wall St.",
-     "published": "2026-12-12T00:15:45Z"
-    },
-    {
-     "title": "TPG picked up Downtown Houston\u2019s Hess Tower for $224M in March trade",
-     "url": "https://finance.yahoo.com/real-estate/articles/tpg-picked-downtown-houston-hess-140000897.html",
-     "source": "The Real Deal",
-     "published": "2026-12-11T14:00:00Z"
-    },
-    {
-     "title": "H&R REIT (TSX:HR.UN) Stock May Be 27% Undervalued Despite Farm Bill Uncertainty",
-     "url": "https://finance.yahoo.com/real-estate/articles/h-r-reit-tsx-hr-011410975.html",
-     "source": "Simply Wall St.",
-     "published": "2026-12-05T01:14:10Z"
-    }
-   ],
-   "chart": [
-    10.3,
-    11.0,
-    10.93,
-    10.74,
-    10.75,
-    10.84,
-    10.45,
-    10.56,
-    10.43,
-    10.41,
-    10.07,
-    9.86,
-    9.78,
-    9.91,
-    10.31,
-    10.51,
-    10.61,
-    10.58,
-    10.69,
-    10.32,
-    10.3,
-    10.36,
-    10.28,
-    11.05,
-    11.14,
-    11.11,
-    11.2,
-    11.0,
-    11.11,
-    11.18,
-    11.02,
-    11.04,
-    10.35,
-    10.15,
-    9.97,
-    9.82,
-    9.69,
-    9.31,
-    9.53,
-    9.19,
-    9.57,
-    9.87,
-    9.81,
-    9.37,
-    9.54,
-    9.75,
-    9.36,
-    9.68,
-    9.58,
-    9.59,
-    9.65,
-    9.78
-   ]
-  },
-  {
-   "symbol": "SAP.TO",
-   "name": "Saputo Inc.",
-   "held": false,
-   "sector": "Consumer Defensive",
-   "currency": "CAD",
-   "financial_currency": "CAD",
-   "price": 43.03,
-   "day_change": -0.017579919433243996,
-   "week_change": -0.038005830099198334,
-   "industry": "Packaged Foods",
-   "ex_dividend_date": "2026-12-01",
-   "lenses": {
-    "trend": 6.9,
-    "garp": 5.8,
-    "quality": 4.1,
-    "dividend": 4.4
-   },
-   "notes": {
-    "trend": [
-     "+3.3% vs. the 200-day average ($41.65)",
-     "\u22120.9% vs. the 50-day average ($43.41)",
-     "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +8.8% vs. +6.3% for the S&P/TSX Composite",
-     "61% of the way up its 52-week range ($37.83\u2013$46.35)"
-    ],
-    "garp": [
-     "PEG 2.49",
-     "Forward P/E 18.4: cheaper than 60% of the 5 other Consumer Defensive stocks scored",
-     "+30.9% expected EPS growth next year"
-    ],
-    "quality": [
-     "Return on equity 10.8%",
-     "Profit margin 3.3%",
-     "Debt-to-equity 0.44",
-     "Free cash flow yield +1.2%",
-     "A loss in at least one of the last 4 years"
-    ],
-    "dividend": [
-     "Yield 1.95%",
-     "+2.9% dividend growth per year over 5 years",
-     "Payout ratio 45% of earnings",
-     "5 straight calendar years of increases"
-    ]
-   },
-   "weights": {
-    "trend": 0.3,
-    "garp": 0.3,
-    "quality": 0.25,
-    "dividend": 0.15
-   },
-   "composite": 5.5,
-   "risk_penalty": 0,
-   "adjusted": 5.5,
-   "rating": "Don't buy",
-   "borderline": false,
-   "score_change": -0.26,
-   "reasons": [
-    {
-     "type": "caution",
-     "text": "Score down 0.26 since the last update"
-    }
-   ],
-   "triggers": [
-    "Needs 1.50 more points to reach Buy.",
-    "A move below the 200-day average ($41.65) would cut Trend.",
-    "Next earnings report: 2027-02-04."
-   ],
-   "rating_kept": false,
-   "reit": false,
-   "metrics": {
-    "ma50": 43.4071997833252,
-    "ma200": 41.654699878692625,
-    "low52": 37.83000183105469,
-    "high52": 46.349998474121094,
-    "return_12m": 0.04264594867970528,
-    "return_12_1": 0.08771502039573575,
-    "volatility": 0.2447774733473164,
-    "beta": 0.095,
-    "market_cap": 16899252107.92,
-    "forward_pe": 18.35750853242321,
-    "trailing_pe": 24.039106145251395,
-    "peg": 2.49,
-    "price_to_book": 2.3905555555555558,
-    "eps_growth_next": 0.30949720670391057,
-    "roe": 0.108009994,
-    "profit_margin": 0.03281,
-    "debt_to_equity": 43.614,
-    "fcf_yield": 0.012071540130725276,
-    "dividend_yield": 0.01952126423425517,
-    "payout_ratio": 0.4525,
-    "cash_payout": 0.15837482267115283,
-    "dividend_cagr_5y": 0.029226834289432846,
-    "dividend_years_raised": 5,
-    "target_price": 48.72727,
-    "analyst_rating": "none",
-    "analyst_count": 11.0
-   },
-   "next_earnings": "2027-02-04",
-   "news": [
-    {
-     "title": "Does Saputo (TSX:SAP) Still Trade Below Fair Value After Q2?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/does-saputo-tsx-sap-still-021448391.html",
-     "source": "Simply Wall St.",
-     "published": "2026-12-05T02:14:48Z"
-    },
-    {
-     "title": "Saputo invests $600M to expand high-protein dairy",
-     "url": "https://www.fooddive.com/news/saputo-600m-manufacturing-protein-whey-cottage-cheese/875475/",
-     "source": "Food Dive",
-     "published": "2026-11-23T15:57:00Z"
-    },
-    {
-     "title": "Saputo seeks profit boost with bet on cultured dairy, drinks",
-     "url": "https://www.just-food.com/news/saputo-cultured-dairy-functional-drinks-investment/",
-     "source": "Just Food",
-     "published": "2026-11-23T12:01:32Z"
-    }
-   ],
-   "chart": [
-    41.2,
-    40.78,
-    41.49,
-    41.99,
-    41.08,
-    42.74,
-    42.38,
-    42.02,
-    43.54,
-    42.89,
-    42.48,
-    42.55,
-    42.5,
-    43.65,
-    45.06,
-    38.28,
-    40.05,
-    40.98,
-    41.25,
-    39.67,
-    41.61,
-    42.24,
-    42.84,
-    42.01,
-    41.31,
-    42.44,
-    41.26,
-    41.53,
-    42.59,
-    39.95,
-    39.43,
-    40.57,
-    42.68,
-    41.26,
-    40.43,
-    40.13,
-    39.39,
-    39.82,
-    40.56,
-    38.69,
-    38.77,
-    39.99,
-    40.48,
-    40.32,
-    43.99,
-    45.48,
-    45.03,
-    44.75,
-    45.19,
-    44.83,
-    43.85,
-    43.03
-   ]
-  },
-  {
-   "symbol": "POW.TO",
-   "name": "Power Corporation of Canada",
-   "held": false,
-   "sector": "Financial Services",
-   "currency": "CAD",
-   "financial_currency": "CAD",
-   "price": 95.93,
-   "day_change": 0.011279777439801686,
-   "week_change": 0.022380884931689993,
-   "industry": "Insurance - Life",
-   "ex_dividend_date": "2026-09-29",
-   "lenses": {
-    "trend": 9.1,
-    "garp": 3.9,
-    "quality": 3.4,
-    "dividend": 5.0
-   },
-   "notes": {
-    "trend": [
-     "+10.6% vs. the 200-day average ($86.74)",
-     "+1.7% vs. the 50-day average ($94.28)",
-     "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +27.5% vs. +6.3% for the S&P/TSX Composite",
-     "94% of the way up its 52-week range ($63.44\u2013$98.05)"
-    ],
-    "garp": [
-     "PEG 16.22",
-     "Forward P/E 13.7: cheaper than 33% of the 15 other Financial Services stocks scored",
-     "+53.5% expected EPS growth next year"
-    ],
-    "quality": [
-     "Return on equity 11.2%",
-     "Profit margin 7.3%",
-     "EPS rose in 2 of the last 3 years"
-    ],
-    "dividend": [
-     "Yield 2.78%",
-     "+7.9% dividend growth per year over 5 years",
-     "Payout ratio 57% of earnings",
-     "4 straight calendar years of increases"
-    ]
-   },
-   "weights": {
-    "trend": 0.3,
-    "garp": 0.3,
-    "quality": 0.25,
-    "dividend": 0.15
-   },
-   "composite": 5.5,
-   "risk_penalty": 0,
-   "adjusted": 5.5,
-   "rating": "Don't buy",
-   "borderline": false,
-   "score_change": 0.18,
-   "reasons": [],
-   "triggers": [
-    "Needs 1.50 more points to reach Buy.",
-    "A move below the 200-day average ($86.74) would cut Trend.",
-    "Next earnings report: 2027-03-17."
-   ],
-   "rating_kept": false,
-   "reit": false,
-   "metrics": {
-    "ma50": 94.28380020141601,
-    "ma200": 86.73919990539551,
-    "low52": 63.439998626708984,
-    "high52": 98.05000305175781,
-    "return_12m": 0.3130304340380028,
-    "return_12_1": 0.27525323408645663,
-    "volatility": 0.2199230594511195,
-    "beta": 0.942,
-    "market_cap": 54609643923.71001,
-    "forward_pe": 13.676073927498134,
-    "trailing_pe": 20.99124726477024,
-    "peg": 16.22,
-    "price_to_book": 2.5071872876483194,
-    "eps_growth_next": 0.5348884026258203,
-    "roe": 0.1118,
-    "profit_margin": 0.07287,
-    "debt_to_equity": 48.995,
-    "fcf_yield": -0.6783005226649627,
-    "dividend_yield": 0.02783279474616908,
-    "payout_ratio": 0.5722,
-    "cash_payout": 0.5355669280963472,
-    "dividend_cagr_5y": 0.07868128406993935,
-    "dividend_years_raised": 4,
-    "target_price": 105.5,
-    "analyst_rating": "none",
-    "analyst_count": 10.0
-   },
-   "next_earnings": "2027-03-17",
-   "news": [
-    {
-     "title": "Power Corporation Of Canada (TSX:POW) Stock May Be Near Fair Value On Expanded Buybacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/power-corporation-canada-tsx-pow-231752068.html",
-     "source": "Simply Wall St.",
-     "published": "2026-12-21T23:17:52Z"
-    },
-    {
-     "title": "Power Sustainable raises $730 million for second energy infrastructure fund",
-     "url": "https://financialpost.com/energy/renewables/power-sustainable-raises-730-million-second-energy-infrastructure-fund/",
-     "source": "Financial Post",
-     "published": "2026-12-14T20:40:03Z"
-    },
-    {
-     "title": "Top 3 Canadian Dividend Stocks To Watch In November 2026",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-canadian-dividend-stocks-011059598.html",
-     "source": "Simply Wall St.",
-     "published": "2026-11-22T01:10:59Z"
-    }
-   ],
-   "chart": [
-    71.93,
-    72.41,
-    72.19,
-    69.97,
-    68.67,
-    64.5,
-    64.66,
-    65.99,
-    68.52,
-    65.95,
-    66.25,
-    64.88,
-    66.19,
-    68.4,
-    70.07,
-    73.36,
-    73.04,
-    76.21,
-    79.4,
-    79.76,
-    81.5,
-    83.33,
-    83.97,
-    86.62,
-    89.02,
-    86.47,
-    89.74,
-    91.04,
-    91.87,
-    92.9,
-    95.8,
-    93.49,
-    95.0,
-    91.39,
-    92.27,
-    95.28,
-    94.37,
-    94.56,
-    94.28,
-    89.95,
-    89.01,
-    92.59,
-    92.42,
-    96.6,
-    91.36,
-    93.9,
-    90.48,
-    93.73,
-    95.79,
-    91.72,
-    94.33,
-    95.93
-   ]
-  },
-  {
-   "symbol": "FTS.TO",
-   "name": "Fortis Inc.",
-   "held": false,
-   "sector": "Utilities",
-   "currency": "CAD",
-   "financial_currency": "CAD",
-   "price": 84.9,
-   "day_change": 0.007117419364180977,
-   "week_change": 0.012280895976706674,
-   "industry": "Utilities - Regulated Electric",
-   "ex_dividend_date": "2027-02-16",
-   "lenses": {
-    "trend": 8.7,
-    "garp": 2.7,
-    "quality": 4.9,
-    "dividend": 4.9
-   },
-   "notes": {
-    "trend": [
-     "+6.9% vs. the 200-day average ($79.40)",
-     "+1.8% vs. the 50-day average ($83.42)",
-     "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +19.0% vs. +6.3% for the S&P/TSX Composite",
-     "93% of the way up its 52-week range ($70.43\u2013$85.96)"
-    ],
-    "garp": [
-     "PEG 3.96",
-     "Forward P/E 21.9: cheaper than 43% of the 7 other Utilities stocks scored",
-     "+10.1% expected EPS growth next year"
-    ],
-    "quality": [
-     "Return on equity 7.6%",
-     "Profit margin 15.0%",
-     "Debt-to-equity 1.35 (utility scale)",
-     "EPS rose in 3 of the last 3 years"
-    ],
-    "dividend": [
-     "Yield 3.13%",
-     "+4.7% dividend growth per year over 5 years",
-     "Dividends use 30% of operating cash flow",
-     "5 straight calendar years of increases"
-    ]
-   },
-   "weights": {
-    "trend": 0.3,
-    "garp": 0.3,
-    "quality": 0.25,
-    "dividend": 0.15
-   },
-   "composite": 5.38,
-   "risk_penalty": 0,
-   "adjusted": 5.38,
-   "rating": "Don't buy",
-   "borderline": false,
-   "score_change": 0.0,
-   "reasons": [],
-   "triggers": [
-    "Needs 1.62 more points to reach Buy.",
-    "A move below the 200-day average ($79.40) would cut Trend.",
-    "Forward P/E falling below 20 (now 21.9) would lift GARP.",
-    "Next earnings report: 2027-02-11."
-   ],
-   "rating_kept": false,
-   "reit": false,
-   "metrics": {
-    "ma50": 83.42399993896484,
-    "ma200": 79.40164993286133,
-    "low52": 70.43000030517578,
-    "high52": 85.95999908447266,
-    "return_12m": 0.19678599667378194,
-    "return_12_1": 0.18973778716162437,
-    "volatility": 0.14098895868524006,
-    "beta": 0.424,
-    "market_cap": 43791420000.0,
-    "forward_pe": 21.90566373645087,
-    "trailing_pe": 24.119318181818183,
-    "peg": 3.96,
-    "price_to_book": 1.805384255518224,
-    "eps_growth_next": 0.10105397727272725,
-    "roe": 0.07554,
-    "profit_margin": 0.15006,
-    "debt_to_equity": 135.043,
-    "fcf_yield": -0.06667687578982368,
-    "dividend_yield": 0.03133097762073027,
-    "payout_ratio": 0.72730005,
-    "cash_payout": 0.30147835216554286,
-    "dividend_cagr_5y": 0.04746938217736196,
-    "dividend_years_raised": 5,
-    "target_price": 84.46429,
-    "analyst_rating": "hold",
-    "analyst_count": 14.0
-   },
-   "next_earnings": "2027-02-11",
-   "news": [
-    {
-     "title": "What Investors Should Know About Fortis' Q3 Earnings Report",
-     "url": "https://www.fool.com/earnings/takeaways/2026/12/14/fortis-3-key-takeaways-for-long-term-investors/",
-     "source": "Motley Fool",
-     "published": "2026-12-15T03:16:17Z"
-    },
-    {
-     "title": "Fortis CEO David Hutchens at EEI Affordability Always Will Be Top Priority",
-     "url": "https://finance.yahoo.com/video/fortis-ceo-david-hutchens-eei-182143644.html",
-     "source": "NYSE",
-     "published": "2026-12-14T18:21:43Z"
-    },
-    {
-     "title": "Hilton Upgraded, Stanley Black & Decker Downgraded: Updated Rankings on Top Blue-Chip Stocks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/hilton-upgraded-stanley-black-decker-153550503.html",
-     "source": "InvestorPlace",
-     "published": "2026-12-07T15:35:50Z"
-    }
-   ],
-   "chart": [
-    71.25,
-    71.63,
-    72.28,
-    72.19,
-    72.6,
-    73.74,
-    77.42,
-    76.99,
-    78.47,
-    78.59,
-    79.92,
-    75.65,
-    77.29,
-    79.02,
-    79.72,
-    77.93,
-    77.03,
-    77.74,
-    76.74,
-    75.25,
-    77.99,
-    76.26,
-    77.83,
-    79.61,
-    79.14,
-    82.57,
-    81.88,
-    81.23,
-    82.42,
-    82.99,
-    79.8,
-    78.24,
-    78.68,
-    75.59,
-    76.06,
-    76.47,
-    75.36,
-    75.78,
-    75.1,
-    75.31,
-    76.03,
-    78.81,
-    81.13,
-    81.97,
-    84.91,
-    85.09,
-    84.87,
-    83.69,
-    85.75,
-    84.68,
-    83.52,
-    84.9
-   ]
-  },
-  {
-   "symbol": "ALA.TO",
-   "name": "AltaGas Ltd.",
-   "held": false,
-   "sector": "Energy",
-   "currency": "CAD",
-   "financial_currency": "CAD",
-   "price": 58.27,
-   "day_change": -0.0015421547574817618,
-   "week_change": 0.015333700600700162,
-   "industry": "Oil & Gas Midstream",
-   "ex_dividend_date": "2027-03-16",
-   "lenses": {
-    "trend": 9.5,
-    "garp": 3.8,
-    "quality": 2.4,
-    "dividend": 5.2
-   },
-   "notes": {
-    "trend": [
-     "+9.1% vs. the 200-day average ($53.41)",
-     "+3.9% vs. the 50-day average ($56.06)",
-     "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +27.8% vs. +6.3% for the S&P/TSX Composite",
-     "97% of the way up its 52-week range ($40.41\u2013$58.89)"
-    ],
-    "garp": [
-     "PEG 5.58",
-     "Forward P/E 21.6: cheaper than 31% of the 13 other Energy stocks scored",
-     "+34.8% expected EPS growth next year"
-    ],
-    "quality": [
-     "Return on equity 6.6%",
-     "Profit margin 4.4%",
-     "Debt-to-equity 1.11",
-     "Free cash flow yield \u22121.8%",
-     "EPS rose in 2 of the last 3 years"
-    ],
-    "dividend": [
-     "Yield 2.44%",
-     "+6.0% dividend growth per year over 5 years",
-     "Dividends use 32% of operating cash flow",
-     "5 straight calendar years of increases"
-    ]
-   },
-   "weights": {
-    "trend": 0.3,
-    "garp": 0.3,
-    "quality": 0.25,
-    "dividend": 0.15
-   },
-   "composite": 5.37,
-   "risk_penalty": 0,
-   "adjusted": 5.37,
-   "rating": "Don't buy",
-   "borderline": false,
-   "score_change": -0.04,
-   "reasons": [],
-   "triggers": [
-    "Needs 1.63 more points to reach Buy.",
-    "A move below the 200-day average ($53.41) would cut Trend.",
-    "Forward P/E falling below 20 (now 21.6) would lift GARP.",
-    "Next earnings report: 2027-03-05."
-   ],
-   "rating_kept": false,
-   "reit": false,
-   "metrics": {
-    "ma50": 56.06040008544922,
-    "ma200": 53.40624994277954,
-    "low52": 40.40999984741211,
-    "high52": 58.88999938964844,
-    "return_12m": 0.38178807180206786,
-    "return_12_1": 0.27792273487301045,
-    "volatility": 0.1968049466548116,
-    "beta": 0.465,
-    "market_cap": 18180855506.010002,
-    "forward_pe": 21.613661822417082,
-    "trailing_pe": 29.135,
-    "peg": 5.58,
-    "price_to_book": 1.9808947511558337,
-    "eps_growth_next": 0.34799,
-    "roe": 0.06628,
-    "profit_margin": 0.04354,
-    "debt_to_equity": 110.639,
-    "fcf_yield": -0.018123459585885713,
-    "dividend_yield": 0.02436931525656427,
-    "payout_ratio": 0.65849996,
-    "cash_payout": 0.3176021355795436,
-    "dividend_cagr_5y": 0.06049695030311142,
-    "dividend_years_raised": 5,
-    "target_price": 62.54545,
-    "analyst_rating": "buy",
-    "analyst_count": 11.0
-   },
-   "next_earnings": "2027-03-05",
-   "news": [
-    {
-     "title": "AltaGas Ltd. (TSX: ALA) Reports Resolution of Labour Dispute Impacting Propane Exports",
-     "url": "https://canadianmarkets.news/altagas-ltd-tsx-ala-reports-resolution-of-labour-dispute-impacting-propane-exports/",
-     "source": "CanadianMarkets.news",
-     "published": "2026-12-21T12:00:16Z"
-    },
-    {
-     "title": "AltaGas (TSX:ALA) Lifts Dividend And Sets 2027 Guidance, Is It Still Undervalued?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/altagas-tsx-ala-lifts-dividend-231456886.html",
-     "source": "Simply Wall St.",
-     "published": "2026-12-18T23:14:56Z"
-    },
-    {
-     "title": "AltaGas Raises Dividend 6%, Approves New Phase of REEF Export Expansion",
-     "url": "https://www.marketbeat.com/instant-alerts/event-altagas-raises-dividend-6-approves-new-phase-of-reef-export-expansion-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance",
-     "source": "MarketBeat",
-     "published": "2026-12-14T06:12:13Z"
-    }
-   ],
-   "chart": [
-    42.18,
-    40.49,
-    41.05,
-    40.89,
-    41.07,
-    42.21,
-    44.95,
-    45.18,
-    46.36,
-    46.28,
-    48.44,
-    47.91,
-    48.55,
-    48.67,
-    48.84,
-    48.89,
-    49.82,
-    52.2,
-    50.77,
-    53.17,
-    54.31,
-    53.65,
-    55.76,
-    55.2,
-    53.87,
-    54.31,
-    52.69,
-    53.66,
-    55.26,
-    57.18,
-    55.78,
-    53.2,
-    53.65,
-    52.25,
-    52.78,
-    52.54,
-    51.91,
-    53.62,
-    52.21,
-    53.31,
-    55.44,
-    56.53,
-    55.34,
-    55.52,
-    53.07,
-    55.6,
-    55.2,
-    55.53,
-    56.0,
-    57.62,
-    57.73,
-    58.27
+    350.78
    ]
   },
   {
@@ -3102,28 +2743,28 @@
    "sector": "Financial Services",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 58.35,
-   "day_change": 0.01038958396746481,
-   "week_change": 0.028737609632191186,
+   "price": 58.83,
+   "day_change": 0.008226278825808064,
+   "week_change": 0.027418853572181545,
    "industry": "Insurance - Life",
    "ex_dividend_date": "2026-11-20",
    "lenses": {
-    "trend": 6.4,
+    "trend": 6.8,
     "garp": 5.4,
     "quality": 3.6,
     "dividend": 6.1
    },
    "notes": {
     "trend": [
-     "+1.6% vs. the 200-day average ($57.46)",
-     "\u22124.1% vs. the 50-day average ($60.86)",
+     "+2.3% vs. the 200-day average ($57.52)",
+     "\u22123.2% vs. the 50-day average ($60.79)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +19.1% vs. +6.3% for the S&P/TSX Composite",
-     "69% of the way up its 52-week range ($45.34\u2013$64.17)"
+     "12-month return, leaving out the last month, +19.8% vs. +6.1% for the S&P/TSX Composite",
+     "72% of the way up its 52-week range ($45.34\u2013$64.17)"
     ],
     "garp": [
      "PEG 31.68",
-     "Forward P/E 11.6: cheaper than 73% of the 15 other Financial Services stocks scored",
+     "Forward P/E 11.7: cheaper than 73% of the 15 other Financial Services stocks scored",
      "+44.0% expected EPS growth next year"
     ],
     "quality": [
@@ -3132,7 +2773,7 @@
      "A loss in at least one of the last 4 years"
     ],
     "dividend": [
-     "Yield 3.32%",
+     "Yield 3.30%",
      "+10.6% dividend growth per year over 5 years",
      "Payout ratio 54% of earnings",
      "5 straight calendar years of increases"
@@ -3144,40 +2785,40 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 5.36,
+   "composite": 5.47,
    "risk_penalty": 0,
-   "adjusted": 5.36,
+   "adjusted": 5.47,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.13,
+   "score_change": 0.11,
    "reasons": [],
    "triggers": [
-    "Needs 1.64 more points to reach Buy.",
-    "A move below the 200-day average ($57.46) would cut Trend.",
+    "Needs 1.53 more points to reach Buy.",
+    "A move below the 200-day average ($57.52) would cut Trend.",
     "Next earnings report: 2027-02-17."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 60.85659980773926,
-    "ma200": 57.45714992523193,
+    "ma50": 60.78999984741211,
+    "ma200": 57.52194993972778,
     "low52": 45.34000015258789,
     "high52": 64.16999816894531,
-    "return_12m": 0.1586576204712591,
-    "return_12_1": 0.1914217488644534,
-    "volatility": 0.2066402000198613,
+    "return_12m": 0.17378298253771285,
+    "return_12_1": 0.1979250238437611,
+    "volatility": 0.20677110590576678,
     "beta": 0.757,
-    "market_cap": 96147877050.45,
-    "forward_pe": 11.609191057242166,
-    "trailing_pe": 16.719197707736388,
+    "market_cap": 96938810743.41,
+    "forward_pe": 11.704690829435417,
+    "trailing_pe": 16.8567335243553,
     "peg": 31.68,
-    "price_to_book": 1.867737908517653,
+    "price_to_book": 1.8831023334720398,
     "eps_growth_next": 0.44016905444126064,
     "roe": 0.12242,
     "profit_margin": 0.18968001,
     "debt_to_equity": 50.992,
-    "fcf_yield": 0.05247515733865479,
-    "dividend_yield": 0.033247643530419875,
+    "fcf_yield": 0.05204700715129198,
+    "dividend_yield": 0.032976372599014106,
     "payout_ratio": 0.543,
     "cash_payout": 0.09991843055589597,
     "dividend_cagr_5y": 0.10642804038679432,
@@ -3259,49 +2900,51 @@
     60.02,
     56.8,
     57.43,
-    58.35
+    58.83
    ]
   },
   {
-   "symbol": "TD.TO",
-   "name": "The Toronto-Dominion Bank",
+   "symbol": "ALA.TO",
+   "name": "AltaGas Ltd.",
    "held": false,
-   "sector": "Financial Services",
+   "sector": "Energy",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 156.69,
-   "day_change": 0.011098930161673959,
-   "week_change": 0.01872443227700704,
-   "industry": "Banks - Diversified",
-   "ex_dividend_date": "2027-01-08",
+   "price": 58.7,
+   "day_change": 0.007379445714737143,
+   "week_change": 0.0360042520476731,
+   "industry": "Oil & Gas Midstream",
+   "ex_dividend_date": "2027-03-16",
    "lenses": {
-    "trend": 6.0,
-    "garp": 4.6,
-    "quality": 5.3,
-    "dividend": 5.4
+    "trend": 9.7,
+    "garp": 3.8,
+    "quality": 2.4,
+    "dividend": 5.2
    },
    "notes": {
     "trend": [
-     "\u22122.1% vs. the 200-day average ($160.04)",
-     "\u22126.3% vs. the 50-day average ($167.23)",
+     "+9.8% vs. the 200-day average ($53.46)",
+     "+4.6% vs. the 50-day average ($56.13)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +28.9% vs. +6.3% for the S&P/TSX Composite",
-     "58% of the way up its 52-week range ($126.11\u2013$178.93)"
+     "12-month return, leaving out the last month, +30.0% vs. +6.1% for the S&P/TSX Composite",
+     "99% of the way up its 52-week range ($40.41\u2013$58.89)"
     ],
     "garp": [
-     "PEG 3.01",
-     "Forward P/E 12.7: cheaper than 53% of the 15 other Financial Services stocks scored",
-     "+24.5% expected EPS growth next year"
+     "PEG 5.58",
+     "Forward P/E 21.8: cheaper than 31% of the 13 other Energy stocks scored",
+     "+34.8% expected EPS growth next year"
     ],
     "quality": [
-     "Return on equity 13.5%",
-     "Profit margin 27.6%",
-     "EPS rose in 1 of the last 3 years"
+     "Return on equity 6.6%",
+     "Profit margin 4.4%",
+     "Debt-to-equity 1.11",
+     "Free cash flow yield \u22121.8%",
+     "EPS rose in 2 of the last 3 years"
     ],
     "dividend": [
-     "Yield 2.96%",
-     "+6.8% dividend growth per year over 5 years",
-     "Payout ratio 44% of earnings",
+     "Yield 2.42%",
+     "+6.0% dividend growth per year over 5 years",
+     "Dividends use 32% of operating cash flow",
      "5 straight calendar years of increases"
     ]
    },
@@ -3311,122 +2954,292 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 5.31,
+   "composite": 5.43,
    "risk_penalty": 0,
-   "adjusted": 5.31,
+   "adjusted": 5.43,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.03,
+   "score_change": 0.06,
    "reasons": [],
    "triggers": [
-    "Needs 1.69 more points to reach Buy.",
-    "A move above the 200-day average ($160.04) would lift Trend.",
-    "Next earnings report: 2027-02-25."
+    "Needs 1.57 more points to reach Buy.",
+    "A move below the 200-day average ($53.46) would cut Trend.",
+    "Forward P/E falling below 20 (now 21.8) would lift GARP.",
+    "Next earnings report: 2027-03-05."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 167.225400390625,
-    "ma200": 160.03504989624022,
-    "low52": 126.11000061035156,
-    "high52": 178.92999267578125,
-    "return_12m": 0.21540493846477782,
-    "return_12_1": 0.2892492171467034,
-    "volatility": 0.18535900143123551,
-    "beta": 0.881,
-    "market_cap": 254339897279.31,
-    "forward_pe": 12.66432546241478,
-    "trailing_pe": 15.763581488933601,
-    "peg": 3.01,
-    "price_to_book": 2.083726744417995,
-    "eps_growth_next": 0.24472334004024154,
-    "roe": 0.13527,
-    "profit_margin": 0.27601,
-    "debt_to_equity": null,
-    "fcf_yield": null,
-    "dividend_yield": 0.029612610887740122,
-    "payout_ratio": 0.4427,
-    "cash_payout": 0.8144986240137756,
-    "dividend_cagr_5y": 0.06844733160794769,
+    "ma50": 56.12920013427734,
+    "ma200": 53.46314994812012,
+    "low52": 40.40999984741211,
+    "high52": 58.88999938964844,
+    "return_12m": 0.3919849018672026,
+    "return_12_1": 0.2997392400565484,
+    "volatility": 0.1960056599671982,
+    "beta": 0.465,
+    "market_cap": 18315020048.100002,
+    "forward_pe": 21.773158554588683,
+    "trailing_pe": 29.35,
+    "peg": 5.58,
+    "price_to_book": 1.9955126461789503,
+    "eps_growth_next": 0.34799,
+    "roe": 0.06628,
+    "profit_margin": 0.04354,
+    "debt_to_equity": 110.639,
+    "fcf_yield": -0.017990698297607504,
+    "dividend_yield": 0.024190800681431004,
+    "payout_ratio": 0.65849996,
+    "cash_payout": 0.3176021355795436,
+    "dividend_cagr_5y": 0.06049695030311142,
     "dividend_years_raised": 5,
-    "target_price": 178.01785,
+    "target_price": 62.54545,
     "analyst_rating": "buy",
-    "analyst_count": 14.0
+    "analyst_count": 11.0
    },
-   "next_earnings": "2027-02-25",
+   "next_earnings": "2027-03-05",
    "news": [
     {
-     "title": "3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/3-bank-stocks-facing-rising-061305308.html",
-     "source": "Simply Wall St.",
-     "published": "2026-12-20T06:13:05Z"
+     "title": "AltaGas Ltd. (TSX: ALA) Reports Resolution of Labour Dispute Impacting Propane Exports",
+     "url": "https://canadianmarkets.news/altagas-ltd-tsx-ala-reports-resolution-of-labour-dispute-impacting-propane-exports/",
+     "source": "CanadianMarkets.news",
+     "published": "2026-12-21T12:00:16Z"
     },
     {
-     "title": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe.",
-     "url": "https://www.ibtimes.com/justice-department-five-banks-political-religious-debanking-3810983",
-     "source": "International Business Times",
-     "published": "2026-12-16T23:43:02Z"
+     "title": "AltaGas (TSX:ALA) Lifts Dividend And Sets 2027 Guidance, Is It Still Undervalued?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/altagas-tsx-ala-lifts-dividend-231456886.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-18T23:14:56Z"
     },
     {
-     "title": "Is Toronto-Dominion Bank (TSX:TD) Undervalued After Its Recent Debt Offerings?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/toronto-dominion-bank-tsx-td-171021841.html",
-     "source": "Simply Wall St.",
-     "published": "2026-12-15T17:10:21Z"
+     "title": "AltaGas Raises Dividend 6%, Approves New Phase of REEF Export Expansion",
+     "url": "https://www.marketbeat.com/instant-alerts/event-altagas-raises-dividend-6-approves-new-phase-of-reef-export-expansion-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "source": "MarketBeat",
+     "published": "2026-12-14T06:12:13Z"
     }
    ],
    "chart": [
-    129.82,
-    131.17,
-    130.55,
-    130.37,
-    127.26,
-    131.99,
-    129.93,
-    132.79,
-    132.88,
-    130.06,
-    128.05,
-    126.11,
-    126.87,
-    132.51,
-    139.28,
-    144.17,
-    143.57,
-    145.84,
-    146.95,
-    148.3,
-    154.69,
-    157.75,
-    157.74,
-    164.01,
-    169.33,
-    170.03,
-    170.01,
-    170.86,
-    173.31,
-    169.0,
-    168.04,
-    169.3,
-    172.61,
-    161.24,
-    168.61,
-    168.24,
-    167.72,
-    171.48,
-    170.69,
-    168.07,
-    164.19,
-    170.26,
-    174.47,
-    174.04,
-    172.92,
-    176.42,
-    162.05,
-    166.23,
-    160.19,
-    156.12,
-    155.0,
-    156.69
+    42.18,
+    40.49,
+    41.05,
+    40.89,
+    41.07,
+    42.21,
+    44.95,
+    45.18,
+    46.36,
+    46.28,
+    48.44,
+    47.91,
+    48.55,
+    48.67,
+    48.84,
+    48.89,
+    49.82,
+    52.2,
+    50.77,
+    53.17,
+    54.31,
+    53.65,
+    55.76,
+    55.2,
+    53.87,
+    54.31,
+    52.69,
+    53.66,
+    55.26,
+    57.18,
+    55.78,
+    53.2,
+    53.65,
+    52.25,
+    52.78,
+    52.54,
+    51.91,
+    53.62,
+    52.21,
+    53.31,
+    55.44,
+    56.53,
+    55.34,
+    55.52,
+    53.07,
+    55.6,
+    55.2,
+    55.53,
+    56.0,
+    57.62,
+    57.73,
+    58.7
+   ]
+  },
+  {
+   "symbol": "FTS.TO",
+   "name": "Fortis Inc.",
+   "held": false,
+   "sector": "Utilities",
+   "currency": "CAD",
+   "financial_currency": "CAD",
+   "price": 85.24,
+   "day_change": 0.004004668218845486,
+   "week_change": 0.020960594619435335,
+   "industry": "Utilities - Regulated Electric",
+   "ex_dividend_date": "2027-02-16",
+   "lenses": {
+    "trend": 8.8,
+    "garp": 2.7,
+    "quality": 4.9,
+    "dividend": 4.9
+   },
+   "notes": {
+    "trend": [
+     "+7.3% vs. the 200-day average ($79.44)",
+     "+2.0% vs. the 50-day average ($83.58)",
+     "50-day average above the 200-day",
+     "12-month return, leaving out the last month, +19.5% vs. +6.1% for the S&P/TSX Composite",
+     "95% of the way up its 52-week range ($70.43\u2013$85.96)"
+    ],
+    "garp": [
+     "PEG 3.96",
+     "Forward P/E 22.0: cheaper than 43% of the 7 other Utilities stocks scored",
+     "+10.1% expected EPS growth next year"
+    ],
+    "quality": [
+     "Return on equity 7.6%",
+     "Profit margin 15.0%",
+     "Debt-to-equity 1.35 (utility scale)",
+     "EPS rose in 3 of the last 3 years"
+    ],
+    "dividend": [
+     "Yield 3.12%",
+     "+4.7% dividend growth per year over 5 years",
+     "Dividends use 30% of operating cash flow",
+     "5 straight calendar years of increases"
+    ]
+   },
+   "weights": {
+    "trend": 0.3,
+    "garp": 0.3,
+    "quality": 0.25,
+    "dividend": 0.15
+   },
+   "composite": 5.41,
+   "risk_penalty": 0,
+   "adjusted": 5.41,
+   "rating": "Don't buy",
+   "borderline": false,
+   "score_change": 0.03,
+   "reasons": [],
+   "triggers": [
+    "Needs 1.59 more points to reach Buy.",
+    "A move below the 200-day average ($79.44) would cut Trend.",
+    "Forward P/E falling below 20 (now 22.0) would lift GARP.",
+    "Next earnings report: 2027-02-11."
+   ],
+   "rating_kept": false,
+   "reit": false,
+   "metrics": {
+    "ma50": 83.5783999633789,
+    "ma200": 79.4381999206543,
+    "low52": 70.43000030517578,
+    "high52": 85.95999908447266,
+    "return_12m": 0.20668174688943397,
+    "return_12_1": 0.19535678328134387,
+    "volatility": 0.14086370864729805,
+    "beta": 0.424,
+    "market_cap": 43966792000.0,
+    "forward_pe": 21.993389598292957,
+    "trailing_pe": 24.21590909090909,
+    "peg": 3.96,
+    "price_to_book": 1.8126142984731848,
+    "eps_growth_next": 0.10105397727272725,
+    "roe": 0.07554,
+    "profit_margin": 0.15006,
+    "debt_to_equity": 135.043,
+    "fcf_yield": -0.06641091922285347,
+    "dividend_yield": 0.0312060065696856,
+    "payout_ratio": 0.72730005,
+    "cash_payout": 0.30147835216554286,
+    "dividend_cagr_5y": 0.04746938217736196,
+    "dividend_years_raised": 5,
+    "target_price": 84.46429,
+    "analyst_rating": "hold",
+    "analyst_count": 14.0
+   },
+   "next_earnings": "2027-02-11",
+   "news": [
+    {
+     "title": "What Investors Should Know About Fortis' Q3 Earnings Report",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/14/fortis-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool",
+     "published": "2026-12-15T03:16:17Z"
+    },
+    {
+     "title": "Fortis CEO David Hutchens at EEI Affordability Always Will Be Top Priority",
+     "url": "https://finance.yahoo.com/video/fortis-ceo-david-hutchens-eei-182143644.html",
+     "source": "NYSE",
+     "published": "2026-12-14T18:21:43Z"
+    },
+    {
+     "title": "Hilton Upgraded, Stanley Black & Decker Downgraded: Updated Rankings on Top Blue-Chip Stocks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hilton-upgraded-stanley-black-decker-153550503.html",
+     "source": "InvestorPlace",
+     "published": "2026-12-07T15:35:50Z"
+    }
+   ],
+   "chart": [
+    71.25,
+    71.63,
+    72.28,
+    72.19,
+    72.6,
+    73.74,
+    77.42,
+    76.99,
+    78.47,
+    78.59,
+    79.92,
+    75.65,
+    77.29,
+    79.02,
+    79.72,
+    77.93,
+    77.03,
+    77.74,
+    76.74,
+    75.25,
+    77.99,
+    76.26,
+    77.83,
+    79.61,
+    79.14,
+    82.57,
+    81.88,
+    81.23,
+    82.42,
+    82.99,
+    79.8,
+    78.24,
+    78.68,
+    75.59,
+    76.06,
+    76.47,
+    75.36,
+    75.78,
+    75.1,
+    75.31,
+    76.03,
+    78.81,
+    81.13,
+    81.97,
+    84.91,
+    85.09,
+    84.87,
+    83.69,
+    85.75,
+    84.68,
+    83.52,
+    85.24
    ]
   },
   {
@@ -3436,28 +3249,28 @@
    "sector": "Consumer Defensive",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 220.27,
-   "day_change": 0.014648339344115913,
-   "week_change": 0.0,
+   "price": 222.75,
+   "day_change": 0.011258889905279457,
+   "week_change": 0.022257945109533495,
    "industry": "Discount Stores",
    "ex_dividend_date": "2027-01-08",
    "lenses": {
-    "trend": 8.0,
+    "trend": 8.3,
     "garp": 3.9,
     "quality": 6.3,
     "dividend": 7.6
    },
    "notes": {
     "trend": [
-     "+15.9% vs. the 200-day average ($190.12)",
-     "+1.6% vs. the 50-day average ($216.84)",
+     "+17.1% vs. the 200-day average ($190.27)",
+     "+2.5% vs. the 50-day average ($217.23)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +8.8% vs. +6.3% for the S&P/TSX Composite",
-     "89% of the way up its 52-week range ($165.50\u2013$227.18)"
+     "12-month return, leaving out the last month, +9.3% vs. +6.1% for the S&P/TSX Composite",
+     "93% of the way up its 52-week range ($165.50\u2013$227.18)"
     ],
     "garp": [
      "PEG 2.08",
-     "Forward P/E 37.7: cheaper than 0% of the 5 other Consumer Defensive stocks scored",
+     "Forward P/E 38.1: cheaper than 0% of the 5 other Consumer Defensive stocks scored",
      "+14.5% expected EPS growth next year"
     ],
     "quality": [
@@ -3480,20 +3293,16 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 6.29,
+   "composite": 6.38,
    "risk_penalty": 1.0,
-   "adjusted": 5.29,
+   "adjusted": 5.38,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.37,
+   "score_change": 0.09,
    "reasons": [
     {
-     "type": "move",
-     "text": "Score up 0.37 since the last update"
-    },
-    {
      "type": "caution",
-     "text": "Stretched valuation (forward P/E 37.7)"
+     "text": "Stretched valuation (forward P/E 38.1)"
     },
     {
      "type": "caution",
@@ -3501,33 +3310,33 @@
     }
    ],
    "triggers": [
-    "Needs 1.71 more points to reach Buy.",
-    "A move below the 200-day average ($190.12) would cut Trend.",
-    "Forward P/E falling below 20 (now 37.7) would lift GARP.",
+    "Needs 1.62 more points to reach Buy.",
+    "A move below the 200-day average ($190.27) would cut Trend.",
+    "Forward P/E falling below 20 (now 38.1) would lift GARP.",
     "Next earnings report: 2027-03-23."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 216.8412008666992,
-    "ma200": 190.12395011901856,
+    "ma50": 217.23340087890625,
+    "ma200": 190.2712501525879,
     "low52": 165.5,
     "high52": 227.17999267578125,
-    "return_12m": 0.07611510892191498,
-    "return_12_1": 0.0875958398647918,
-    "volatility": 0.2546306258539924,
+    "return_12m": 0.08499754841135054,
+    "return_12_1": 0.09264492932163204,
+    "volatility": 0.2548568282137767,
     "beta": 0.294,
-    "market_cap": 58995528653.3,
-    "forward_pe": 37.71100838897449,
-    "trailing_pe": 43.19019607843138,
+    "market_cap": 59659753972.5,
+    "forward_pe": 38.13559322033898,
+    "trailing_pe": 43.6764705882353,
     "peg": 2.08,
-    "price_to_book": 38.63030515608558,
+    "price_to_book": 39.065240266573134,
     "eps_growth_next": 0.14529411764705902,
     "roe": 0.98421997,
     "profit_margin": 0.17355,
     "debt_to_equity": 387.192,
-    "fcf_yield": 0.019865467549029986,
-    "dividend_yield": 0.0021337449493803056,
+    "fcf_yield": 0.01964429421784438,
+    "dividend_yield": 0.0021099887766554432,
     "payout_ratio": 0.0913,
     "cash_payout": 0.06275726566041648,
     "dividend_cagr_5y": 0.187911093569763,
@@ -3609,7 +3418,174 @@
     224.24,
     222.97,
     218.75,
-    220.27
+    222.75
+   ]
+  },
+  {
+   "symbol": "TD.TO",
+   "name": "The Toronto-Dominion Bank",
+   "held": false,
+   "sector": "Financial Services",
+   "currency": "CAD",
+   "financial_currency": "CAD",
+   "price": 157.45,
+   "day_change": 0.004850306305407948,
+   "week_change": 0.01968780010384008,
+   "industry": "Banks - Diversified",
+   "ex_dividend_date": "2027-01-08",
+   "lenses": {
+    "trend": 6.0,
+    "garp": 4.6,
+    "quality": 5.3,
+    "dividend": 5.4
+   },
+   "notes": {
+    "trend": [
+     "\u22121.7% vs. the 200-day average ($160.17)",
+     "\u22125.7% vs. the 50-day average ($166.97)",
+     "50-day average above the 200-day",
+     "12-month return, leaving out the last month, +27.8% vs. +6.1% for the S&P/TSX Composite",
+     "59% of the way up its 52-week range ($126.11\u2013$178.93)"
+    ],
+    "garp": [
+     "PEG 3.01",
+     "Forward P/E 12.7: cheaper than 53% of the 15 other Financial Services stocks scored",
+     "+24.5% expected EPS growth next year"
+    ],
+    "quality": [
+     "Return on equity 13.5%",
+     "Profit margin 27.6%",
+     "EPS rose in 1 of the last 3 years"
+    ],
+    "dividend": [
+     "Yield 2.95%",
+     "+6.8% dividend growth per year over 5 years",
+     "Payout ratio 44% of earnings",
+     "5 straight calendar years of increases"
+    ]
+   },
+   "weights": {
+    "trend": 0.3,
+    "garp": 0.3,
+    "quality": 0.25,
+    "dividend": 0.15
+   },
+   "composite": 5.31,
+   "risk_penalty": 0,
+   "adjusted": 5.31,
+   "rating": "Don't buy",
+   "borderline": false,
+   "score_change": 0.0,
+   "reasons": [],
+   "triggers": [
+    "Needs 1.69 more points to reach Buy.",
+    "A move above the 200-day average ($160.17) would lift Trend.",
+    "Next earnings report: 2027-02-25."
+   ],
+   "rating_kept": false,
+   "reit": false,
+   "metrics": {
+    "ma50": 166.97400024414063,
+    "ma200": 160.17074989318849,
+    "low52": 126.11000061035156,
+    "high52": 178.92999267578125,
+    "return_12m": 0.2190306014557044,
+    "return_12_1": 0.27794977453237757,
+    "volatility": 0.18528831146473443,
+    "beta": 0.881,
+    "market_cap": 255573532622.55,
+    "forward_pe": 12.725751764995897,
+    "trailing_pe": 15.840040241448692,
+    "peg": 3.01,
+    "price_to_book": 2.0938335305929754,
+    "eps_growth_next": 0.24472334004024154,
+    "roe": 0.13527,
+    "profit_margin": 0.27601,
+    "debt_to_equity": null,
+    "fcf_yield": null,
+    "dividend_yield": 0.029469672912035567,
+    "payout_ratio": 0.4427,
+    "cash_payout": 0.8144986240137756,
+    "dividend_cagr_5y": 0.06844733160794769,
+    "dividend_years_raised": 5,
+    "target_price": 178.01785,
+    "analyst_rating": "buy",
+    "analyst_count": 14.0
+   },
+   "next_earnings": "2027-02-25",
+   "news": [
+    {
+     "title": "3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-bank-stocks-facing-rising-061305308.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-20T06:13:05Z"
+    },
+    {
+     "title": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe.",
+     "url": "https://www.ibtimes.com/justice-department-five-banks-political-religious-debanking-3810983",
+     "source": "International Business Times",
+     "published": "2026-12-16T23:43:02Z"
+    },
+    {
+     "title": "Is Toronto-Dominion Bank (TSX:TD) Undervalued After Its Recent Debt Offerings?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/toronto-dominion-bank-tsx-td-171021841.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-15T17:10:21Z"
+    }
+   ],
+   "chart": [
+    129.82,
+    131.17,
+    130.55,
+    130.37,
+    127.26,
+    131.99,
+    129.93,
+    132.79,
+    132.88,
+    130.06,
+    128.05,
+    126.11,
+    126.87,
+    132.51,
+    139.28,
+    144.17,
+    143.57,
+    145.84,
+    146.95,
+    148.3,
+    154.69,
+    157.75,
+    157.74,
+    164.01,
+    169.33,
+    170.03,
+    170.01,
+    170.86,
+    173.31,
+    169.0,
+    168.04,
+    169.3,
+    172.61,
+    161.24,
+    168.61,
+    168.24,
+    167.72,
+    171.48,
+    170.69,
+    168.07,
+    164.19,
+    170.26,
+    174.47,
+    174.04,
+    172.92,
+    176.42,
+    162.05,
+    166.23,
+    160.19,
+    156.12,
+    155.0,
+    157.45
    ]
   },
   {
@@ -3619,23 +3595,23 @@
    "sector": "Financial Services",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 115.18,
-   "day_change": 0.010971649228927571,
-   "week_change": 0.02254972415918499,
+   "price": 115.42,
+   "day_change": 0.002083676533544354,
+   "week_change": 0.017454122751467294,
    "industry": "Banks - Diversified",
    "ex_dividend_date": "2027-01-05",
    "lenses": {
-    "trend": 5.5,
+    "trend": 5.4,
     "garp": 6.0,
     "quality": 5.7,
     "dividend": 4.2
    },
    "notes": {
     "trend": [
-     "\u22122.5% vs. the 200-day average ($118.08)",
-     "\u22127.2% vs. the 50-day average ($124.15)",
+     "\u22122.3% vs. the 200-day average ($118.17)",
+     "\u22126.8% vs. the 50-day average ($123.87)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +21.5% vs. +6.3% for the S&P/TSX Composite",
+     "12-month return, leaving out the last month, +19.8% vs. +6.1% for the S&P/TSX Composite",
      "53% of the way up its 52-week range ($93.61\u2013$134.50)"
     ],
     "garp": [
@@ -3649,7 +3625,7 @@
      "EPS rose in 2 of the last 3 years"
     ],
     "dividend": [
-     "Yield 3.96%",
+     "Yield 3.95%",
      "+4.5% dividend growth per year over 5 years",
      "Payout ratio 55% of earnings",
      "3 straight calendar years of increases"
@@ -3661,12 +3637,12 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 5.5,
+   "composite": 5.47,
    "risk_penalty": 0.25,
-   "adjusted": 5.25,
+   "adjusted": 5.22,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.06,
+   "score_change": -0.03,
    "reasons": [
     {
      "type": "caution",
@@ -3674,32 +3650,32 @@
     }
    ],
    "triggers": [
-    "Needs 1.75 more points to reach Buy.",
-    "A move above the 200-day average ($118.08) would lift Trend.",
+    "Needs 1.78 more points to reach Buy.",
+    "A move above the 200-day average ($118.17) would lift Trend.",
     "Next earnings report: 2027-02-23."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 124.14840087890624,
-    "ma200": 118.07535026550293,
+    "ma50": 123.8724008178711,
+    "ma200": 118.16775024414062,
     "low52": 93.61000061035156,
     "high52": 134.5,
-    "return_12m": 0.13994456909664854,
-    "return_12_1": 0.21466748064996333,
-    "volatility": 0.19575640302233452,
+    "return_12m": 0.13927550044792847,
+    "return_12_1": 0.1976113390080989,
+    "volatility": 0.19567679133041815,
     "beta": 1.224,
-    "market_cap": 139392218275.18002,
-    "forward_pe": 11.061258513462123,
-    "trailing_pe": 14.149877149877149,
+    "market_cap": 139682669155.42,
+    "forward_pe": 11.084306803471073,
+    "trailing_pe": 14.179361179361178,
     "peg": 12.49,
-    "price_to_book": 1.605542313107236,
+    "price_to_book": 1.6088877737353462,
     "eps_growth_next": 0.2792285012285012,
     "roe": 0.12088,
     "profit_margin": 0.29518998,
     "debt_to_equity": null,
     "fcf_yield": null,
-    "dividend_yield": 0.039590206633096016,
+    "dividend_yield": 0.03950788424883035,
     "payout_ratio": 0.5504,
     "cash_payout": null,
     "dividend_cagr_5y": 0.044708438422444985,
@@ -3781,7 +3757,7 @@
     119.18,
     114.6,
     113.65,
-    115.18
+    115.42
    ]
   },
   {
@@ -3791,28 +3767,28 @@
    "sector": "Energy",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 98.15,
-   "day_change": 0.00749336245795873,
-   "week_change": 0.06719582715178452,
+   "price": 98.67,
+   "day_change": 0.005297978960594252,
+   "week_change": 0.060511577794690075,
    "industry": "Oil & Gas Midstream",
    "ex_dividend_date": "2026-12-31",
    "lenses": {
-    "trend": 8.8,
+    "trend": 8.9,
     "garp": 3.1,
     "quality": 4.4,
     "dividend": 3.4
    },
    "notes": {
     "trend": [
-     "+8.6% vs. the 200-day average ($90.37)",
-     "+7.9% vs. the 50-day average ($90.99)",
+     "+9.1% vs. the 200-day average ($90.43)",
+     "+8.1% vs. the 50-day average ($91.27)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +16.0% vs. +6.3% for the S&P/TSX Composite",
-     "94% of the way up its 52-week range ($73.64\u2013$99.60)"
+     "12-month return, leaving out the last month, +15.9% vs. +6.1% for the S&P/TSX Composite",
+     "96% of the way up its 52-week range ($73.64\u2013$99.60)"
     ],
     "garp": [
      "PEG 1.85",
-     "Forward P/E 24.8: cheaper than 8% of the 13 other Energy stocks scored",
+     "Forward P/E 25.0: cheaper than 8% of the 13 other Energy stocks scored",
      "+6.5% expected EPS growth next year"
     ],
     "quality": [
@@ -3823,7 +3799,7 @@
      "EPS rose in 2 of the last 3 years"
     ],
     "dividend": [
-     "Yield 3.58%",
+     "Yield 3.56%",
      "+2.2% dividend growth per year over 5 years",
      "Dividends use 43% of operating cash flow",
      "0 straight calendar years of increases"
@@ -3835,41 +3811,41 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 5.18,
+   "composite": 5.21,
    "risk_penalty": 0,
-   "adjusted": 5.18,
+   "adjusted": 5.21,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.07,
+   "score_change": 0.03,
    "reasons": [],
    "triggers": [
-    "Needs 1.82 more points to reach Buy.",
-    "A move below the 200-day average ($90.37) would cut Trend.",
-    "Forward P/E falling below 20 (now 24.8) would lift GARP.",
+    "Needs 1.79 more points to reach Buy.",
+    "A move below the 200-day average ($90.43) would cut Trend.",
+    "Forward P/E falling below 20 (now 25.0) would lift GARP.",
     "Next earnings report: 2027-02-12."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 90.99119995117188,
-    "ma200": 90.36505001068116,
+    "ma50": 91.27239990234375,
+    "ma200": 90.42970001220704,
     "low52": 73.63999938964844,
     "high52": 99.5999984741211,
-    "return_12m": 0.28367777532201166,
-    "return_12_1": 0.1600836778751049,
-    "volatility": 0.19525920294981744,
+    "return_12m": 0.2930153495704504,
+    "return_12_1": 0.15895695545657196,
+    "volatility": 0.19494130486827274,
     "beta": 0.909,
-    "market_cap": 102249420842.40001,
-    "forward_pe": 24.8359662240981,
-    "trailing_pe": 26.455525606469003,
+    "market_cap": 102791139628.32,
+    "forward_pe": 24.967547502106566,
+    "trailing_pe": 26.59568733153639,
     "peg": 1.85,
-    "price_to_book": 3.9966609658767003,
+    "price_to_book": 4.017835328609822,
     "eps_growth_next": 0.06521024258760111,
     "roe": 0.12145001,
     "profit_margin": 0.2505,
     "debt_to_equity": 168.376,
-    "fcf_yield": 0.004844770795949405,
-    "dividend_yield": 0.035761589403973504,
+    "fcf_yield": 0.004819238407037946,
+    "dividend_yield": 0.035573122529644265,
     "payout_ratio": 0.9387,
     "cash_payout": 0.4303909845762711,
     "dividend_cagr_5y": 0.022472757812224353,
@@ -3951,7 +3927,7 @@
     95.47,
     92.17,
     96.08,
-    98.15
+    98.67
    ]
   },
   {
@@ -3961,28 +3937,28 @@
    "sector": "Utilities",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 55.06,
-   "day_change": 0.013063531170253606,
-   "week_change": -0.0012697205417742108,
+   "price": 55.45,
+   "day_change": 0.0070831707214162876,
+   "week_change": 0.011123278786547841,
    "industry": "Utilities - Diversified",
    "ex_dividend_date": "2026-11-05",
    "lenses": {
-    "trend": 9.4,
+    "trend": 9.5,
     "garp": 5.3,
     "quality": 2.1,
     "dividend": 3.9
    },
    "notes": {
     "trend": [
-     "+7.1% vs. the 200-day average ($51.41)",
-     "+3.7% vs. the 50-day average ($53.08)",
+     "+7.8% vs. the 200-day average ($51.45)",
+     "+4.2% vs. the 50-day average ($53.19)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +27.0% vs. +6.3% for the S&P/TSX Composite",
-     "89% of the way up its 52-week range ($42.21\u2013$56.60)"
+     "12-month return, leaving out the last month, +28.1% vs. +6.1% for the S&P/TSX Composite",
+     "92% of the way up its 52-week range ($42.21\u2013$56.60)"
     ],
     "garp": [
      "PEG 69.18",
-     "Forward P/E 20.0: cheaper than 71% of the 7 other Utilities stocks scored",
+     "Forward P/E 20.1: cheaper than 71% of the 7 other Utilities stocks scored",
      "+1866.7% expected EPS growth next year"
     ],
     "quality": [
@@ -3992,7 +3968,7 @@
      "EPS rose in 1 of the last 3 years"
     ],
     "dividend": [
-     "Yield 3.36%",
+     "Yield 3.34%",
      "+1.0% dividend growth per year over 5 years",
      "Dividends use 17% of operating cash flow",
      "5 straight calendar years of increases"
@@ -4004,45 +3980,46 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 5.52,
+   "composite": 5.55,
    "risk_penalty": 0.5,
-   "adjusted": 5.02,
+   "adjusted": 5.05,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.06,
+   "score_change": 0.03,
    "reasons": [
     {
      "type": "caution",
-     "text": "Stretched valuation (forward P/E 20.0)"
+     "text": "Stretched valuation (forward P/E 20.1)"
     }
    ],
    "triggers": [
-    "Needs 1.98 more points to reach Buy.",
-    "A move below the 200-day average ($51.41) would cut Trend.",
+    "Needs 1.95 more points to reach Buy.",
+    "A move below the 200-day average ($51.45) would cut Trend.",
+    "Forward P/E falling below 20 (now 20.1) would lift GARP.",
     "Next earnings report: 2027-02-25."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 53.07500007629395,
-    "ma200": 51.413549976348875,
+    "ma50": 53.19440010070801,
+    "ma200": 51.44944997787476,
     "low52": 42.209999084472656,
     "high52": 56.599998474121094,
-    "return_12m": 0.3007323173063787,
-    "return_12_1": 0.27002116692782874,
-    "volatility": 0.16848335645556833,
+    "return_12m": 0.311494852504383,
+    "return_12_1": 0.280510902383446,
+    "volatility": 0.16842368788543471,
     "beta": 0.526,
-    "market_cap": 11330425029.220001,
-    "forward_pe": 19.99760290266695,
-    "trailing_pe": 393.2857142857143,
+    "market_cap": 11410680491.650002,
+    "forward_pe": 20.13924956325613,
+    "trailing_pe": 396.07142857142856,
     "peg": 69.18,
-    "price_to_book": 3.023447366976004,
+    "price_to_book": 3.044862994893197,
     "eps_growth_next": 18.666642857142854,
     "roe": 0.018760001,
     "profit_margin": 0.030480001,
     "debt_to_equity": 184.152,
-    "fcf_yield": -0.04892799471955588,
-    "dividend_yield": 0.033599709407918635,
+    "fcf_yield": -0.04858386635272762,
+    "dividend_yield": 0.033363390441839495,
     "payout_ratio": 13.175699,
     "cash_payout": 0.17288783405070063,
     "dividend_cagr_5y": 0.009805797673485328,
@@ -4124,7 +4101,7 @@
     55.45,
     55.56,
     54.27,
-    55.06
+    55.45
    ]
   },
   {
@@ -4134,39 +4111,39 @@
    "sector": "Basic Materials",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 50.86,
-   "day_change": 0.014967072258328162,
-   "week_change": 0.038171032206898436,
+   "price": 51.23,
+   "day_change": 0.007274851109802416,
+   "week_change": 0.03161497582860018,
    "industry": "Gold",
    "ex_dividend_date": "2026-11-30",
    "lenses": {
-    "trend": 0.8,
+    "trend": 1.2,
     "garp": 7.6,
     "quality": 9.7,
     "dividend": 4.8
    },
    "notes": {
     "trend": [
-     "\u22128.9% vs. the 200-day average ($55.84)",
-     "\u22123.2% vs. the 50-day average ($52.57)",
+     "\u22128.2% vs. the 200-day average ($55.79)",
+     "\u22122.3% vs. the 50-day average ($52.44)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u221222.1% vs. +6.3% for the S&P/TSX Composite",
-     "21% of the way up its 52-week range ($45.24\u2013$71.86)"
+     "12-month return, leaving out the last month, \u221222.7% vs. +6.1% for the S&P/TSX Composite",
+     "23% of the way up its 52-week range ($45.24\u2013$71.86)"
     ],
     "garp": [
      "PEG 0.33",
-     "Forward P/E 8.8: cheaper than 80% of the 10 other Basic Materials stocks scored",
+     "Forward P/E 8.9: cheaper than 80% of the 10 other Basic Materials stocks scored",
      "+6.5% expected EPS growth next year"
     ],
     "quality": [
      "Return on equity 27.0%",
      "Profit margin 30.3%",
      "Debt-to-equity 0.13",
-     "Free cash flow yield +6.5%",
+     "Free cash flow yield +6.4%",
      "EPS rose in 3 of the last 3 years"
     ],
     "dividend": [
-     "Yield 2.57%",
+     "Yield 2.55%",
      "+6.0% dividend growth per year over 5 years",
      "Payout ratio 24% of earnings",
      "2 straight calendar years of increases"
@@ -4178,17 +4155,13 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 5.66,
+   "composite": 5.78,
    "risk_penalty": 0.75,
-   "adjusted": 4.91,
+   "adjusted": 5.03,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.43,
+   "score_change": 0.12,
    "reasons": [
-    {
-     "type": "move",
-     "text": "Score up 0.43 since the last update"
-    },
     {
      "type": "caution",
      "text": "Very volatile (47% a year)"
@@ -4199,32 +4172,32 @@
     }
    ],
    "triggers": [
-    "Needs 2.09 more points to reach Buy.",
-    "A move above the 200-day average ($55.84) would lift Trend.",
+    "Needs 1.97 more points to reach Buy.",
+    "A move above the 200-day average ($55.79) would lift Trend.",
     "Next earnings report: 2027-02-04."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 52.56660011291504,
-    "ma200": 55.839700069427494,
+    "ma50": 52.44000007629395,
+    "ma200": 55.78720006942749,
     "low52": 45.2400016784668,
     "high52": 71.86000061035156,
-    "return_12m": -0.1872802952665814,
-    "return_12_1": -0.22083737783886492,
-    "volatility": 0.4739471396414994,
+    "return_12m": -0.17450856576544704,
+    "return_12_1": -0.22703834741859763,
+    "volatility": 0.47400588623680917,
     "beta": 1.199,
-    "market_cap": 82832274380.0,
-    "forward_pe": 8.794548099512161,
-    "trailing_pe": 9.366482504604052,
+    "market_cap": 83434868590.0,
+    "forward_pe": 8.858527312976957,
+    "trailing_pe": 9.43462246777164,
     "peg": 0.33,
-    "price_to_book": 2.1390578547857295,
+    "price_to_book": 2.1546192273038325,
     "eps_growth_next": 0.06503283609576438,
     "roe": 0.27011,
     "profit_margin": 0.30315,
     "debt_to_equity": 12.532,
-    "fcf_yield": 0.0648750719477709,
-    "dividend_yield": 0.02571765631144318,
+    "fcf_yield": 0.06440652272620784,
+    "dividend_yield": 0.025531914893617023,
     "payout_ratio": 0.2417,
     "cash_payout": 0.22487615995518637,
     "dividend_cagr_5y": 0.06030689427453173,
@@ -4306,189 +4279,7 @@
     53.99,
     50.67,
     50.04,
-    50.86
-   ]
-  },
-  {
-   "symbol": "MG.TO",
-   "name": "Magna International Inc.",
-   "held": false,
-   "sector": "Consumer Cyclical",
-   "currency": "CAD",
-   "financial_currency": "USD",
-   "price": 88.15,
-   "day_change": 0.01625551875530218,
-   "week_change": 0.05796929727250966,
-   "industry": "Auto Parts",
-   "ex_dividend_date": "2026-11-13",
-   "lenses": {
-    "trend": 6.7,
-    "garp": 6.0,
-    "quality": 4.7,
-    "dividend": 3.9
-   },
-   "notes": {
-    "trend": [
-     "\u22120.7% vs. the 200-day average ($88.78)",
-     "\u22121.1% vs. the 50-day average ($89.16)",
-     "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +19.6% vs. +6.3% for the S&P/TSX Composite",
-     "60% of the way up its 52-week range ($69.61\u2013$100.49)"
-    ],
-    "garp": [
-     "PEG 6.66",
-     "Forward P/E 8.0: cheaper than 100% of the 5 other Consumer Cyclical stocks scored",
-     "+158.9% expected EPS growth next year"
-    ],
-    "quality": [
-     "Return on equity 7.1%",
-     "Profit margin 2.0%",
-     "Debt-to-equity 0.54",
-     "Free cash flow yield +10.3%",
-     "EPS rose in 1 of the last 3 years"
-    ],
-    "dividend": [
-     "Yield 3.20%",
-     "+5.0% dividend growth per year over 5 years",
-     "Payout ratio 64% of earnings",
-     "5 straight calendar years of increases"
-    ]
-   },
-   "weights": {
-    "trend": 0.3,
-    "garp": 0.3,
-    "quality": 0.25,
-    "dividend": 0.15
-   },
-   "composite": 5.57,
-   "risk_penalty": 0.75,
-   "adjusted": 4.82,
-   "rating": "Don't buy",
-   "borderline": false,
-   "score_change": 0.3,
-   "reasons": [
-    {
-     "type": "move",
-     "text": "Score up 0.30 since the last update"
-    },
-    {
-     "type": "caution",
-     "text": "High beta (1.79): moves much more than the market"
-    },
-    {
-     "type": "caution",
-     "text": "Volatile (38% a year)"
-    }
-   ],
-   "triggers": [
-    "Needs 2.18 more points to reach Buy.",
-    "A move above the 200-day average ($88.78) would lift Trend.",
-    "Next earnings report: 2027-02-12."
-   ],
-   "rating_kept": false,
-   "reit": false,
-   "metrics": {
-    "ma50": 89.16439987182618,
-    "ma200": 88.78269981384277,
-    "low52": 69.61000061035156,
-    "high52": 100.48999786376953,
-    "return_12m": 0.19460632107581177,
-    "return_12_1": 0.1960970462280922,
-    "volatility": 0.38220469785939243,
-    "beta": 1.792,
-    "market_cap": 22776505436.850002,
-    "forward_pe": 7.9915578687607605,
-    "trailing_pe": 20.6924882629108,
-    "peg": 6.66,
-    "price_to_book": 1.40761674755739,
-    "eps_growth_next": 1.5892934272300474,
-    "roe": 0.07091,
-    "profit_margin": 0.01985,
-    "debt_to_equity": 53.988,
-    "fcf_yield": 0.102512428277185,
-    "dividend_yield": 0.03199092456040839,
-    "payout_ratio": 0.64169997,
-    "cash_payout": 0.15968474640356592,
-    "dividend_cagr_5y": 0.05033941879486581,
-    "dividend_years_raised": 5,
-    "target_price": 102.359055,
-    "analyst_rating": "buy",
-    "analyst_count": 7.0
-   },
-   "next_earnings": "2027-02-12",
-   "news": [
-    {
-     "title": "OEM sector outlook: sentiment and stock pick",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/oem-sector-outlook-sentiment-stock-205804787.html",
-     "source": "Investing.com",
-     "published": "2026-12-22T20:58:04Z"
-    },
-    {
-     "title": "Carney Says a Tariff Deal Is Near Despite Trump\u2019s \u201c$90 Billion a Year\u201d Complaint. That Would Spare GM and Ford",
-     "url": "https://www.tikr.com/blog/carney-says-a-tariff-deal-is-near-despite-trumps-90-billion-a-year-complaint-that-would-spare-gm-and-ford?ref=yahoofinance&tlnk=yf-261222-jxv6694f",
-     "source": "TIKR",
-     "published": "2026-12-22T06:39:19Z"
-    },
-    {
-     "title": "Are Options Traders Betting on a Big Move in Magna International Stock?",
-     "url": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-121700228.html",
-     "source": "Zacks",
-     "published": "2026-12-21T12:17:00Z"
-    }
-   ],
-   "chart": [
-    75.02,
-    78.18,
-    76.32,
-    72.9,
-    69.61,
-    73.8,
-    93.52,
-    88.86,
-    86.01,
-    79.95,
-    75.59,
-    71.65,
-    75.5,
-    76.73,
-    80.02,
-    83.03,
-    85.96,
-    82.68,
-    86.32,
-    83.05,
-    89.19,
-    89.35,
-    92.13,
-    93.21,
-    91.94,
-    91.49,
-    90.34,
-    91.04,
-    93.17,
-    92.55,
-    96.14,
-    98.04,
-    97.56,
-    100.44,
-    91.48,
-    95.35,
-    91.64,
-    88.58,
-    91.95,
-    92.04,
-    91.24,
-    93.19,
-    89.49,
-    88.91,
-    87.38,
-    88.07,
-    84.01,
-    88.89,
-    91.51,
-    93.35,
-    85.71,
-    88.15
+    51.23
    ]
   },
   {
@@ -4498,28 +4289,28 @@
    "sector": "Technology",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 327.32,
-   "day_change": 0.007324444097158045,
-   "week_change": -0.016879903514076977,
+   "price": 328.88,
+   "day_change": 0.004765970682166554,
+   "week_change": -0.048627375509487036,
    "industry": "Electronic Components",
    "ex_dividend_date": null,
    "lenses": {
-    "trend": 0.7,
+    "trend": 1.0,
     "garp": 10.0,
     "quality": 7.7,
     "dividend": null
    },
    "notes": {
     "trend": [
-     "\u221226.6% vs. the 200-day average ($445.75)",
-     "\u22122.7% vs. the 50-day average ($336.57)",
+     "\u221226.2% vs. the 200-day average ($445.58)",
+     "\u22121.6% vs. the 50-day average ($334.22)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u221226.3% vs. +6.3% for the S&P/TSX Composite",
-     "15% of the way up its 52-week range ($269.23\u2013$652.82)"
+     "12-month return, leaving out the last month, \u221233.6% vs. +6.1% for the S&P/TSX Composite",
+     "16% of the way up its 52-week range ($269.23\u2013$652.82)"
     ],
     "garp": [
      "PEG 0.34",
-     "Forward P/E 10.4: cheaper than 90% of the 10 other Technology stocks scored",
+     "Forward P/E 10.5: cheaper than 90% of the 10 other Technology stocks scored",
      "+112.9% expected EPS growth next year"
     ],
     "quality": [
@@ -4538,12 +4329,12 @@
     "garp": 0.3529,
     "quality": 0.2941
    },
-   "composite": 6.04,
+   "composite": 6.15,
    "risk_penalty": 1.25,
-   "adjusted": 4.79,
+   "adjusted": 4.9,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.14,
+   "score_change": 0.11,
    "reasons": [
     {
      "type": "caution",
@@ -4559,31 +4350,31 @@
     }
    ],
    "triggers": [
-    "Needs 2.21 more points to reach Buy.",
-    "A move above the 200-day average ($445.75) would lift Trend.",
+    "Needs 2.10 more points to reach Buy.",
+    "A move above the 200-day average ($445.58) would lift Trend.",
     "Next earnings report: 2027-01-27."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 336.5736022949219,
-    "ma200": 445.7465502929688,
+    "ma50": 334.2172021484375,
+    "ma200": 445.584150390625,
     "low52": 269.2300109863281,
     "high52": 652.8200073242188,
-    "return_12m": -0.2127377733522383,
-    "return_12_1": -0.26271732774141654,
-    "volatility": 0.8129666816671263,
+    "return_12m": -0.2222852793100233,
+    "return_12_1": -0.33598187535307233,
+    "volatility": 0.8128490715482958,
     "beta": 1.412,
-    "market_cap": 41278916994.56,
-    "forward_pe": 10.449801842615615,
-    "trailing_pe": 22.251529571719917,
+    "market_cap": 41475651415.04,
+    "forward_pe": 10.49960537088911,
+    "trailing_pe": 22.35757987763426,
     "peg": 0.34,
-    "price_to_book": 4.7298598602000705,
+    "price_to_book": 4.752402269407916,
     "eps_growth_next": 1.1293733514615907,
     "roe": 0.30228,
     "profit_margin": 0.06834,
     "debt_to_equity": 16.593,
-    "fcf_yield": 0.019446973768856183,
+    "fcf_yield": 0.0193547295488385,
     "dividend_yield": null,
     "payout_ratio": 0.0,
     "cash_payout": null,
@@ -4666,7 +4457,7 @@
     291.99,
     291.0,
     352.1,
-    327.32
+    328.88
    ]
   },
   {
@@ -4676,39 +4467,39 @@
    "sector": "Technology",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 2783.72,
-   "day_change": 0.01125055697143762,
-   "week_change": 0.005286915569461703,
+   "price": 2818.1799,
+   "day_change": 0.012379104687313847,
+   "week_change": 0.0020302300102683635,
    "industry": "Software - Application",
    "ex_dividend_date": "2026-12-18",
    "lenses": {
-    "trend": 3.7,
+    "trend": 3.9,
     "garp": 7.3,
     "quality": 7.1,
     "dividend": 4.1
    },
    "notes": {
     "trend": [
-     "\u22123.3% vs. the 200-day average ($2,879.96)",
-     "\u221212.8% vs. the 50-day average ($3,192.37)",
+     "\u22122.2% vs. the 200-day average ($2,880.55)",
+     "\u221211.5% vs. the 50-day average ($3,183.06)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, \u22126.7% vs. +6.3% for the S&P/TSX Composite",
-     "41% of the way up its 52-week range ($2,258.18\u2013$3,526.52)"
+     "12-month return, leaving out the last month, \u22126.1% vs. +6.1% for the S&P/TSX Composite",
+     "44% of the way up its 52-week range ($2,258.18\u2013$3,526.52)"
     ],
     "garp": [
      "PEG 1.89",
-     "Forward P/E 14.5: cheaper than 70% of the 10 other Technology stocks scored",
+     "Forward P/E 14.7: cheaper than 70% of the 10 other Technology stocks scored",
      "+204.9% expected EPS growth next year"
     ],
     "quality": [
      "Return on equity 24.2%",
      "Profit margin 7.3%",
      "Debt-to-equity 1.13",
-     "Free cash flow yield +5.4%",
+     "Free cash flow yield +5.3%",
      "EPS rose in 2 of the last 3 years"
     ],
     "dividend": [
-     "Yield 0.21%",
+     "Yield 0.20%",
      "+2.4% dividend growth per year over 5 years",
      "Payout ratio 9% of earnings",
      "4 straight calendar years of increases"
@@ -4720,12 +4511,12 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 5.69,
+   "composite": 5.75,
    "risk_penalty": 1.0,
-   "adjusted": 4.69,
+   "adjusted": 4.75,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.03,
+   "score_change": 0.06,
    "reasons": [
     {
      "type": "caution",
@@ -4733,40 +4524,40 @@
     },
     {
      "type": "caution",
-     "text": "Stretched valuation (forward P/E 14.5)"
+     "text": "Stretched valuation (forward P/E 14.7)"
     },
     {
      "type": "caution",
-     "text": "Drawdown: 21% below its 52-week high"
+     "text": "Drawdown: 20% below its 52-week high"
     }
    ],
    "triggers": [
-    "Needs 2.31 more points to reach Buy.",
-    "A move above the 200-day average ($2,879.96) would lift Trend.",
+    "Needs 2.25 more points to reach Buy.",
+    "A move above the 200-day average ($2,880.55) would lift Trend.",
     "Next earnings report: 2027-03-08."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 3192.36701171875,
-    "ma200": 2879.9551037597657,
+    "ma50": 3183.05541015625,
+    "ma200": 2880.5456030273435,
     "low52": 2258.179931640625,
     "high52": 3526.52001953125,
-    "return_12m": -0.16437931102967684,
-    "return_12_1": -0.0667062804363211,
-    "volatility": 0.4434155217485273,
+    "return_12m": -0.15017022708920957,
+    "return_12_1": -0.060943756887269385,
+    "volatility": 0.44353527291238615,
     "beta": 0.749,
-    "market_cap": 58991285891.6,
-    "forward_pe": 14.47182757744792,
-    "trailing_pe": 44.129993658845905,
+    "market_cap": 59721543896.247,
+    "forward_pe": 14.65097552736246,
+    "trailing_pe": 44.676282498414714,
     "peg": 1.89,
-    "price_to_book": 9.75305984857342,
+    "price_to_book": 9.87379378268887,
     "eps_growth_next": 2.0493725428027902,
     "roe": 0.24221,
     "profit_margin": 0.07293,
     "debt_to_equity": 113.113,
-    "fcf_yield": 0.05377912890099832,
-    "dividend_yield": 0.0020727659391030708,
+    "fcf_yield": 0.05312153305198403,
+    "dividend_yield": 0.002047420748405735,
     "payout_ratio": 0.088,
     "cash_payout": 0.04245664170138889,
     "dividend_cagr_5y": 0.023881628296514634,
@@ -4848,7 +4639,185 @@
     3128.24,
     2947.3,
     2866.6599,
-    2783.72
+    2818.1799
+   ]
+  },
+  {
+   "symbol": "MG.TO",
+   "name": "Magna International Inc.",
+   "held": false,
+   "sector": "Consumer Cyclical",
+   "currency": "CAD",
+   "financial_currency": "USD",
+   "price": 87.41,
+   "day_change": -0.008394757242883188,
+   "week_change": 0.02847400704985148,
+   "industry": "Auto Parts",
+   "ex_dividend_date": "2026-11-13",
+   "lenses": {
+    "trend": 6.4,
+    "garp": 6.0,
+    "quality": 4.7,
+    "dividend": 3.9
+   },
+   "notes": {
+    "trend": [
+     "\u22121.6% vs. the 200-day average ($88.83)",
+     "\u22121.8% vs. the 50-day average ($89.03)",
+     "50-day average above the 200-day",
+     "12-month return, leaving out the last month, +19.9% vs. +6.1% for the S&P/TSX Composite",
+     "58% of the way up its 52-week range ($69.61\u2013$100.49)"
+    ],
+    "garp": [
+     "PEG 6.66",
+     "Forward P/E 7.9: cheaper than 100% of the 5 other Consumer Cyclical stocks scored",
+     "+158.9% expected EPS growth next year"
+    ],
+    "quality": [
+     "Return on equity 7.1%",
+     "Profit margin 2.0%",
+     "Debt-to-equity 0.54",
+     "Free cash flow yield +10.3%",
+     "EPS rose in 1 of the last 3 years"
+    ],
+    "dividend": [
+     "Yield 3.23%",
+     "+5.0% dividend growth per year over 5 years",
+     "Payout ratio 64% of earnings",
+     "5 straight calendar years of increases"
+    ]
+   },
+   "weights": {
+    "trend": 0.3,
+    "garp": 0.3,
+    "quality": 0.25,
+    "dividend": 0.15
+   },
+   "composite": 5.48,
+   "risk_penalty": 0.75,
+   "adjusted": 4.73,
+   "rating": "Don't buy",
+   "borderline": false,
+   "score_change": -0.09,
+   "reasons": [
+    {
+     "type": "caution",
+     "text": "High beta (1.79): moves much more than the market"
+    },
+    {
+     "type": "caution",
+     "text": "Volatile (38% a year)"
+    }
+   ],
+   "triggers": [
+    "Needs 2.27 more points to reach Buy.",
+    "A move above the 200-day average ($88.83) would lift Trend.",
+    "Next earnings report: 2027-02-12."
+   ],
+   "rating_kept": false,
+   "reit": false,
+   "metrics": {
+    "ma50": 89.03080001831054,
+    "ma200": 88.82689983367919,
+    "low52": 69.61000061035156,
+    "high52": 100.48999786376953,
+    "return_12m": 0.18973733782214897,
+    "return_12_1": 0.1992649945066698,
+    "volatility": 0.38210639364086274,
+    "beta": 1.792,
+    "market_cap": 22585301647.59,
+    "forward_pe": 7.92447048563106,
+    "trailing_pe": 20.518779342723004,
+    "peg": 6.66,
+    "price_to_book": 1.395800112353845,
+    "eps_growth_next": 1.5892934272300474,
+    "roe": 0.07091,
+    "profit_margin": 0.01985,
+    "debt_to_equity": 53.988,
+    "fcf_yield": 0.10338028317851343,
+    "dividend_yield": 0.03226175494794646,
+    "payout_ratio": 0.64169997,
+    "cash_payout": 0.15968474640356592,
+    "dividend_cagr_5y": 0.05033941879486581,
+    "dividend_years_raised": 5,
+    "target_price": 102.359055,
+    "analyst_rating": "buy",
+    "analyst_count": 7.0
+   },
+   "next_earnings": "2027-02-12",
+   "news": [
+    {
+     "title": "OEM sector outlook: sentiment and stock pick",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/oem-sector-outlook-sentiment-stock-205804787.html",
+     "source": "Investing.com",
+     "published": "2026-12-22T20:58:04Z"
+    },
+    {
+     "title": "Carney Says a Tariff Deal Is Near Despite Trump\u2019s \u201c$90 Billion a Year\u201d Complaint. That Would Spare GM and Ford",
+     "url": "https://www.tikr.com/blog/carney-says-a-tariff-deal-is-near-despite-trumps-90-billion-a-year-complaint-that-would-spare-gm-and-ford?ref=yahoofinance&tlnk=yf-261222-jxv6694f",
+     "source": "TIKR",
+     "published": "2026-12-22T06:39:19Z"
+    },
+    {
+     "title": "Are Options Traders Betting on a Big Move in Magna International Stock?",
+     "url": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-121700228.html",
+     "source": "Zacks",
+     "published": "2026-12-21T12:17:00Z"
+    }
+   ],
+   "chart": [
+    75.02,
+    78.18,
+    76.32,
+    72.9,
+    69.61,
+    73.8,
+    93.52,
+    88.86,
+    86.01,
+    79.95,
+    75.59,
+    71.65,
+    75.5,
+    76.73,
+    80.02,
+    83.03,
+    85.96,
+    82.68,
+    86.32,
+    83.05,
+    89.19,
+    89.35,
+    92.13,
+    93.21,
+    91.94,
+    91.49,
+    90.34,
+    91.04,
+    93.17,
+    92.55,
+    96.14,
+    98.04,
+    97.56,
+    100.44,
+    91.48,
+    95.35,
+    91.64,
+    88.58,
+    91.95,
+    92.04,
+    91.24,
+    93.19,
+    89.49,
+    88.91,
+    87.38,
+    88.07,
+    84.01,
+    88.89,
+    91.51,
+    93.35,
+    85.71,
+    87.41
    ]
   },
   {
@@ -4858,28 +4827,28 @@
    "sector": "Utilities",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 57.81,
-   "day_change": 0.004867071092219621,
-   "week_change": 0.005566179952714689,
+   "price": 57.99,
+   "day_change": 0.0031136533627369456,
+   "week_change": 0.01987339176900238,
    "industry": "Utilities - Regulated Electric",
    "ex_dividend_date": "2026-12-09",
    "lenses": {
-    "trend": 7.4,
+    "trend": 7.6,
     "garp": 1.1,
     "quality": 5.3,
     "dividend": 5.1
    },
    "notes": {
     "trend": [
-     "+2.3% vs. the 200-day average ($56.50)",
-     "+2.2% vs. the 50-day average ($56.59)",
+     "+2.6% vs. the 200-day average ($56.50)",
+     "+2.3% vs. the 50-day average ($56.70)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +6.0% vs. +6.3% for the S&P/TSX Composite",
-     "75% of the way up its 52-week range ($50.64\u2013$60.19)"
+     "12-month return, leaving out the last month, +6.9% vs. +6.1% for the S&P/TSX Composite",
+     "77% of the way up its 52-week range ($50.64\u2013$60.19)"
     ],
     "garp": [
      "PEG 3.17",
-     "Forward P/E 24.1: cheaper than 29% of the 7 other Utilities stocks scored",
+     "Forward P/E 24.2: cheaper than 29% of the 7 other Utilities stocks scored",
      "+2.4% expected EPS growth next year"
     ],
     "quality": [
@@ -4889,7 +4858,7 @@
      "EPS rose in 3 of the last 3 years"
     ],
     "dividend": [
-     "Yield 2.44%",
+     "Yield 2.43%",
      "+5.8% dividend growth per year over 5 years",
      "Dividends use 30% of operating cash flow",
      "5 straight calendar years of increases"
@@ -4901,46 +4870,41 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 4.64,
+   "composite": 4.7,
    "risk_penalty": 0,
-   "adjusted": 4.64,
+   "adjusted": 4.7,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.63,
-   "reasons": [
-    {
-     "type": "move",
-     "text": "Score up 0.63 since the last update"
-    }
-   ],
+   "score_change": 0.06,
+   "reasons": [],
    "triggers": [
-    "Needs 2.36 more points to reach Buy.",
+    "Needs 2.30 more points to reach Buy.",
     "A move below the 200-day average ($56.50) would cut Trend.",
-    "Forward P/E falling below 20 (now 24.1) would lift GARP.",
+    "Forward P/E falling below 20 (now 24.2) would lift GARP.",
     "Next earnings report: 2027-02-12."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 56.59300018310547,
-    "ma200": 56.50055013656616,
+    "ma50": 56.69760025024414,
+    "ma200": 56.49715015411377,
     "low52": 50.63999938964844,
     "high52": 60.189998626708984,
-    "return_12m": 0.07075383545223657,
-    "return_12_1": 0.05982588334544481,
-    "volatility": 0.15620392053191565,
+    "return_12m": 0.07708026586399308,
+    "return_12_1": 0.06909363317533934,
+    "volatility": 0.1561269907085539,
     "beta": 0.411,
-    "market_cap": 34691638787.4,
-    "forward_pe": 24.11623851756677,
-    "trailing_pe": 24.705128205128208,
+    "market_cap": 34799656344.6,
+    "forward_pe": 24.191327999199046,
+    "trailing_pe": 24.782051282051285,
     "peg": 3.17,
-    "price_to_book": 2.6297593595050723,
+    "price_to_book": 2.6379475048901426,
     "eps_growth_next": 0.024418803418803314,
     "roe": 0.10904,
     "profit_margin": 0.14491999,
     "debt_to_equity": 148.46,
-    "fcf_yield": -0.024948375523682367,
-    "dividend_yield": 0.024390243902439022,
+    "fcf_yield": -0.024870936179066695,
+    "dividend_yield": 0.024314536989136055,
     "payout_ratio": 0.5865,
     "cash_payout": 0.2980406876806608,
     "dividend_cagr_5y": 0.05760793139947107,
@@ -5022,198 +4986,8 @@
     58.65,
     58.37,
     56.81,
-    57.81
+    57.99
    ]
-  },
-  {
-   "symbol": "AMD",
-   "name": "Advanced Micro Devices, Inc.",
-   "held": true,
-   "sector": "Technology",
-   "currency": "USD",
-   "financial_currency": "USD",
-   "price": 487.62,
-   "day_change": 0.025187074467661885,
-   "week_change": 0.07298928819270256,
-   "industry": "Semiconductors",
-   "ex_dividend_date": "1995-04-27",
-   "lenses": {
-    "trend": 8.9,
-    "garp": 3.8,
-    "quality": 5.6,
-    "dividend": null
-   },
-   "notes": {
-    "trend": [
-     "+6.8% vs. the 200-day average ($456.70)",
-     "+0.1% vs. the 50-day average ($487.24)",
-     "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +111.0% vs. +4.7% for the S&P 500",
-     "65% of the way up its 52-week range ($190.95\u2013$649.42)"
-    ],
-    "garp": [
-     "PEG 14.26",
-     "Forward P/E 27.6: cheaper than 30% of the 10 other Technology stocks scored",
-     "+276.9% expected EPS growth next year"
-    ],
-    "quality": [
-     "Return on equity 12.0%",
-     "Profit margin 16.8%",
-     "Debt-to-equity 0.13",
-     "Free cash flow yield +0.9%",
-     "EPS rose in 2 of the last 3 years"
-    ],
-    "dividend": [
-     "Pays no dividend"
-    ]
-   },
-   "weights": {
-    "trend": 0.3529,
-    "garp": 0.3529,
-    "quality": 0.2941
-   },
-   "composite": 6.13,
-   "risk_penalty": 1.5,
-   "adjusted": 4.63,
-   "rating": "Sell",
-   "borderline": true,
-   "score_change": -0.25,
-   "reasons": [
-    {
-     "type": "caution",
-     "text": "Score down 0.25 since the last update"
-    },
-    {
-     "type": "caution",
-     "text": "High beta (2.57): moves much more than the market"
-    },
-    {
-     "type": "caution",
-     "text": "Very volatile (78% a year)"
-    },
-    {
-     "type": "caution",
-     "text": "Stretched valuation (forward P/E 27.6)"
-    },
-    {
-     "type": "caution",
-     "text": "Drawdown: 25% below its 52-week high"
-    }
-   ],
-   "triggers": [
-    "Needs 0.37 more points to reach Hold.",
-    "A move below the 200-day average ($456.70) would cut Trend.",
-    "Forward P/E falling below 20 (now 27.6) would lift GARP.",
-    "Next earnings report: 2027-02-02."
-   ],
-   "rating_kept": false,
-   "reit": false,
-   "metrics": {
-    "ma50": 487.2388006591797,
-    "ma200": 456.6966005706787,
-    "low52": 190.9499969482422,
-    "high52": 649.4199829101562,
-    "return_12m": 1.269055416316439,
-    "return_12_1": 1.110097740037658,
-    "volatility": 0.781920934963448,
-    "beta": 2.573,
-    "market_cap": 807043074706.26,
-    "forward_pe": 27.641854263790883,
-    "trailing_pe": 104.1923076923077,
-    "peg": 14.26,
-    "price_to_book": 11.693244766312558,
-    "eps_growth_next": 2.769367521367522,
-    "roe": 0.1196,
-    "profit_margin": 0.16769,
-    "debt_to_equity": 13.469,
-    "fcf_yield": 0.009116149249750736,
-    "dividend_yield": null,
-    "payout_ratio": 0.0,
-    "cash_payout": null,
-    "dividend_cagr_5y": null,
-    "dividend_years_raised": 0,
-    "target_price": 643.3347,
-    "analyst_rating": "strong_buy",
-    "analyst_count": 49.0
-   },
-   "next_earnings": "2027-02-02",
-   "news": [
-    {
-     "title": "Which cheap chip stocks are winning out",
-     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
-     "source": "Yahoo Finance Video",
-     "published": "2026-12-23T18:15:22Z"
-    },
-    {
-     "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
-     "source": "Motley Fool",
-     "published": "2026-12-23T23:10:10Z"
-    },
-    {
-     "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
-     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html",
-     "source": "GuruFocus.com",
-     "published": "2026-12-23T21:18:14Z"
-    }
-   ],
-   "chart": [
-    223.47,
-    203.17,
-    231.83,
-    259.68,
-    236.73,
-    208.44,
-    207.32,
-    200.15,
-    200.21,
-    192.43,
-    193.39,
-    201.33,
-    201.99,
-    217.5,
-    245.04,
-    278.39,
-    347.81,
-    360.54,
-    455.19,
-    424.1,
-    467.51,
-    516.1,
-    466.38,
-    511.57,
-    537.37,
-    521.58,
-    517.82,
-    557.89,
-    495.76,
-    521.95,
-    476.15,
-    483.36,
-    514.39,
-    473.25,
-    465.58,
-    477.57,
-    516.13,
-    559.82,
-    630.63,
-    633.91,
-    608.1,
-    528.75,
-    516.79,
-    504.8,
-    449.04,
-    534.06,
-    424.39,
-    424.54,
-    451.14,
-    420.28,
-    512.84,
-    487.62
-   ],
-   "cdr": "AMD.NE",
-   "cdr_price": 12.57,
-   "cdr_day_change": null
   },
   {
    "symbol": "AEM.TO",
@@ -5222,28 +4996,28 @@
    "sector": "Basic Materials",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 244.68,
-   "day_change": 0.019160241626304142,
-   "week_change": 0.02423706852913865,
+   "price": 245.76,
+   "day_change": 0.004413936011865793,
+   "week_change": 0.013652289545296847,
    "industry": "Gold",
    "ex_dividend_date": "2026-12-01",
    "lenses": {
-    "trend": 2.9,
+    "trend": 3.1,
     "garp": 4.4,
     "quality": 9.1,
     "dividend": 5.6
    },
    "notes": {
     "trend": [
-     "\u22123.4% vs. the 200-day average ($253.23)",
-     "\u22121.5% vs. the 50-day average ($248.47)",
+     "\u22122.8% vs. the 200-day average ($252.94)",
+     "\u22120.9% vs. the 50-day average ($248.06)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u22127.4% vs. +6.3% for the S&P/TSX Composite",
+     "12-month return, leaving out the last month, \u22129.8% vs. +6.1% for the S&P/TSX Composite",
      "35% of the way up its 52-week range ($191.66\u2013$344.78)"
     ],
     "garp": [
      "PEG 0.40",
-     "Forward P/E 15.9: cheaper than 20% of the 10 other Basic Materials stocks scored",
+     "Forward P/E 16.0: cheaper than 20% of the 10 other Basic Materials stocks scored",
      "\u22129.9% expected EPS growth next year"
     ],
     "quality": [
@@ -5266,17 +5040,13 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 5.3,
+   "composite": 5.37,
    "risk_penalty": 0.75,
-   "adjusted": 4.55,
+   "adjusted": 4.62,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.51,
+   "score_change": 0.07,
    "reasons": [
-    {
-     "type": "move",
-     "text": "Score up 0.51 since the last update"
-    },
     {
      "type": "caution",
      "text": "Very volatile (50% a year)"
@@ -5287,32 +5057,32 @@
     }
    ],
    "triggers": [
-    "Needs 2.45 more points to reach Buy.",
-    "A move above the 200-day average ($253.23) would lift Trend.",
+    "Needs 2.38 more points to reach Buy.",
+    "A move above the 200-day average ($252.94) would lift Trend.",
     "Next earnings report: 2027-02-11."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 248.46919921875,
-    "ma200": 253.22750045776368,
+    "ma50": 248.06079925537108,
+    "ma200": 252.94375038146973,
     "low52": 191.66000366210938,
     "high52": 344.7799987792969,
-    "return_12m": -0.014817232748939424,
-    "return_12_1": -0.07400549540039913,
-    "volatility": 0.5023718020644687,
+    "return_12m": -0.007751930820906638,
+    "return_12_1": -0.09823153783807692,
+    "volatility": 0.5023824072017397,
     "beta": 0.658,
-    "market_cap": 123697112971.08,
-    "forward_pe": 15.949225300993717,
-    "trailing_pe": 14.367586611861421,
+    "market_cap": 124243103170.56,
+    "forward_pe": 16.019624039448324,
+    "trailing_pe": 14.431004110393422,
     "peg": 0.4,
-    "price_to_book": 2.9740499917043115,
+    "price_to_book": 2.9871772354146295,
     "eps_growth_next": -0.09916711685261304,
     "roe": 0.23236,
     "profit_margin": 0.41009,
     "debt_to_equity": 1.108,
-    "fcf_yield": 0.030291330605881038,
-    "dividend_yield": 0.010626123916952755,
+    "fcf_yield": 0.030158214406929413,
+    "dividend_yield": 0.010579427083333334,
     "payout_ratio": 0.1426,
     "cash_payout": 0.1786745837800816,
     "dividend_cagr_5y": 0.0741126993741883,
@@ -5394,8 +5164,194 @@
     260.05,
     249.83,
     241.0,
-    244.68
+    245.76
    ]
+  },
+  {
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "held": true,
+   "sector": "Technology",
+   "currency": "USD",
+   "financial_currency": "USD",
+   "price": 481.1,
+   "day_change": -0.01337104523801358,
+   "week_change": -0.05142156029198386,
+   "industry": "Semiconductors",
+   "ex_dividend_date": "1995-04-27",
+   "lenses": {
+    "trend": 8.7,
+    "garp": 3.8,
+    "quality": 5.6,
+    "dividend": null
+   },
+   "notes": {
+    "trend": [
+     "+5.0% vs. the 200-day average ($458.08)",
+     "\u22120.9% vs. the 50-day average ($485.44)",
+     "50-day average above the 200-day",
+     "12-month return, leaving out the last month, +92.2% vs. +3.9% for the S&P 500",
+     "63% of the way up its 52-week range ($190.95\u2013$649.42)"
+    ],
+    "garp": [
+     "PEG 14.26",
+     "Forward P/E 27.3: cheaper than 30% of the 10 other Technology stocks scored",
+     "+276.9% expected EPS growth next year"
+    ],
+    "quality": [
+     "Return on equity 12.0%",
+     "Profit margin 16.8%",
+     "Debt-to-equity 0.13",
+     "Free cash flow yield +0.9%",
+     "EPS rose in 2 of the last 3 years"
+    ],
+    "dividend": [
+     "Pays no dividend"
+    ]
+   },
+   "weights": {
+    "trend": 0.3529,
+    "garp": 0.3529,
+    "quality": 0.2941
+   },
+   "composite": 6.06,
+   "risk_penalty": 1.5,
+   "adjusted": 4.56,
+   "rating": "Sell",
+   "borderline": true,
+   "score_change": -0.07,
+   "reasons": [
+    {
+     "type": "caution",
+     "text": "High beta (2.57): moves much more than the market"
+    },
+    {
+     "type": "caution",
+     "text": "Very volatile (78% a year)"
+    },
+    {
+     "type": "caution",
+     "text": "Stretched valuation (forward P/E 27.3)"
+    },
+    {
+     "type": "caution",
+     "text": "Drawdown: 26% below its 52-week high"
+    }
+   ],
+   "triggers": [
+    "Needs 0.44 more points to reach Hold.",
+    "A move below the 200-day average ($458.08) would cut Trend.",
+    "Forward P/E falling below 20 (now 27.3) would lift GARP.",
+    "Next earnings report: 2027-02-02."
+   ],
+   "rating_kept": false,
+   "reit": false,
+   "metrics": {
+    "ma50": 485.4444006347656,
+    "ma200": 458.077950592041,
+    "low52": 190.9499969482422,
+    "high52": 649.4199829101562,
+    "return_12m": 1.2372582827574896,
+    "return_12_1": 0.9218285059364455,
+    "volatility": 0.7821105500968181,
+    "beta": 2.573,
+    "market_cap": 796252047170.3,
+    "forward_pe": 27.27225316088305,
+    "trailing_pe": 102.79914529914531,
+    "peg": 14.26,
+    "price_to_book": 11.536893599673869,
+    "eps_growth_next": 2.769367521367522,
+    "roe": 0.1196,
+    "profit_margin": 0.16769,
+    "debt_to_equity": 13.469,
+    "fcf_yield": 0.009239693820751307,
+    "dividend_yield": null,
+    "payout_ratio": 0.0,
+    "cash_payout": null,
+    "dividend_cagr_5y": null,
+    "dividend_years_raised": 0,
+    "target_price": 643.3347,
+    "analyst_rating": "strong_buy",
+    "analyst_count": 49.0
+   },
+   "next_earnings": "2027-02-02",
+   "news": [
+    {
+     "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
+     "source": "Motley Fool",
+     "published": "2026-12-24T22:24:47Z"
+    },
+    {
+     "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+     "url": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning",
+     "source": "TheStreet",
+     "published": "2026-12-24T22:17:00Z"
+    },
+    {
+     "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+     "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
+     "source": "Reuters",
+     "published": "2026-12-24T21:48:42Z"
+    }
+   ],
+   "chart": [
+    223.47,
+    203.17,
+    231.83,
+    259.68,
+    236.73,
+    208.44,
+    207.32,
+    200.15,
+    200.21,
+    192.43,
+    193.39,
+    201.33,
+    201.99,
+    217.5,
+    245.04,
+    278.39,
+    347.81,
+    360.54,
+    455.19,
+    424.1,
+    467.51,
+    516.1,
+    466.38,
+    511.57,
+    537.37,
+    521.58,
+    517.82,
+    557.89,
+    495.76,
+    521.95,
+    476.15,
+    483.36,
+    514.39,
+    473.25,
+    465.58,
+    477.57,
+    516.13,
+    559.82,
+    630.63,
+    633.91,
+    608.1,
+    528.75,
+    516.79,
+    504.8,
+    449.04,
+    534.06,
+    424.39,
+    424.54,
+    451.14,
+    420.28,
+    512.84,
+    481.1
+   ],
+   "cdr": "AMD.NE",
+   "cdr_price": 12.39,
+   "cdr_day_change": null
   },
   {
    "symbol": "K.TO",
@@ -5404,9 +5360,9 @@
    "sector": "Basic Materials",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 26.79,
-   "day_change": 0.014004573738263915,
-   "week_change": 0.02408260977790322,
+   "price": 26.87,
+   "day_change": 0.002986185926544316,
+   "week_change": 0.005613829705599427,
    "industry": "Gold",
    "ex_dividend_date": "2026-11-19",
    "lenses": {
@@ -5417,11 +5373,11 @@
    },
    "notes": {
     "trend": [
-     "\u221226.4% vs. the 200-day average ($36.39)",
-     "\u22127.5% vs. the 50-day average ($28.95)",
+     "\u221226.0% vs. the 200-day average ($36.30)",
+     "\u22126.7% vs. the 50-day average ($28.81)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u221234.9% vs. +6.3% for the S&P/TSX Composite",
-     "7% of the way up its 52-week range ($24.81\u2013$51.92)"
+     "12-month return, leaving out the last month, \u221236.4% vs. +6.1% for the S&P/TSX Composite",
+     "8% of the way up its 52-week range ($24.81\u2013$51.92)"
     ],
     "garp": [
      "PEG 0.22",
@@ -5470,31 +5426,31 @@
    ],
    "triggers": [
     "Needs 3.26 more points to reach Buy.",
-    "A move above the 200-day average ($36.39) would lift Trend.",
+    "A move above the 200-day average ($36.30) would lift Trend.",
     "Next earnings report: 2027-02-17."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 28.948000106811524,
-    "ma200": 36.38555006980896,
+    "ma50": 28.809000129699708,
+    "ma200": 36.29860008239746,
     "low52": 24.809999465942383,
     "high52": 51.91999816894531,
-    "return_12m": -0.336223971496764,
-    "return_12_1": -0.3493558019881038,
-    "volatility": 0.5403419564864237,
+    "return_12m": -0.3290886054657136,
+    "return_12_1": -0.364044948850195,
+    "volatility": 0.5403569262982053,
     "beta": 1.526,
-    "market_cap": 31422768686.91,
-    "forward_pe": 7.982451597708992,
-    "trailing_pe": 7.319672131147541,
+    "market_cap": 31516603009.23,
+    "forward_pe": 8.006288705876843,
+    "trailing_pe": 7.341530054644808,
     "peg": 0.22,
-    "price_to_book": 2.2538543306771954,
+    "price_to_book": 2.2605847654085944,
     "eps_growth_next": -0.08302956284153018,
     "roe": 0.35312,
     "profit_margin": 0.37625,
     "debt_to_equity": 7.468,
-    "fcf_yield": 0.07841566733190068,
-    "dividend_yield": 0.008585293019783502,
+    "fcf_yield": 0.07818220051438851,
+    "dividend_yield": 0.008559732043170823,
     "payout_ratio": 0.0587,
     "cash_payout": 0.06521470808388619,
     "dividend_cagr_5y": 0.0805881556693353,
@@ -5576,7 +5532,7 @@
     28.84,
     27.55,
     26.57,
-    26.79
+    26.87
    ]
   },
   {
@@ -5602,7 +5558,7 @@
      "+13.4% vs. the 200-day average ($45.45)",
      "+15.0% vs. the 50-day average ($44.79)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, +14.1% vs. +6.3% for the S&P/TSX Composite",
+     "12-month return, leaving out the last month, +14.1% vs. +6.1% for the S&P/TSX Composite",
      "93% of the way up its 52-week range ($36.81\u2013$52.59)"
     ],
     "garp": [
@@ -5632,7 +5588,7 @@
    "adjusted": 3.02,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.02,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -5668,7 +5624,7 @@
     "dividend_yield": 0.04406055900621118,
     "payout_ratio": 14.2651005,
     "cash_payout": 0.6712067988085938,
-    "dividend_cagr_5y": 0.05206524549787028,
+    "dividend_cagr_5y": 0.051769032331134834,
     "dividend_years_raised": 4,
     "target_price": 46.845047,
     "analyst_rating": "buy",
@@ -5757,28 +5713,28 @@
    "sector": "Energy",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 70.33,
-   "day_change": 0.01121493522748529,
-   "week_change": 0.06625231666521891,
+   "price": 70.61,
+   "day_change": 0.00398121387753525,
+   "week_change": 0.05925587655626585,
    "industry": "Oil & Gas Midstream",
    "ex_dividend_date": "2027-02-16",
    "lenses": {
-    "trend": 4.7,
+    "trend": 4.9,
     "garp": 1.6,
     "quality": 2.6,
     "dividend": 2.4
    },
    "notes": {
     "trend": [
-     "\u22122.6% vs. the 200-day average ($72.23)",
-     "+3.8% vs. the 50-day average ($67.74)",
+     "\u22122.2% vs. the 200-day average ($72.22)",
+     "+4.1% vs. the 50-day average ($67.82)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, +0.4% vs. +6.3% for the S&P/TSX Composite",
-     "44% of the way up its 52-week range ($62.71\u2013$80.21)"
+     "12-month return, leaving out the last month, +1.6% vs. +6.1% for the S&P/TSX Composite",
+     "45% of the way up its 52-week range ($62.71\u2013$80.21)"
     ],
     "garp": [
      "PEG 86.22",
-     "Forward P/E 22.7: cheaper than 23% of the 13 other Energy stocks scored",
+     "Forward P/E 22.8: cheaper than 23% of the 13 other Energy stocks scored",
      "+7.6% expected EPS growth next year"
     ],
     "quality": [
@@ -5789,7 +5745,7 @@
      "EPS rose in 2 of the last 3 years"
     ],
     "dividend": [
-     "Yield 5.69%",
+     "Yield 5.66%",
      "+3.0% dividend growth per year over 5 years",
      "Dividends use 73% of operating cash flow",
      "5 straight calendar years of increases"
@@ -5801,41 +5757,41 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 2.9,
+   "composite": 2.96,
    "risk_penalty": 0,
-   "adjusted": 2.9,
+   "adjusted": 2.96,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.21,
+   "score_change": 0.06,
    "reasons": [],
    "triggers": [
-    "Needs 4.10 more points to reach Buy.",
-    "A move above the 200-day average ($72.23) would lift Trend.",
-    "Forward P/E falling below 20 (now 22.7) would lift GARP.",
+    "Needs 4.04 more points to reach Buy.",
+    "A move above the 200-day average ($72.22) would lift Trend.",
+    "Forward P/E falling below 20 (now 22.8) would lift GARP.",
     "Next earnings report: 2027-02-12."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 67.74140045166016,
-    "ma200": 72.23495040893555,
+    "ma50": 67.82400039672852,
+    "ma200": 72.22370040893554,
     "low52": 62.709999084472656,
     "high52": 80.20999908447266,
-    "return_12m": 0.08216655089724334,
-    "return_12_1": 0.0035390577703313664,
-    "volatility": 0.18229635056872107,
+    "return_12m": 0.08831694820442881,
+    "return_12_1": 0.015875561841783847,
+    "volatility": 0.18212034451577935,
     "beta": 0.786,
-    "market_cap": 156906230000.0,
-    "forward_pe": 22.687023590246483,
-    "trailing_pe": 24.42013888888889,
+    "market_cap": 157530910000.0,
+    "forward_pe": 22.77734587952942,
+    "trailing_pe": 24.51736111111111,
     "peg": 86.22,
-    "price_to_book": 2.5803492808922806,
+    "price_to_book": 2.590622248312298,
     "eps_growth_next": 0.07639236111111125,
     "roe": 0.09849,
     "profit_margin": 0.07488,
     "debt_to_equity": 160.737,
-    "fcf_yield": -0.013152760193142108,
-    "dividend_yield": 0.05687473339968719,
+    "fcf_yield": -0.013100603659307243,
+    "dividend_yield": 0.0566491998300524,
     "payout_ratio": 1.3377,
     "cash_payout": 0.7274802429017858,
     "dividend_cagr_5y": 0.030426577410141542,
@@ -5917,7 +5873,7 @@
     69.22,
     67.21,
     68.53,
-    70.33
+    70.61
    ]
   },
   {
@@ -5927,24 +5883,24 @@
    "sector": "Basic Materials",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 8.91,
-   "day_change": 0.013651864172907757,
-   "week_change": 0.05070758589479629,
+   "price": 9.0,
+   "day_change": 0.010101027399459506,
+   "week_change": 0.007838711358570505,
    "industry": "Copper",
    "ex_dividend_date": null,
    "lenses": {
     "trend": 0.1,
     "garp": 7.4,
-    "quality": 5.4,
+    "quality": 5.3,
     "dividend": null
    },
    "notes": {
     "trend": [
-     "\u221228.8% vs. the 200-day average ($12.52)",
-     "\u221210.7% vs. the 50-day average ($9.97)",
+     "\u221228.0% vs. the 200-day average ($12.51)",
+     "\u22129.1% vs. the 50-day average ($9.90)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u221236.8% vs. +6.3% for the S&P/TSX Composite",
-     "11% of the way up its 52-week range ($7.99\u2013$16.66)"
+     "12-month return, leaving out the last month, \u221241.5% vs. +6.1% for the S&P/TSX Composite",
+     "12% of the way up its 52-week range ($7.99\u2013$16.66)"
     ],
     "garp": [
      "PEG 2.23",
@@ -5967,12 +5923,12 @@
     "garp": 0.3529,
     "quality": 0.2941
    },
-   "composite": 4.24,
+   "composite": 4.21,
    "risk_penalty": 1.5,
-   "adjusted": 2.74,
+   "adjusted": 2.71,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.24,
+   "score_change": -0.03,
    "reasons": [
     {
      "type": "caution",
@@ -5984,35 +5940,35 @@
     },
     {
      "type": "caution",
-     "text": "Deep drawdown: 47% below its 52-week high"
+     "text": "Deep drawdown: 46% below its 52-week high"
     }
    ],
    "triggers": [
-    "Needs 4.26 more points to reach Buy.",
-    "A move above the 200-day average ($12.52) would lift Trend.",
+    "Needs 4.29 more points to reach Buy.",
+    "A move above the 200-day average ($12.51) would lift Trend.",
     "Next earnings report: 2027-03-01."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 9.972199954986571,
-    "ma200": 12.520349974632262,
+    "ma50": 9.89899995803833,
+    "ma200": 12.507249975204468,
     "low52": 7.989999771118164,
     "high52": 16.65999984741211,
-    "return_12m": -0.3510560710506143,
-    "return_12_1": -0.3678076770159898,
-    "volatility": 0.6260393394527857,
+    "return_12m": -0.34114201313808556,
+    "return_12_1": -0.41508053730821437,
+    "volatility": 0.6258094211362922,
     "beta": 2.388,
-    "market_cap": 6827292623.25,
-    "forward_pe": 8.264692787177205,
-    "trailing_pe": 15.362068965517242,
+    "market_cap": 6896255175.0,
+    "forward_pe": 8.348174532502227,
+    "trailing_pe": 15.517241379310345,
     "peg": 2.23,
-    "price_to_book": 1.3144049190313294,
+    "price_to_book": 1.3276817363952822,
     "eps_growth_next": 0.8587586206896551,
     "roe": 0.10159001,
     "profit_margin": 0.116809994,
     "debt_to_equity": 34.986,
-    "fcf_yield": 0.0374788939218184,
+    "fcf_yield": 0.037104104982600215,
     "dividend_yield": null,
     "payout_ratio": 0.0,
     "cash_payout": null,
@@ -6095,7 +6051,7 @@
     8.9,
     8.87,
     8.88,
-    8.91
+    9.0
    ]
   },
   {
@@ -6105,23 +6061,23 @@
    "sector": "Energy",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 97.19,
-   "day_change": 0.01610037523220198,
-   "week_change": 0.04426778510896634,
+   "price": 97.15,
+   "day_change": -0.0004115743854565812,
+   "week_change": -0.007255253219337843,
    "industry": "Uranium",
    "ex_dividend_date": "2026-11-30",
    "lenses": {
-    "trend": 0.8,
+    "trend": 0.9,
     "garp": 5.2,
     "quality": 4.2,
     "dividend": 7.2
    },
    "notes": {
     "trend": [
-     "\u221226.4% vs. the 200-day average ($132.02)",
-     "\u22122.3% vs. the 50-day average ($99.45)",
+     "\u221226.2% vs. the 200-day average ($131.72)",
+     "\u22121.9% vs. the 50-day average ($99.03)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u221230.9% vs. +6.3% for the S&P/TSX Composite",
+     "12-month return, leaving out the last month, \u221233.1% vs. +6.1% for the S&P/TSX Composite",
      "14% of the way up its 52-week range ($83.11\u2013$181.66)"
     ],
     "garp": [
@@ -6149,12 +6105,12 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 3.93,
+   "composite": 3.96,
    "risk_penalty": 1.5,
-   "adjusted": 2.43,
+   "adjusted": 2.46,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.15,
+   "score_change": 0.03,
    "reasons": [
     {
      "type": "caution",
@@ -6166,37 +6122,37 @@
     },
     {
      "type": "caution",
-     "text": "Deep drawdown: 46% below its 52-week high"
+     "text": "Deep drawdown: 47% below its 52-week high"
     }
    ],
    "triggers": [
-    "Needs 4.57 more points to reach Buy.",
-    "A move above the 200-day average ($132.02) would lift Trend.",
+    "Needs 4.54 more points to reach Buy.",
+    "A move above the 200-day average ($131.72) would lift Trend.",
     "Forward P/E falling below 20 (now 41.3) would lift GARP.",
     "Next earnings report: 2027-02-12."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 99.4506007385254,
-    "ma200": 132.0161003112793,
+    "ma50": 99.03120071411132,
+    "ma200": 131.71815029144287,
     "low52": 83.11000061035156,
     "high52": 181.66000366210938,
-    "return_12m": -0.24028764004095648,
-    "return_12_1": -0.3092315912156942,
-    "volatility": 0.5036512813155013,
+    "return_12m": -0.23791968177262401,
+    "return_12_1": -0.331189207004416,
+    "volatility": 0.503439031637419,
     "beta": 1.171,
-    "market_cap": 42329450131.82,
-    "forward_pe": 41.28331251964557,
-    "trailing_pe": 106.8021978021978,
+    "market_cap": 42312028812.700005,
+    "forward_pe": 41.26632175412663,
+    "trailing_pe": 106.75824175824177,
     "peg": 1.81,
-    "price_to_book": 5.851646697573604,
+    "price_to_book": 5.849238364742007,
     "eps_growth_next": 1.5870549450549452,
     "roe": 0.056760002,
     "profit_margin": 0.11432999,
     "debt_to_equity": 13.949,
-    "fcf_yield": 0.004655842383642283,
-    "dividend_yield": 0.002469389854923346,
+    "fcf_yield": 0.004657759354258296,
+    "dividend_yield": 0.0024704065877509005,
     "payout_ratio": 0.2637,
     "cash_payout": 0.13241958012276905,
     "dividend_cagr_5y": 0.2457309396155174,
@@ -6278,7 +6234,7 @@
     93.94,
     91.36,
     97.88,
-    97.19
+    97.15
    ]
   },
   {
@@ -6288,38 +6244,38 @@
    "sector": "Communication Services",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 14.33,
-   "day_change": 0.00561402973375813,
-   "week_change": 0.027977069947087596,
+   "price": 14.44,
+   "day_change": 0.007676179850864662,
+   "week_change": 0.0395967763474494,
    "industry": "Telecom Services",
    "ex_dividend_date": "2026-12-11",
    "lenses": {
-    "trend": 3.8,
+    "trend": 4.0,
     "garp": 2.5,
     "quality": 2.7,
     "dividend": 0.6
    },
    "notes": {
     "trend": [
-     "\u22123.5% vs. the 200-day average ($14.85)",
-     "+5.8% vs. the 50-day average ($13.54)",
+     "\u22122.6% vs. the 200-day average ($14.83)",
+     "+6.2% vs. the 50-day average ($13.59)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u221213.4% vs. +6.3% for the S&P/TSX Composite",
-     "39% of the way up its 52-week range ($11.03\u2013$19.56)"
+     "12-month return, leaving out the last month, \u221212.1% vs. +6.1% for the S&P/TSX Composite",
+     "40% of the way up its 52-week range ($11.03\u2013$19.56)"
     ],
     "garp": [
-     "Forward P/E 19.8",
+     "Forward P/E 20.0",
      "\u221214.5% EPS growth per year, last reported years"
     ],
     "quality": [
      "Return on equity -12.9%",
      "Profit margin -10.3%",
      "Debt-to-equity 2.21",
-     "Free cash flow yield +8.9%",
+     "Free cash flow yield +8.8%",
      "EPS rose in 2 of the last 3 years"
     ],
     "dividend": [
-     "Yield 8.46%",
+     "Yield 8.39%",
      "\u22120.9% dividend growth per year over 5 years",
      "Payout ratio 283% of earnings",
      "5 straight calendar years of increases"
@@ -6331,12 +6287,12 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 2.65,
+   "composite": 2.71,
    "risk_penalty": 1.25,
-   "adjusted": 1.4,
+   "adjusted": 1.46,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.1,
+   "score_change": 0.06,
    "reasons": [
     {
      "type": "caution",
@@ -6344,7 +6300,7 @@
     },
     {
      "type": "caution",
-     "text": "Drawdown: 27% below its 52-week high"
+     "text": "Drawdown: 26% below its 52-week high"
     },
     {
      "type": "caution",
@@ -6352,33 +6308,33 @@
     }
    ],
    "triggers": [
-    "Needs 5.60 more points to reach Buy.",
-    "A move above the 200-day average ($14.85) would lift Trend.",
+    "Needs 5.54 more points to reach Buy.",
+    "A move above the 200-day average ($14.83) would lift Trend.",
     "Payout ratio back under 80% (now 283%) would lift the dividend score.",
     "Next earnings report: 2027-02-12."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 13.542999992370605,
-    "ma200": 14.847299995422363,
+    "ma50": 13.594799976348877,
+    "ma200": 14.829299988746643,
     "low52": 11.029999732971191,
     "high52": 19.559999465942383,
-    "return_12m": -0.17785429301164102,
-    "return_12_1": -0.13425129728156315,
-    "volatility": 0.3259052949846841,
+    "return_12m": -0.17485716683524,
+    "return_12_1": -0.12057140895298546,
+    "volatility": 0.3260015723156574,
     "beta": 0.693,
-    "market_cap": 22784700000.0,
-    "forward_pe": 19.833910034602077,
+    "market_cap": 22959600000.0,
+    "forward_pe": 19.98615916955017,
     "trailing_pe": null,
     "peg": null,
-    "price_to_book": 1.694855115316381,
+    "price_to_book": 1.7078651685393258,
     "eps_growth_next": null,
     "roe": -0.12942,
     "profit_margin": -0.10313,
     "debt_to_equity": 220.918,
-    "fcf_yield": 0.08896869355312995,
-    "dividend_yield": 0.0845778087927425,
+    "fcf_yield": 0.08829095419780833,
+    "dividend_yield": 0.08393351800554016,
     "payout_ratio": 2.8295002,
     "cash_payout": 0.38487716703971664,
     "dividend_cagr_5y": -0.009305436512284215,
@@ -6460,7 +6416,7 @@
     14.83,
     14.13,
     14.11,
-    14.33
+    14.44
    ]
   },
   {
@@ -6471,22 +6427,22 @@
    "currency": "CAD",
    "financial_currency": "CAD",
    "price": 4.19,
-   "day_change": 0.00721158916075737,
-   "week_change": 0.060759495351773385,
+   "day_change": 0.0,
+   "week_change": 0.032019733072192524,
    "industry": "Real Estate Services",
    "ex_dividend_date": "2026-12-31",
    "lenses": {
-    "trend": 2.8,
+    "trend": 3.0,
     "garp": 1.0,
     "quality": 2.0,
     "dividend": 0.0
    },
    "notes": {
     "trend": [
-     "\u22124.5% vs. the 200-day average ($4.39)",
+     "\u22124.4% vs. the 200-day average ($4.38)",
      "+1.0% vs. the 50-day average ($4.15)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u221214.1% vs. +6.3% for the S&P/TSX Composite",
+     "12-month return, leaving out the last month, \u221212.5% vs. +6.1% for the S&P/TSX Composite",
      "18% of the way up its 52-week range ($3.94\u2013$5.34)"
     ],
     "garp": [
@@ -6512,9 +6468,9 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 1.64,
+   "composite": 1.7,
    "risk_penalty": 1.25,
-   "adjusted": 0.39,
+   "adjusted": 0.45,
    "rating": "Don't buy",
    "borderline": false,
    "score_change": 0.06,
@@ -6533,21 +6489,21 @@
     }
    ],
    "triggers": [
-    "Needs 6.61 more points to reach Buy.",
-    "A move above the 200-day average ($4.39) would lift Trend.",
+    "Needs 6.55 more points to reach Buy.",
+    "A move above the 200-day average ($4.38) would lift Trend.",
     "Payout ratio back under 80% (now 162%) would lift the dividend score.",
     "Next earnings report: 2027-02-10."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 4.14880003452301,
-    "ma200": 4.387000015974045,
+    "ma50": 4.1466000318527225,
+    "ma200": 4.384550017118454,
     "low52": 3.940000057220459,
     "high52": 5.340000152587891,
-    "return_12m": -0.1160337005180826,
-    "return_12_1": -0.14135013329309387,
-    "volatility": 0.23576044964834206,
+    "return_12m": -0.1104033920838553,
+    "return_12_1": -0.1252654241633533,
+    "volatility": 0.23544908292422356,
     "beta": 0.835,
     "market_cap": 1532509829.8400002,
     "forward_pe": null,
@@ -6651,23 +6607,23 @@
    "sector": "Healthcare",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 3.98,
-   "day_change": 0.08152172469405494,
-   "week_change": 0.09944755383847337,
+   "price": 4.01,
+   "day_change": 0.007537741121753427,
+   "week_change": 0.0025000572204589844,
    "industry": "Biotechnology",
    "ex_dividend_date": null,
    "lenses": {
-    "trend": 0.2,
+    "trend": 0.4,
     "garp": 1.0,
     "quality": 2.0,
     "dividend": null
    },
    "notes": {
     "trend": [
-     "\u221257.7% vs. the 200-day average ($9.42)",
-     "\u221251.3% vs. the 50-day average ($8.17)",
+     "\u221257.3% vs. the 200-day average ($9.39)",
+     "\u221250.3% vs. the 50-day average ($8.06)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, \u221215.4% vs. +6.3% for the S&P/TSX Composite",
+     "12-month return, leaving out the last month, \u221212.5% vs. +6.1% for the S&P/TSX Composite",
      "4% of the way up its 52-week range ($3.62\u2013$12.99)"
     ],
     "garp": [
@@ -6677,7 +6633,7 @@
      "Return on equity -56.4%",
      "Profit margin 0.0%",
      "Debt-to-equity 0.03",
-     "Free cash flow yield \u22128.8%",
+     "Free cash flow yield \u22128.7%",
      "A loss in at least one of the last 4 years"
     ],
     "dividend": [
@@ -6689,12 +6645,12 @@
     "garp": 0.3529,
     "quality": 0.2941
    },
-   "composite": 1.01,
+   "composite": 1.08,
    "risk_penalty": 1.5,
-   "adjusted": -0.49,
+   "adjusted": -0.42,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.13,
+   "score_change": 0.07,
    "reasons": [
     {
      "type": "caution",
@@ -6714,35 +6670,35 @@
     },
     {
      "type": "caution",
-     "text": "Small company (market value about $268M)"
+     "text": "Small company (market value about $270M)"
     }
    ],
    "triggers": [
-    "Needs 7.49 more points to reach Buy.",
-    "A move above the 200-day average ($9.42) would lift Trend.",
+    "Needs 7.42 more points to reach Buy.",
+    "A move above the 200-day average ($9.39) would lift Trend.",
     "Next earnings report: 2027-03-16."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 8.17459996700287,
-    "ma200": 9.41837499499321,
+    "ma50": 8.062199969291687,
+    "ma200": 9.38632499575615,
     "low52": 3.619999885559082,
     "high52": 12.989999771118164,
-    "return_12m": -0.6019999980926514,
-    "return_12_1": -0.1539999961853027,
-    "volatility": 0.9063491252315947,
+    "return_12m": -0.5998003946422161,
+    "return_12_1": -0.1247504933027701,
+    "volatility": 0.9058128191025354,
     "beta": 1.33,
-    "market_cap": 267727638.98,
+    "market_cap": 269745686.51,
     "forward_pe": null,
     "trailing_pe": null,
     "peg": null,
-    "price_to_book": 2.0823500377046624,
+    "price_to_book": 2.0980461435165063,
     "eps_growth_next": null,
     "roe": -0.56439996,
     "profit_margin": 0.0,
     "debt_to_equity": 2.827,
-    "fcf_yield": -0.08759322754029092,
+    "fcf_yield": -0.08693791661106182,
     "dividend_yield": null,
     "payout_ratio": null,
     "cash_payout": null,
@@ -6825,7 +6781,7 @@
     8.87,
     3.91,
     3.93,
-    3.98
+    4.01
    ]
   }
  ],
@@ -6837,9 +6793,9 @@
    "sector": "Industrials",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 130.01,
-   "day_change": 0.004714069854126368,
-   "week_change": 0.004636355982904794,
+   "price": 130.56,
+   "day_change": 0.0042304674640141204,
+   "week_change": 0.018408741548600505,
    "industry": "Engineering & Construction",
    "ex_dividend_date": "2026-12-31",
    "lenses": {
@@ -6850,15 +6806,15 @@
    },
    "notes": {
     "trend": [
-     "+19.4% vs. the 200-day average ($108.87)",
-     "+11.9% vs. the 50-day average ($116.23)",
+     "+19.9% vs. the 200-day average ($108.90)",
+     "+11.7% vs. the 50-day average ($116.88)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, \u22125.5% vs. +6.3% for the S&P/TSX Composite",
-     "78% of the way up its 52-week range ($93.99\u2013$140.15)"
+     "12-month return, leaving out the last month, \u22126.5% vs. +6.1% for the S&P/TSX Composite",
+     "79% of the way up its 52-week range ($93.99\u2013$140.15)"
     ],
     "garp": [
      "PEG 1.28",
-     "Forward P/E 18.3: cheaper than 85% of the 13 other Industrials stocks scored",
+     "Forward P/E 18.4: cheaper than 85% of the 13 other Industrials stocks scored",
      "+51.0% expected EPS growth next year"
     ],
     "quality": [
@@ -6890,31 +6846,31 @@
    "reasons": [],
    "triggers": [
     "Drops to Don't buy if it loses 0.49 points.",
-    "A move below the 200-day average ($108.87) would cut Trend.",
+    "A move below the 200-day average ($108.90) would cut Trend.",
     "Next earnings report: 2027-02-24."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 116.23279922485352,
-    "ma200": 108.86829986572266,
+    "ma50": 116.87659912109375,
+    "ma200": 108.90009986877442,
     "low52": 93.98999786376953,
     "high52": 140.14999389648438,
-    "return_12m": -0.013730941562846266,
-    "return_12_1": -0.0551509927819982,
-    "volatility": 0.3300557554451295,
+    "return_12m": -0.0024450436451716184,
+    "return_12_1": -0.06525067410081808,
+    "volatility": 0.3296914293279285,
     "beta": 0.606,
-    "market_cap": 14389048384.74,
-    "forward_pe": 18.278135267479932,
-    "trailing_pe": 27.60297239915074,
+    "market_cap": 14449920445.44,
+    "forward_pe": 18.35545989171741,
+    "trailing_pe": 27.719745222929937,
     "peg": 1.28,
-    "price_to_book": 4.266399763725265,
+    "price_to_book": 4.284448528205297,
     "eps_growth_next": 0.510163481953291,
     "roe": 0.16194001,
     "profit_margin": 0.0766,
     "debt_to_equity": 80.929,
-    "fcf_yield": 0.04743451086896411,
-    "dividend_yield": 0.0075378817014075845,
+    "fcf_yield": 0.047234687178875794,
+    "dividend_yield": 0.0075061274509803915,
     "payout_ratio": 0.2038,
     "cash_payout": 0.13212687141924703,
     "dividend_cagr_5y": 0.08111420898835098,
@@ -6996,7 +6952,7 @@
     131.13,
     128.92,
     130.22,
-    130.01
+    130.56
    ],
    "source": "new",
    "recommended_since": "2026-12-18"
@@ -7008,39 +6964,39 @@
    "sector": "Consumer Defensive",
    "currency": "CAD",
    "financial_currency": "CAD",
-   "price": 118.65,
-   "day_change": 0.004572016871872142,
-   "week_change": 0.017930713890368155,
+   "price": 120.18,
+   "day_change": 0.01289505907813382,
+   "week_change": 0.0429575353990852,
    "industry": "Grocery Stores",
    "ex_dividend_date": "2026-12-15",
    "lenses": {
-    "trend": 9.1,
+    "trend": 9.3,
     "garp": 7.7,
     "quality": 5.4,
     "dividend": 6.4
    },
    "notes": {
     "trend": [
-     "+15.1% vs. the 200-day average ($103.08)",
-     "+4.7% vs. the 50-day average ($113.31)",
+     "+16.4% vs. the 200-day average ($103.20)",
+     "+5.9% vs. the 50-day average ($113.53)",
      "50-day average above the 200-day",
-     "12-month return, leaving out the last month, +20.5% vs. +6.3% for the S&P/TSX Composite",
-     "96% of the way up its 52-week range ($93.74\u2013$119.73)"
+     "12-month return, leaving out the last month, +24.1% vs. +6.1% for the S&P/TSX Composite",
+     "100% of the way up its 52-week range ($93.74\u2013$120.18)"
     ],
     "garp": [
      "PEG 1.06",
-     "Forward P/E 20.5: cheaper than 40% of the 5 other Consumer Defensive stocks scored",
+     "Forward P/E 20.8: cheaper than 40% of the 5 other Consumer Defensive stocks scored",
      "+44.4% expected EPS growth next year"
     ],
     "quality": [
      "Return on equity 22.3%",
      "Profit margin 2.8%",
      "Debt-to-equity 1.52",
-     "Free cash flow yield +14.6%",
+     "Free cash flow yield +14.4%",
      "EPS rose in 0 of the last 3 years"
     ],
     "dividend": [
-     "Yield 1.09%",
+     "Yield 1.07%",
      "+10.5% dividend growth per year over 5 years",
      "Payout ratio 31% of earnings",
      "5 straight calendar years of increases"
@@ -7052,41 +7008,41 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 7.35,
+   "composite": 7.41,
    "risk_penalty": 0,
-   "adjusted": 7.35,
+   "adjusted": 7.41,
    "rating": "Buy",
    "borderline": true,
-   "score_change": -0.03,
+   "score_change": 0.06,
    "reasons": [],
    "triggers": [
-    "Drops to Don't buy if it loses 0.36 points.",
-    "A move below the 200-day average ($103.08) would cut Trend.",
-    "Forward P/E falling below 20 (now 20.5) would lift GARP.",
+    "Drops to Don't buy if it loses 0.42 points.",
+    "A move below the 200-day average ($103.20) would cut Trend.",
+    "Forward P/E falling below 20 (now 20.8) would lift GARP.",
     "Next earnings report: 2027-02-23."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 113.31220001220703,
-    "ma200": 103.07899993896484,
+    "ma50": 113.53279998779297,
+    "ma200": 103.20309993743896,
     "low52": 93.73999786376953,
-    "high52": 119.7300033569336,
-    "return_12m": 0.25502433231298727,
-    "return_12_1": 0.20541567570215413,
-    "volatility": 0.20872220407911654,
+    "high52": 120.18000030517578,
+    "return_12m": 0.2798721869248755,
+    "return_12_1": 0.24100103179637467,
+    "volatility": 0.2089965476625643,
     "beta": 0.463,
-    "market_cap": 44154940060.35,
-    "forward_pe": 20.493431393207892,
-    "trailing_pe": 29.588528678304243,
+    "market_cap": 44724321082.62,
+    "forward_pe": 20.75769561597745,
+    "trailing_pe": 29.970074812967585,
     "peg": 1.06,
-    "price_to_book": 9.691252144082332,
+    "price_to_book": 9.816221514334723,
     "eps_growth_next": 0.4438054862842893,
     "roe": 0.2226,
     "profit_margin": 0.02755,
     "debt_to_equity": 152.429,
-    "fcf_yield": 0.14574247337227594,
-    "dividend_yield": 0.010872313527180783,
+    "fcf_yield": 0.14388703998685753,
+    "dividend_yield": 0.01073389915127309,
     "payout_ratio": 0.3091,
     "cash_payout": 0.06421433501188735,
     "dividend_cagr_5y": 0.10516767573510721,
@@ -7168,7 +7124,7 @@
     118.37,
     119.73,
     116.83,
-    118.65
+    120.18
    ],
    "source": "new",
    "recommended_since": "2026-12-03"
@@ -7179,15 +7135,15 @@
    "symbol": "VFV.TO",
    "name": "Vanguard S&P 500 Index ETF",
    "currency": "CAD",
-   "price": 188.26,
-   "day_change": 0.009491066338870091,
-   "week_change": 0.05026496238123257,
-   "return_12m": 0.11999523236588128,
-   "ma50": 186.76059967041016,
-   "ma200": 183.49624977111816,
+   "price": 189.4,
+   "day_change": 0.0060554521561246855,
+   "week_change": 0.02572434420259384,
+   "return_12m": 0.12470309240574395,
+   "ma50": 186.65239959716797,
+   "ma200": 183.6255497741699,
    "low52": 156.6699981689453,
    "high52": 197.55999755859375,
-   "dividend_yield": 0.008605120577924149,
+   "dividend_yield": 0.008553326293558606,
    "chart": [
     167.08,
     171.9,
@@ -7240,23 +7196,23 @@
     184.28,
     180.42,
     187.25,
-    188.26
+    189.4
    ],
    "ex_dividend_date": null,
    "expense_ratio": 0.09,
    "look_through": {
     "sectors": {
-     "Technology": 0.3831,
-     "Financial Services": 0.1194,
-     "Healthcare": 0.1027,
-     "Consumer Cyclical": 0.0921,
-     "Communication Services": 0.0844,
-     "Industrials": 0.0755,
-     "Consumer Defensive": 0.0489,
-     "Energy": 0.0392,
-     "Utilities": 0.0209,
-     "Real Estate": 0.018,
-     "Basic Materials": 0.0159
+     "Technology": 0.358,
+     "Financial Services": 0.1243,
+     "Healthcare": 0.1047,
+     "Consumer Cyclical": 0.0996,
+     "Communication Services": 0.0921,
+     "Industrials": 0.0779,
+     "Consumer Defensive": 0.0513,
+     "Energy": 0.0356,
+     "Utilities": 0.0215,
+     "Real Estate": 0.0187,
+     "Basic Materials": 0.0162
     },
     "top_holdings": [
      {
@@ -7271,15 +7227,15 @@
    "symbol": "VDY.TO",
    "name": "Vanguard FTSE Canadian High Dividend Yield Index ETF",
    "currency": "CAD",
-   "price": 74.24,
-   "day_change": 0.0073270140826000585,
-   "week_change": 0.033263736122545184,
-   "return_12m": 0.19857926234691092,
-   "ma50": 76.03280059814453,
-   "ma200": 74.44185020446777,
+   "price": 74.545,
+   "day_change": 0.004108301642673284,
+   "week_change": 0.029484800426175628,
+   "return_12m": 0.2033090758820555,
+   "ma50": 75.98090057373047,
+   "ma200": 74.48367519378662,
    "low52": 61.70000076293945,
    "high52": 79.4800033569336,
-   "dividend_yield": 0.030118534482758627,
+   "dividend_yield": 0.029995304849419816,
    "chart": [
     62.45,
     62.51,
@@ -7332,7 +7288,7 @@
     75.48,
     72.94,
     73.15,
-    74.24
+    74.545
    ],
    "ex_dividend_date": null,
    "expense_ratio": 0.22,
@@ -7341,7 +7297,7 @@
      "Financial Services": 0.5863,
      "Energy": 0.2892,
      "Utilities": 0.0388,
-     "Consumer Cyclical": 0.0291,
+     "Consumer Cyclical": 0.0292,
      "Communication Services": 0.0257,
      "Basic Materials": 0.0198,
      "Technology": 0.004,
@@ -7409,7 +7365,7 @@
    "symbol": "CVO.TO",
    "name": "Coveo Solutions Inc.",
    "held": false,
-   "price": 4.45,
+   "price": 4.43,
    "currency": "CAD",
    "missing": "GARP",
    "news": [
