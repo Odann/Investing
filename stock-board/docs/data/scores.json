@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T02:44:44.406812+00:00",
+ "generated_at": "2026-12-26T02:35:45.286262+00:00",
  "benchmark": {
   "symbol": "^GSPTSE",
-  "price": 35460.25,
-  "day_change": 0.005257271895028559,
-  "return_12m": 0.10813971131900346,
+  "price": 35460.3008,
+  "day_change": 0.005258711485015777,
+  "return_12m": 0.1081412982429455,
   "return_12_1": 0.06132850680588953,
   "name": "S&P/TSX Composite"
  },
@@ -20,9 +20,9 @@
   "tsx": {
    "symbol": "^GSPTSE",
    "name": "S&P/TSX Composite",
-   "price": 35460.25,
-   "day_change": 0.005257271895028559,
-   "return_12m": 0.10813971131900346
+   "price": 35460.3008,
+   "day_change": 0.005258711485015777,
+   "return_12m": 0.1081412982429455
   },
   "sp500": {
    "symbol": "^GSPC",
@@ -32,8 +32,8 @@
    "return_12m": 0.071967222560404
   },
   "usdcad": {
-   "price": 1.4337,
-   "day_change": -0.002067266910345422
+   "price": 1.4341,
+   "day_change": -0.0017887990709329893
   },
   "sectors": [
    {
@@ -170,7 +170,7 @@
  "notes": [],
  "failed": [],
  "changes": {
-  "since": "2026-12-24T02:54:23.058647+00:00",
+  "since": "2026-12-25T02:44:44.406812+00:00",
   "ratings": [],
   "new_recs": [],
   "dropped_recs": [],
@@ -403,7 +403,7 @@
    "adjusted": 8.28,
    "rating": "Buy more",
    "borderline": true,
-   "score_change": 0.03,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Drops to Hold if it loses 0.29 points.",
@@ -443,6 +443,12 @@
    "next_earnings": "2027-02-02",
    "news": [
     {
+     "title": "Suncor Energy (TSX:SU) Stock Looks Like A Bargain Today",
+     "url": "https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-stock-081102667.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-25T08:11:02Z"
+    },
+    {
      "title": "Suncor Energy (TSX:SU) Sets Record 2027 Targets After A Buying Opportunity Or Priced In",
      "url": "https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-sets-001240500.html",
      "source": "Simply Wall St.",
@@ -453,12 +459,6 @@
      "url": "https://finance.yahoo.com/energy/articles/pembina-sets-2027-guidance-major-155800972.html",
      "source": "Zacks",
      "published": "2026-12-17T15:58:00Z"
-    },
-    {
-     "title": "Can Imperial Oil's 2027 Growth Plan Unlock More Cash for Investors?",
-     "url": "https://finance.yahoo.com/energy/articles/imperial-oils-2027-growth-plan-150000651.html",
-     "source": "Zacks",
-     "published": "2026-12-16T15:00:00Z"
     }
    ],
    "chart": [
@@ -568,7 +568,7 @@
    "adjusted": 7.26,
    "rating": "Buy",
    "borderline": true,
-   "score_change": 0.04,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -924,7 +924,7 @@
    "adjusted": 6.57,
    "rating": "Don't buy",
    "borderline": true,
-   "score_change": -0.03,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 0.43 more points to reach Buy.",
@@ -1093,7 +1093,7 @@
    "adjusted": 6.56,
    "rating": "Don't buy",
    "borderline": true,
-   "score_change": 0.13,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 0.44 more points to reach Buy.",
@@ -1233,7 +1233,7 @@
      "42% of the way up its 52-week range ($0.24\u2013$0.79)"
     ],
     "garp": [
-     "PEG 0.41",
+     "PEG 0.42",
      "Forward P/E 4.4: cheaper than 100% of the 13 other Energy stocks scored",
      "+32.5% expected EPS growth next year"
     ],
@@ -1293,7 +1293,7 @@
     "market_cap": 134356243.56,
     "forward_pe": 4.434380601943579,
     "trailing_pe": 5.874999999999999,
-    "peg": 0.41,
+    "peg": 0.42,
     "price_to_book": 1.258186443635362,
     "eps_growth_next": 0.324875,
     "roe": 0.28237,
@@ -1439,7 +1439,7 @@
    "adjusted": 6.06,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 0.94 more points to reach Buy.",
@@ -1608,7 +1608,7 @@
    "adjusted": 5.83,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.02,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.17 more points to reach Buy.",
@@ -1777,7 +1777,7 @@
    "adjusted": 5.81,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.19 more points to reach Buy.",
@@ -1941,13 +1941,8 @@
    "adjusted": 5.8,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.27,
-   "reasons": [
-    {
-     "type": "move",
-     "text": "Score up 0.27 since the last update"
-    }
-   ],
+   "score_change": 0.0,
+   "reasons": [],
    "triggers": [
     "Needs 1.20 more points to reach Buy.",
     "A move above the 200-day average ($10.18) would lift Trend.",
@@ -2283,7 +2278,7 @@
    "adjusted": 5.62,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.12,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.38 more points to reach Buy.",
@@ -2450,7 +2445,7 @@
    "adjusted": 5.62,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.12,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.38 more points to reach Buy.",
@@ -2613,7 +2608,7 @@
    "adjusted": 5.55,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.03,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -2790,7 +2785,7 @@
    "adjusted": 5.47,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.11,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.53 more points to reach Buy.",
@@ -2959,7 +2954,7 @@
    "adjusted": 5.43,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.57 more points to reach Buy.",
@@ -3128,7 +3123,7 @@
    "adjusted": 5.41,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.03,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.59 more points to reach Buy.",
@@ -3298,7 +3293,7 @@
    "adjusted": 5.38,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.09,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -3642,7 +3637,7 @@
    "adjusted": 5.22,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.03,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -3816,7 +3811,7 @@
    "adjusted": 5.21,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.03,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.79 more points to reach Buy.",
@@ -3985,7 +3980,7 @@
    "adjusted": 5.05,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.03,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -4160,7 +4155,7 @@
    "adjusted": 5.03,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.12,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -4334,7 +4329,7 @@
    "adjusted": 4.9,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.11,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -4516,7 +4511,7 @@
    "adjusted": 4.75,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -4698,7 +4693,7 @@
    "adjusted": 4.73,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.09,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -4875,7 +4870,7 @@
    "adjusted": 4.7,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 2.30 more points to reach Buy.",
@@ -5045,7 +5040,7 @@
    "adjusted": 4.62,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.07,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -5194,7 +5189,7 @@
      "63% of the way up its 52-week range ($190.95\u2013$649.42)"
     ],
     "garp": [
-     "PEG 14.26",
+     "PEG 13.59",
      "Forward P/E 27.3: cheaper than 30% of the 10 other Technology stocks scored",
      "+276.9% expected EPS growth next year"
     ],
@@ -5219,7 +5214,7 @@
    "adjusted": 4.56,
    "rating": "Sell",
    "borderline": true,
-   "score_change": -0.07,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -5258,7 +5253,7 @@
     "market_cap": 796252047170.3,
     "forward_pe": 27.27225316088305,
     "trailing_pe": 102.79914529914531,
-    "peg": 14.26,
+    "peg": 13.59,
     "price_to_book": 11.536893599673869,
     "eps_growth_next": 2.769367521367522,
     "roe": 0.1196,
@@ -5277,22 +5272,22 @@
    "next_earnings": "2027-02-02",
    "news": [
     {
-     "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
-     "source": "Motley Fool",
-     "published": "2026-12-24T22:24:47Z"
+     "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
+     "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-25T21:02:45Z"
     },
     {
-     "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
-     "url": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning",
-     "source": "TheStreet",
-     "published": "2026-12-24T22:17:00Z"
+     "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
+     "url": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-25T17:47:51Z"
     },
     {
-     "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
-     "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
-     "source": "Reuters",
-     "published": "2026-12-24T21:48:42Z"
+     "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+     "url": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-25T16:05:12Z"
     }
    ],
    "chart": [
@@ -5542,24 +5537,24 @@
    "sector": "Utilities",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 51.52,
-   "day_change": -0.013593702674619124,
-   "week_change": 0.03205132907664465,
+   "price": 48.76,
+   "day_change": -0.053571469559537954,
+   "week_change": -0.02596889764472554,
    "industry": "Utilities - Renewable",
    "ex_dividend_date": "2026-12-08",
    "lenses": {
-    "trend": 7.2,
+    "trend": 7.1,
     "garp": 1.0,
     "quality": 2.3,
     "dividend": 3.2
    },
    "notes": {
     "trend": [
-     "+13.4% vs. the 200-day average ($45.45)",
-     "+15.0% vs. the 50-day average ($44.79)",
+     "+7.2% vs. the 200-day average ($45.48)",
+     "+8.5% vs. the 50-day average ($44.95)",
      "50-day average below the 200-day",
-     "12-month return, leaving out the last month, +14.1% vs. +6.1% for the S&P/TSX Composite",
-     "93% of the way up its 52-week range ($36.81\u2013$52.59)"
+     "12-month return, leaving out the last month, +14.8% vs. +6.1% for the S&P/TSX Composite",
+     "76% of the way up its 52-week range ($36.81\u2013$52.59)"
     ],
     "garp": [
      "No earnings yet, so growth-at-a-reasonable-price can't be measured; scored 1"
@@ -5571,7 +5566,7 @@
      "A loss in at least one of the last 4 years"
     ],
     "dividend": [
-     "Yield 4.41%",
+     "Yield 4.66%",
      "+5.2% dividend growth per year over 5 years",
      "Dividends use 67% of operating cash flow",
      "4 straight calendar years of increases"
@@ -5583,12 +5578,12 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 3.52,
+   "composite": 3.48,
    "risk_penalty": 0.5,
-   "adjusted": 3.02,
+   "adjusted": 2.98,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.0,
+   "score_change": -0.04,
    "reasons": [
     {
      "type": "caution",
@@ -5596,35 +5591,35 @@
     }
    ],
    "triggers": [
-    "Needs 3.98 more points to reach Buy.",
-    "A move below the 200-day average ($45.45) would cut Trend.",
+    "Needs 4.02 more points to reach Buy.",
+    "A move below the 200-day average ($45.48) would cut Trend.",
     "Next earnings report: 2027-01-29."
    ],
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 44.786799621582034,
-    "ma200": 45.44679988861084,
+    "ma50": 44.950799560546876,
+    "ma200": 45.47964988708496,
     "low52": 36.810001373291016,
     "high52": 52.59000015258789,
-    "return_12m": 0.38012316985488015,
-    "return_12_1": 0.14117322219583484,
-    "volatility": 0.2860213733087864,
+    "return_12m": 0.29853526796902763,
+    "return_12_1": 0.1478029121125224,
+    "volatility": 0.29118592062349175,
     "beta": 0.881,
-    "market_cap": 15599342756.480001,
+    "market_cap": 14763663680.24,
     "forward_pe": null,
     "trailing_pe": null,
     "peg": null,
-    "price_to_book": 2.8364282167570694,
+    "price_to_book": 2.6844767051450833,
     "eps_growth_next": null,
     "roe": -0.0074699996,
     "profit_margin": -0.04188,
     "debt_to_equity": 114.098,
-    "fcf_yield": -0.6577440273076773,
-    "dividend_yield": 0.04406055900621118,
+    "fcf_yield": -0.6949748213062251,
+    "dividend_yield": 0.046554552912223136,
     "payout_ratio": 14.2651005,
     "cash_payout": 0.6712067988085938,
-    "dividend_cagr_5y": 0.051769032331134834,
+    "dividend_cagr_5y": 0.051827732872642196,
     "dividend_years_raised": 4,
     "target_price": 46.845047,
     "analyst_rating": "buy",
@@ -5703,7 +5698,7 @@
     49.05,
     48.27,
     52.59,
-    51.52
+    48.76
    ]
   },
   {
@@ -5762,7 +5757,7 @@
    "adjusted": 2.96,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 4.04 more points to reach Buy.",
@@ -5928,7 +5923,7 @@
    "adjusted": 2.71,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.03,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -6110,7 +6105,7 @@
    "adjusted": 2.46,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.03,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -6292,7 +6287,7 @@
    "adjusted": 1.46,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -6473,7 +6468,7 @@
    "adjusted": 0.45,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -6650,7 +6645,7 @@
    "adjusted": -0.42,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.07,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -6802,7 +6797,7 @@
     "trend": 7.5,
     "garp": 8.9,
     "quality": 6.7,
-    "dividend": 5.9
+    "dividend": 5.8
    },
    "notes": {
     "trend": [
@@ -6813,7 +6808,7 @@
      "79% of the way up its 52-week range ($93.99\u2013$140.15)"
     ],
     "garp": [
-     "PEG 1.28",
+     "PEG 1.29",
      "Forward P/E 18.4: cheaper than 85% of the 13 other Industrials stocks scored",
      "+51.0% expected EPS growth next year"
     ],
@@ -6828,7 +6823,7 @@
      "Yield 0.75%",
      "+8.1% dividend growth per year over 5 years",
      "Payout ratio 20% of earnings",
-     "6 straight calendar years of increases"
+     "5 straight calendar years of increases"
     ]
    },
    "weights": {
@@ -6837,15 +6832,15 @@
     "quality": 0.25,
     "dividend": 0.15
    },
-   "composite": 7.48,
+   "composite": 7.46,
    "risk_penalty": 0,
-   "adjusted": 7.48,
+   "adjusted": 7.46,
    "rating": "Buy",
    "borderline": true,
-   "score_change": 0.0,
+   "score_change": -0.02,
    "reasons": [],
    "triggers": [
-    "Drops to Don't buy if it loses 0.49 points.",
+    "Drops to Don't buy if it loses 0.47 points.",
     "A move below the 200-day average ($108.90) would cut Trend.",
     "Next earnings report: 2027-02-24."
    ],
@@ -6863,7 +6858,7 @@
     "market_cap": 14449920445.44,
     "forward_pe": 18.35545989171741,
     "trailing_pe": 27.719745222929937,
-    "peg": 1.28,
+    "peg": 1.29,
     "price_to_book": 4.284448528205297,
     "eps_growth_next": 0.510163481953291,
     "roe": 0.16194001,
@@ -6874,7 +6869,7 @@
     "payout_ratio": 0.2038,
     "cash_payout": 0.13212687141924703,
     "dividend_cagr_5y": 0.08111420898835098,
-    "dividend_years_raised": 6,
+    "dividend_years_raised": 5,
     "target_price": 151.81818,
     "analyst_rating": "buy",
     "analyst_count": 11.0
@@ -7013,7 +7008,7 @@
    "adjusted": 7.41,
    "rating": "Buy",
    "borderline": true,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Drops to Don't buy if it loses 0.42 points.",
@@ -7227,15 +7222,15 @@
    "symbol": "VDY.TO",
    "name": "Vanguard FTSE Canadian High Dividend Yield Index ETF",
    "currency": "CAD",
-   "price": 74.545,
-   "day_change": 0.004108301642673284,
-   "week_change": 0.029484800426175628,
-   "return_12m": 0.2033090758820555,
-   "ma50": 75.98090057373047,
-   "ma200": 74.48367519378662,
+   "price": 74.55,
+   "day_change": 0.004175716553186604,
+   "week_change": 0.02955391909154481,
+   "return_12m": 0.20338986494986622,
+   "ma50": 75.98100067138672,
+   "ma200": 74.48370021820068,
    "low52": 61.70000076293945,
    "high52": 79.4800033569336,
-   "dividend_yield": 0.029995304849419816,
+   "dividend_yield": 0.029993293091884646,
    "chart": [
     62.45,
     62.51,
@@ -7288,7 +7283,7 @@
     75.48,
     72.94,
     73.15,
-    74.545
+    74.55
    ],
    "ex_dividend_date": null,
    "expense_ratio": 0.22,
