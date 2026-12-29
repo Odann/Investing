@@ -1048,7 +1048,16 @@
    "price": 39.3,
    "currency": "CAD",
    "bench_price": 34839.8984,
-   "results": {}
+   "results": {
+    "30": {
+     "graded_at": "2026-12-29T04:22:54.384726+00:00",
+     "price": 37.78,
+     "return": -0.0329,
+     "benchmark": 0.0206,
+     "excess": -0.0536,
+     "basis": "total"
+    }
+   }
   },
   {
    "id": "WN.TO|2026-12-03|Buy",
