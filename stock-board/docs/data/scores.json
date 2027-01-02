@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T03:08:31.914860+00:00",
+ "generated_at": "2027-01-02T02:53:27.231565+00:00",
  "benchmark": {
   "symbol": "^GSPTSE",
-  "price": 35173.1211,
-  "day_change": -0.004127460090749047,
-  "return_12m": 0.1091143080161463,
+  "price": 35173.1016,
+  "day_change": -0.004128013087894011,
+  "return_12m": 0.10911369213708433,
   "return_12_1": 0.10339673315573839,
   "name": "S&P/TSX Composite"
  },
@@ -20,9 +20,9 @@
   "tsx": {
    "symbol": "^GSPTSE",
    "name": "S&P/TSX Composite",
-   "price": 35173.1211,
-   "day_change": -0.004127460090749047,
-   "return_12m": 0.1091143080161463
+   "price": 35173.1016,
+   "day_change": -0.004128013087894011,
+   "return_12m": 0.10911369213708433
   },
   "sp500": {
    "symbol": "^GSPC",
@@ -32,8 +32,8 @@
    "return_12m": 0.06137022325341457
   },
   "usdcad": {
-   "price": 1.4466,
-   "day_change": 0.0029326279070074346
+   "price": 1.4464,
+   "day_change": 0.002773202835633981
   },
   "sectors": [
    {
@@ -170,22 +170,11 @@
  "notes": [],
  "failed": [],
  "changes": {
-  "since": "2026-12-31T02:59:25.377337+00:00",
+  "since": "2027-01-01T03:08:31.914860+00:00",
   "ratings": [],
   "new_recs": [],
   "dropped_recs": [],
-  "big_moves": [
-   {
-    "symbol": "HR-UN.TO",
-    "change": -0.64,
-    "held": false
-   },
-   {
-    "symbol": "CS.TO",
-    "change": 0.54,
-    "held": false
-   }
-  ]
+  "big_moves": []
  },
  "stocks": [
   {
@@ -244,7 +233,7 @@
    "adjusted": 8.56,
    "rating": "Buy more",
    "borderline": false,
-   "score_change": 0.1,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Drops to Hold if it loses 0.57 points.",
@@ -758,12 +747,8 @@
    "adjusted": 6.91,
    "rating": "Don't buy",
    "borderline": true,
-   "score_change": -0.29,
+   "score_change": 0.0,
    "reasons": [
-    {
-     "type": "caution",
-     "text": "Score down 0.29 since the last update"
-    },
     {
      "type": "caution",
      "text": "Volatile (38% a year)"
@@ -935,7 +920,7 @@
    "adjusted": 6.66,
    "rating": "Don't buy",
    "borderline": true,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 0.34 more points to reach Buy.",
@@ -1104,7 +1089,7 @@
    "adjusted": 6.45,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.05,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 0.55 more points to reach Buy.",
@@ -1224,9 +1209,9 @@
    "sector": "Energy",
    "currency": "CAD",
    "financial_currency": "USD",
-   "price": 0.475,
-   "day_change": 0.03260866396255957,
-   "week_change": 0.01063828775385156,
+   "price": 0.48,
+   "day_change": 0.043478218616745945,
+   "week_change": 0.02127657550770312,
    "industry": "Oil & Gas E&P",
    "ex_dividend_date": null,
    "lenses": {
@@ -1237,14 +1222,14 @@
    },
    "notes": {
     "trend": [
-     "\u221210.9% vs. the 200-day average ($0.53)",
-     "\u221219.7% vs. the 50-day average ($0.59)",
+     "\u221210.0% vs. the 200-day average ($0.53)",
+     "\u221218.9% vs. the 50-day average ($0.59)",
      "50-day average above the 200-day",
      "12-month return, leaving out the last month, +100.0% vs. +10.3% for the S&P/TSX Composite",
-     "43% of the way up its 52-week range ($0.24\u2013$0.79)"
+     "44% of the way up its 52-week range ($0.24\u2013$0.79)"
     ],
     "garp": [
-     "PEG 0.41",
+     "PEG 0.43",
      "Forward P/E 4.5: cheaper than 100% of the 13 other Energy stocks scored",
      "+32.5% expected EPS growth next year"
     ],
@@ -1252,7 +1237,7 @@
      "Return on equity 28.2%",
      "Profit margin 17.7%",
      "Debt-to-equity 0.00",
-     "Free cash flow yield +16.1%",
+     "Free cash flow yield +16.0%",
      "A loss in at least one of the last 4 years"
     ],
     "dividend": [
@@ -1277,11 +1262,11 @@
     },
     {
      "type": "caution",
-     "text": "Deep drawdown: 40% below its 52-week high"
+     "text": "Deep drawdown: 39% below its 52-week high"
     },
     {
      "type": "caution",
-     "text": "Small company (market value about $136M)"
+     "text": "Small company (market value about $137M)"
     }
    ],
    "triggers": [
@@ -1293,24 +1278,24 @@
    "rating_kept": false,
    "reit": false,
    "metrics": {
-    "ma50": 0.5916999977827072,
-    "ma200": 0.5333749967813491,
+    "ma50": 0.5917999976873398,
+    "ma200": 0.5333999967575074,
     "low52": 0.23999999463558197,
     "high52": 0.7900000214576721,
-    "return_12m": 0.7592591672767863,
+    "return_12m": 0.7777776673988104,
     "return_12_1": 1.0,
-    "volatility": 0.6968773426201376,
+    "volatility": 0.6974226025291412,
     "beta": -0.472,
-    "market_cap": 135785565.29999998,
-    "forward_pe": 4.481554863666384,
-    "trailing_pe": 5.9375,
-    "peg": 0.41,
-    "price_to_book": 1.2715714058016956,
+    "market_cap": 137214887.04,
+    "forward_pe": 4.528729125389187,
+    "trailing_pe": 6.0,
+    "peg": 0.43,
+    "price_to_book": 1.2849563679680294,
     "eps_growth_next": 0.324875,
     "roe": 0.28237,
     "profit_margin": 0.17712,
     "debt_to_equity": 0.275,
-    "fcf_yield": 0.16130240317966996,
+    "fcf_yield": 0.15962216981321506,
     "dividend_yield": null,
     "payout_ratio": 0.0,
     "cash_payout": null,
@@ -1393,7 +1378,7 @@
     0.51,
     0.48,
     0.47,
-    0.475
+    0.48
    ]
   },
   {
@@ -1423,9 +1408,9 @@
      "47% of the way up its 52-week range ($218.50\u2013$305.74)"
     ],
     "garp": [
-     "PEG 2.05",
-     "Forward P/E 13.3: cheaper than 33% of the 15 other Financial Services stocks scored",
-     "+23.4% expected EPS growth next year"
+     "PEG 2.03",
+     "Forward P/E 13.2: cheaper than 33% of the 15 other Financial Services stocks scored",
+     "+21.2% expected EPS growth next year"
     ],
     "quality": [
      "Return on equity 16.2%",
@@ -1450,7 +1435,7 @@
    "adjusted": 5.9,
    "rating": "Hold",
    "borderline": false,
-   "score_change": -0.12,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 2.10 more points to reach Buy more.",
@@ -1470,11 +1455,11 @@
     "volatility": 0.16533440139397473,
     "beta": 0.931,
     "market_cap": 357317781443.7,
-    "forward_pe": 13.274551146891573,
-    "trailing_pe": 16.37452711223203,
-    "peg": 2.05,
-    "price_to_book": 2.684903748733536,
-    "eps_growth_next": 0.2335277427490543,
+    "forward_pe": 13.240846251698443,
+    "trailing_pe": 16.050679851668725,
+    "peg": 2.03,
+    "price_to_book": 2.670931380615435,
+    "eps_growth_next": 0.2122095179233623,
     "roe": 0.162,
     "profit_margin": 0.33825,
     "debt_to_equity": null,
@@ -1793,7 +1778,7 @@
    "adjusted": 5.87,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.04,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.13 more points to reach Buy.",
@@ -1961,7 +1946,7 @@
    "adjusted": 5.79,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.2,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.21 more points to reach Buy.",
@@ -2130,7 +2115,7 @@
    "adjusted": 5.45,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.17,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.55 more points to reach Buy.",
@@ -2298,7 +2283,7 @@
    "adjusted": 5.45,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.21,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.55 more points to reach Buy.",
@@ -2467,7 +2452,7 @@
    "adjusted": 5.44,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.04,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.56 more points to reach Buy.",
@@ -2635,7 +2620,7 @@
    "adjusted": 5.33,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.1,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.67 more points to reach Buy.",
@@ -2802,7 +2787,7 @@
    "adjusted": 5.31,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.14,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.69 more points to reach Buy.",
@@ -2971,7 +2956,7 @@
    "adjusted": 5.22,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.1,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.78 more points to reach Buy.",
@@ -3139,7 +3124,7 @@
    "adjusted": 5.21,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.08,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.79 more points to reach Buy.",
@@ -3307,7 +3292,7 @@
    "adjusted": 5.16,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.07,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 1.84 more points to reach Buy.",
@@ -3477,7 +3462,7 @@
    "adjusted": 5.12,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.17,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -3655,7 +3640,7 @@
    "adjusted": 4.95,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.02,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -3827,7 +3812,7 @@
    "adjusted": 4.94,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.07,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -4001,12 +3986,8 @@
    "adjusted": 4.94,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.43,
+   "score_change": 0.0,
    "reasons": [
-    {
-     "type": "move",
-     "text": "Score up 0.43 since the last update"
-    },
     {
      "type": "caution",
      "text": "Very volatile (47% a year)"
@@ -4179,7 +4160,7 @@
    "adjusted": 4.93,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.03,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -4356,12 +4337,8 @@
    "adjusted": 4.71,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.64,
+   "score_change": 0.0,
    "reasons": [
-    {
-     "type": "caution",
-     "text": "Score down 0.64 since the last update"
-    },
     {
      "type": "caution",
      "text": "Deep drawdown: 35% below its 52-week high"
@@ -4534,7 +4511,7 @@
    "adjusted": 4.62,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.04,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -4715,7 +4692,7 @@
    "adjusted": 4.49,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.06,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 2.51 more points to reach Buy.",
@@ -4885,7 +4862,7 @@
    "adjusted": 4.29,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.05,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -5063,7 +5040,7 @@
    "adjusted": 4.29,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.23,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -5212,9 +5189,9 @@
      "60% of the way up its 52-week range ($190.95\u2013$649.42)"
     ],
     "garp": [
-     "PEG 13.36",
+     "PEG 13.17",
      "Forward P/E 26.4: cheaper than 40% of the 10 other Technology stocks scored",
-     "+277.2% expected EPS growth next year"
+     "+277.5% expected EPS growth next year"
     ],
     "quality": [
      "Return on equity 12.0%",
@@ -5237,7 +5214,7 @@
    "adjusted": 4.24,
    "rating": "Sell",
    "borderline": false,
-   "score_change": -0.18,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -5274,11 +5251,11 @@
     "volatility": 0.7826247997506599,
     "beta": 2.573,
     "market_cap": 771872931280.01,
-    "forward_pe": 26.41891861271362,
+    "forward_pe": 26.39515936876195,
     "trailing_pe": 99.65170940170941,
-    "peg": 13.36,
+    "peg": 13.17,
     "price_to_book": 11.183664660319897,
-    "eps_growth_next": 2.771982905982906,
+    "eps_growth_next": 2.775378205128205,
     "roe": 0.1196,
     "profit_margin": 0.16769,
     "debt_to_equity": 13.469,
@@ -5295,22 +5272,22 @@
    "next_earnings": "2027-02-02",
    "news": [
     {
-     "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
-     "url": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/",
-     "source": "Motley Fool",
-     "published": "2027-01-01T00:56:02Z"
+     "title": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became",
+     "url": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/",
+     "source": "24/7 Wall St.",
+     "published": "2027-01-01T23:07:49Z"
     },
     {
-     "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
-     "source": "Motley Fool",
-     "published": "2026-12-31T22:39:21Z"
+     "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+     "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html",
+     "source": "Benzinga",
+     "published": "2027-01-01T19:00:08Z"
     },
     {
-     "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies",
-     "url": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4",
+     "title": "AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+     "url": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr",
      "source": "TIKR",
-     "published": "2026-12-31T21:20:27Z"
+     "published": "2027-01-01T17:07:15Z"
     }
    ],
    "chart": [
@@ -5427,7 +5404,7 @@
    "adjusted": 3.74,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.03,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -5554,6 +5531,181 @@
    ]
   },
   {
+   "symbol": "BEP-UN.TO",
+   "name": "Brookfield Renewable Partners L.P.",
+   "held": false,
+   "sector": "Utilities",
+   "currency": "CAD",
+   "financial_currency": "USD",
+   "price": 53.46,
+   "day_change": 0.0005614594633265302,
+   "week_change": 0.09639050296816465,
+   "industry": "Utilities - Renewable",
+   "ex_dividend_date": "2026-12-08",
+   "lenses": {
+    "trend": 9.4,
+    "garp": 1.0,
+    "quality": 2.3,
+    "dividend": 3.4
+   },
+   "notes": {
+    "trend": [
+     "+17.1% vs. the 200-day average ($45.65)",
+     "+16.8% vs. the 50-day average ($45.77)",
+     "50-day average above the 200-day",
+     "12-month return, leaving out the last month, +29.8% vs. +10.3% for the S&P/TSX Composite",
+     "100% of the way up its 52-week range ($37.24\u2013$53.50)"
+    ],
+    "garp": [
+     "No earnings yet, so growth-at-a-reasonable-price can't be measured; scored 1"
+    ],
+    "quality": [
+     "Return on equity -0.7%",
+     "Profit margin -4.2%",
+     "Debt-to-equity 1.14 (utility scale)",
+     "A loss in at least one of the last 4 years"
+    ],
+    "dividend": [
+     "Yield 4.24%",
+     "+5.3% dividend growth per year over 5 years",
+     "Dividends use 67% of operating cash flow",
+     "5 straight calendar years of increases"
+    ]
+   },
+   "weights": {
+    "trend": 0.3,
+    "garp": 0.3,
+    "quality": 0.25,
+    "dividend": 0.15
+   },
+   "composite": 4.21,
+   "risk_penalty": 0.5,
+   "adjusted": 3.71,
+   "rating": "Don't buy",
+   "borderline": false,
+   "score_change": 0.49,
+   "reasons": [
+    {
+     "type": "move",
+     "text": "Score up 0.49 since the last update"
+    },
+    {
+     "type": "caution",
+     "text": "Not profitable over the last 12 months"
+    }
+   ],
+   "triggers": [
+    "Needs 3.29 more points to reach Buy.",
+    "A move below the 200-day average ($45.65) would cut Trend.",
+    "Next earnings report: 2027-01-29."
+   ],
+   "rating_kept": false,
+   "reit": false,
+   "metrics": {
+    "ma50": 45.76879959106445,
+    "ma200": 45.65414987564087,
+    "low52": 37.2400016784668,
+    "high52": 53.5,
+    "return_12m": 0.44135882622105016,
+    "return_12_1": 0.29765437773278225,
+    "volatility": 0.3060950437734315,
+    "beta": 0.881,
+    "market_cap": 16186740368.04,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_book": 2.9432347140495523,
+    "eps_growth_next": null,
+    "roe": -0.0074699996,
+    "profit_margin": -0.04188,
+    "debt_to_equity": 114.098,
+    "fcf_yield": -0.6338752765972977,
+    "dividend_yield": 0.04242424242424242,
+    "payout_ratio": 14.2651005,
+    "cash_payout": 0.6706154271796875,
+    "dividend_cagr_5y": 0.05306404488703298,
+    "dividend_years_raised": 5,
+    "target_price": 47.05054,
+    "analyst_rating": "buy",
+    "analyst_count": 4.0
+   },
+   "next_earnings": "2027-01-29",
+   "news": [
+    {
+     "title": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-130650759.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-29T13:06:50Z"
+    },
+    {
+     "title": "Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP)",
+     "url": "https://canadianmarkets.news/brookfield-renewable-subsidiaries-to-renew-normal-course-issuer-bids-nyse-tsxbep/",
+     "source": "CanadianMarkets.news",
+     "published": "2026-12-29T12:00:07Z"
+    },
+    {
+     "title": "Brookfield Renewable Partners (TSX:BEP) Stock Could Be 45% Overvalued On Its Dividend Outlook",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/brookfield-renewable-partners-tsx-bep-070637944.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-27T07:06:37Z"
+    }
+   ],
+   "chart": [
+    37.44,
+    39.27,
+    38.85,
+    40.62,
+    41.6,
+    43.29,
+    43.61,
+    43.37,
+    41.17,
+    41.47,
+    42.49,
+    44.11,
+    46.6,
+    47.91,
+    47.49,
+    46.7,
+    45.35,
+    46.6,
+    47.28,
+    49.07,
+    50.95,
+    50.84,
+    48.0,
+    49.37,
+    49.89,
+    47.73,
+    45.85,
+    44.56,
+    46.71,
+    45.94,
+    46.18,
+    48.23,
+    45.16,
+    44.07,
+    43.5,
+    42.13,
+    41.71,
+    40.09,
+    40.4,
+    42.07,
+    40.14,
+    39.89,
+    40.02,
+    43.93,
+    42.73,
+    41.79,
+    44.51,
+    49.05,
+    48.27,
+    52.59,
+    48.76,
+    53.46
+   ]
+  },
+  {
    "symbol": "CS.TO",
    "name": "Capstone Copper Corp.",
    "held": false,
@@ -5605,12 +5757,8 @@
    "adjusted": 3.28,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.54,
+   "score_change": 0.0,
    "reasons": [
-    {
-     "type": "move",
-     "text": "Score up 0.54 since the last update"
-    },
     {
      "type": "caution",
      "text": "High beta (2.39): moves much more than the market"
@@ -5736,177 +5884,6 @@
    ]
   },
   {
-   "symbol": "BEP-UN.TO",
-   "name": "Brookfield Renewable Partners L.P.",
-   "held": false,
-   "sector": "Utilities",
-   "currency": "CAD",
-   "financial_currency": "USD",
-   "price": 53.43,
-   "day_change": -0.0013084055107330794,
-   "week_change": 0.037072978075338714,
-   "industry": "Utilities - Renewable",
-   "ex_dividend_date": "2026-12-08",
-   "lenses": {
-    "trend": 7.8,
-    "garp": 1.0,
-    "quality": 2.3,
-    "dividend": 3.4
-   },
-   "notes": {
-    "trend": [
-     "+17.2% vs. the 200-day average ($45.60)",
-     "+17.4% vs. the 50-day average ($45.49)",
-     "50-day average below the 200-day",
-     "12-month return, leaving out the last month, +27.5% vs. +10.3% for the S&P/TSX Composite",
-     "100% of the way up its 52-week range ($37.09\u2013$53.50)"
-    ],
-    "garp": [
-     "No earnings yet, so growth-at-a-reasonable-price can't be measured; scored 1"
-    ],
-    "quality": [
-     "Return on equity -0.7%",
-     "Profit margin -4.2%",
-     "Debt-to-equity 1.14 (utility scale)",
-     "A loss in at least one of the last 4 years"
-    ],
-    "dividend": [
-     "Yield 4.25%",
-     "+5.3% dividend growth per year over 5 years",
-     "Dividends use 67% of operating cash flow",
-     "5 straight calendar years of increases"
-    ]
-   },
-   "weights": {
-    "trend": 0.3,
-    "garp": 0.3,
-    "quality": 0.25,
-    "dividend": 0.15
-   },
-   "composite": 3.72,
-   "risk_penalty": 0.5,
-   "adjusted": 3.22,
-   "rating": "Don't buy",
-   "borderline": false,
-   "score_change": 0.13,
-   "reasons": [
-    {
-     "type": "caution",
-     "text": "Not profitable over the last 12 months"
-    }
-   ],
-   "triggers": [
-    "Needs 3.78 more points to reach Buy.",
-    "A move below the 200-day average ($45.60) would cut Trend.",
-    "Next earnings report: 2027-01-29."
-   ],
-   "rating_kept": false,
-   "reit": false,
-   "metrics": {
-    "ma50": 45.49239959716797,
-    "ma200": 45.5965998840332,
-    "low52": 37.09000015258789,
-    "high52": 53.5,
-    "return_12m": 0.45150769659965495,
-    "return_12_1": 0.27492525276643276,
-    "volatility": 0.30649029297206926,
-    "beta": 0.881,
-    "market_cap": 16177656899.82,
-    "forward_pe": null,
-    "trailing_pe": null,
-    "peg": null,
-    "price_to_book": 2.9415830671842045,
-    "eps_growth_next": null,
-    "roe": -0.0074699996,
-    "profit_margin": -0.04188,
-    "debt_to_equity": 114.098,
-    "fcf_yield": -0.6342311863539498,
-    "dividend_yield": 0.04245367770915216,
-    "payout_ratio": 14.2651005,
-    "cash_payout": 0.6707041329240234,
-    "dividend_cagr_5y": 0.05309752974123794,
-    "dividend_years_raised": 5,
-    "target_price": 47.05054,
-    "analyst_rating": "buy",
-    "analyst_count": 4.0
-   },
-   "next_earnings": "2027-01-29",
-   "news": [
-    {
-     "title": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-130650759.html",
-     "source": "Simply Wall St.",
-     "published": "2026-12-29T13:06:50Z"
-    },
-    {
-     "title": "Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP)",
-     "url": "https://canadianmarkets.news/brookfield-renewable-subsidiaries-to-renew-normal-course-issuer-bids-nyse-tsxbep/",
-     "source": "CanadianMarkets.news",
-     "published": "2026-12-29T12:00:07Z"
-    },
-    {
-     "title": "Brookfield Renewable Partners (TSX:BEP) Stock Could Be 45% Overvalued On Its Dividend Outlook",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/brookfield-renewable-partners-tsx-bep-070637944.html",
-     "source": "Simply Wall St.",
-     "published": "2026-12-27T07:06:37Z"
-    }
-   ],
-   "chart": [
-    37.44,
-    39.27,
-    38.85,
-    40.62,
-    41.6,
-    43.29,
-    43.61,
-    43.37,
-    41.17,
-    41.47,
-    42.49,
-    44.11,
-    46.6,
-    47.91,
-    47.49,
-    46.7,
-    45.35,
-    46.6,
-    47.28,
-    49.07,
-    50.95,
-    50.84,
-    48.0,
-    49.37,
-    49.89,
-    47.73,
-    45.85,
-    44.56,
-    46.71,
-    45.94,
-    46.18,
-    48.23,
-    45.16,
-    44.07,
-    43.5,
-    42.13,
-    41.71,
-    40.09,
-    40.4,
-    42.07,
-    40.14,
-    39.89,
-    40.02,
-    43.93,
-    42.73,
-    41.79,
-    44.51,
-    49.05,
-    48.27,
-    52.59,
-    48.76,
-    53.43
-   ]
-  },
-  {
    "symbol": "ENB.TO",
    "name": "Enbridge Inc.",
    "held": false,
@@ -5962,7 +5939,7 @@
    "adjusted": 2.93,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.03,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Needs 4.07 more points to reach Buy.",
@@ -6132,7 +6109,7 @@
    "adjusted": 2.37,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": 0.06,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -6314,7 +6291,7 @@
    "adjusted": 1.31,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.04,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -6495,7 +6472,7 @@
    "adjusted": 0.33,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.09,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -6672,7 +6649,7 @@
    "adjusted": -0.52,
    "rating": "Don't buy",
    "borderline": false,
-   "score_change": -0.14,
+   "score_change": 0.0,
    "reasons": [
     {
      "type": "caution",
@@ -6858,13 +6835,8 @@
    "adjusted": 7.36,
    "rating": "Buy",
    "borderline": true,
-   "score_change": 0.29,
-   "reasons": [
-    {
-     "type": "move",
-     "text": "Score up 0.29 since the last update"
-    }
-   ],
+   "score_change": 0.0,
+   "reasons": [],
    "triggers": [
     "Drops to Don't buy if it loses 0.37 points.",
     "A move below the 200-day average ($109.05) would cut Trend.",
@@ -7034,7 +7006,7 @@
    "adjusted": 7.27,
    "rating": "Buy",
    "borderline": true,
-   "score_change": -0.05,
+   "score_change": 0.0,
    "reasons": [],
    "triggers": [
     "Drops to Don't buy if it loses 0.28 points.",
